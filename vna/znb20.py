@@ -720,6 +720,94 @@ class Amp:
         }
 
 
+class Passive:
+    """Пассивные измерения: один канал, без свипирования по мощности
+    (слепок с открытого пресета visa_passive, 2026-11-11).
+
+    LIN 1 МГц-20 ГГц, 2000 точек, авто-время, IFBW 50 кГц, +5 дБм,
+    усреднение 10 (выкл), POW1/POW2 ON, трейсы S21/Ref/S12/S11/S22 (MLOG).
+    Окно: RLEV 0, PDIV 5, RPOS 80 (= 8-е деление из 10, см. пересчёт процентов).
+
+    Калибровка в *.znx: setup() на чистом файле ставит настройки, CAL будет OFF.
+    """
+
+    F_STAR = 1_000_000
+    F_STOP = 20_000_000_000
+    POINTS = 2000
+    IFBW_HZ = 50_000
+    AVER_COUNT = 10
+    POWER_DBM = 5
+    TRACES = [('S21', 'S21'), ('Ref', 'S21'), ('S12', 'S12'),
+              ('S11', 'S11'), ('S22', 'S22')]
+    SCALE_PDIV_DB = 5
+    SCALE_RLEV_DB = 0
+    SCALE_RPOS = 80
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
+        self._device = device
+        self._comlist = comlist
+
+    def setup(self, channel: int = 1, window: int = 1) -> dict:
+        """Собрать пассивные измерения на чистом файле и вернуть слепок."""
+        c = self._comlist
+        dev = self._device
+
+        dev._set_parameter(c.INIT_CONT_ON.format(channel=channel))
+        dev._set_parameter(c.SWEEP_TYPE_LIN_CH.format(channel=channel))
+        dev._set_parameter(c.FREQ_STAR_CH.format(channel=channel, freq=self.F_STAR))
+        dev._set_parameter(c.FREQ_STOP_CH.format(channel=channel, freq=self.F_STOP))
+        dev._set_parameter(c.SWEEP_POINTS_CH.format(channel=channel, points=self.POINTS))
+        dev._set_parameter(c.SWEEP_TIME_AUTO_CH.format(channel=channel, state='ON'))
+        dev._set_parameter(c.BANDWIDTH_RES_CH.format(channel=channel, ifbw=self.IFBW_HZ))
+        dev._set_parameter(c.AVER_COUNT_CH.format(channel=channel, count=self.AVER_COUNT))
+        dev._set_parameter(c.AVER_STATE_CH.format(channel=channel, state='OFF'))
+        dev._set_parameter(c.SRC_POWER_CH.format(channel=channel, power=self.POWER_DBM))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=1, state='ON'))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=2, state='ON'))
+        dev._set_parameter(c.TRIGGER_SOURCE_IMM)
+
+        cat = dev._ask_parameter(c.TRACE_CATALOG.format(channel=channel))
+        if cat:
+            fields = [f.strip().strip("'") for f in cat.strip("'").split(',')]
+            for name in fields[0::2]:
+                if name:
+                    dev._set_parameter(c.TRACE_DEL.format(channel=channel, trace_name=name))
+        for name, param in self.TRACES:
+            dev._set_parameter(c.TRACE_DEF.format(channel=channel, trace_name=name, param=param))
+            dev._set_parameter(c.TRACE_SELECT.format(channel=channel, trace_name=name))
+            dev._set_parameter(c.TRACE_FORMAT.format(channel=channel, format='MLOG'))
+
+        wcat = dev._ask_parameter(c.WINDOW_CATALOG.format(window=window))
+        if wcat:
+            fields = [f.strip().strip("'") for f in wcat.strip("'").split(',')]
+            for slot in fields[0::2]:
+                if slot.isdigit():
+                    dev._set_parameter(c.WINDOW_SLOT_DEL.format(window=window, index=slot))
+        dev._set_parameter(c.WINDOW_ON.format(window=window))
+        for i, (name, _) in enumerate(self.TRACES, start=1):
+            dev._set_parameter(c.WINDOW_FEED.format(window=window, index=i, trace_name=name))
+            dev._set_parameter(c.Y_RLEVEL.format(window=window, index=i, value=self.SCALE_RLEV_DB))
+            dev._set_parameter(c.Y_PDIV.format(window=window, index=i, value=self.SCALE_PDIV_DB))
+            dev._set_parameter(c.Y_RPOS.format(window=window, index=i, value=self.SCALE_RPOS))
+
+        return self.state(channel=channel, window=window)
+
+    def state(self, channel: int = 1, window: int = 1) -> dict:
+        """Слепок собранной конфигурации."""
+        c = self._comlist
+
+        def q(cmd: str):
+            r = self._device._ask_parameter(cmd).strip()
+            return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';')
+
+        return {
+            'channels': q(c.CHANNEL_CATALOG),
+            'traces': q(c.TRACE_CATALOG.format(channel=channel)),
+            'swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel)),
+            'window': q(c.WINDOW_CATALOG.format(window=window)),
+        }
+
+
 class ZNB20(VisaComp):
     """
     Анализатор цепей Rohde & Schwarz ZNB20.
@@ -739,6 +827,7 @@ class ZNB20(VisaComp):
         self.cal = Cal(self, self._comlist)
         self.gen = Gen(self, self._comlist)
         self.amp = Amp(self, self._comlist)
+        self.passive = Passive(self, self._comlist)
         
 
 
