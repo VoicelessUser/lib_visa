@@ -448,6 +448,8 @@ class System:
     """
 
     VNA_DIR = r'C:\Users\Public\Documents\Rohde-Schwarz\VNA'
+    # папка пользовательских пресетов (то, что видно в диалоге recall на панели)
+    SETUPS_DIR = VNA_DIR + r'\recallsets'
 
     def __init__(self, device: VisaComp, comlist: ZNB20Commands):
         self._device = device
@@ -461,7 +463,7 @@ class System:
                 break
 
     def files(self) -> list[str]:
-        """Файлы настроек в папке прибора (MMEMory:CATalog? по VNA_DIR).
+        """Файлы настроек в папке пресетов (MMEMory:CATalog? по SETUPS_DIR).
 
         ВНИМАНИЕ: MEMory:CATalog? (без пути) - это список НЕДАВНИХ файлов
         для recall, а не полный каталог: для проверки существования файла
@@ -469,7 +471,7 @@ class System:
         тройки '<имя>,<размер>,<дата>' (<DIR> вместо размера у папок).
         """
         r = self._device._ask_parameter(
-            self._comlist.MEMORY_DIR_CATALOG.format(path=self.VNA_DIR)).strip()
+            self._comlist.MEMORY_DIR_CATALOG.format(path=self.SETUPS_DIR)).strip()
         if r.startswith('Error') or r == 'Not connected' or r == '':
             return []
         rest = [t.strip() for t in r.split(',')][2:]
@@ -482,16 +484,16 @@ class System:
         return (name + '.znx') in self.files()
 
     def new_file(self, name: str, channel: int = 1) -> bool:
-        """Создать файл name.znx с текущим состоянием канала."""
+        """Создать файл name.znx с текущим состоянием канала (в SETUPS_DIR)."""
         self._device._set_parameter(
-            self._comlist.STORE_STATE.format(channel=channel, path=f'{self.VNA_DIR}\\{name}'))
+            self._comlist.STORE_STATE.format(channel=channel, path=f'{self.SETUPS_DIR}\\{name}'))
         self.drain_errors()
         return self.file_exists(name)
 
     def load_file(self, name: str, channel: int = 1) -> bool:
-        """Загрузить файл name.znx в канал (успех = файл остался в списке)."""
+        """Загрузить файл name.znx из SETUPS_DIR в канал."""
         self._device._set_parameter(
-            self._comlist.LOAD_STATE.format(channel=channel, path=f'{self.VNA_DIR}\\{name}'))
+            self._comlist.LOAD_STATE.format(channel=channel, path=f'{self.SETUPS_DIR}\\{name}'))
         self.drain_errors()  # битый/удалённый файл: -250 не оставлять в очереди
         return self.file_exists(name)
 
