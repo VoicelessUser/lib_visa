@@ -1,0 +1,101 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>DISPlay</title>
+</head>
+
+<body>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0"><b>
+<font size="4" face="Tahoma" color="#0000FF">DISPlay </font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">DISPlay &lt;bool&gt;</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">DISPlay?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">This 
+command enables or disables the display of the multimeter.
+</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the status of the display of the multimeter. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="49%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="111" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="110" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="80">
+<font face="Tahoma" size="2">&lt;bool&gt;</font></td>
+		<td width="79"><font size="2" face="Tahoma">Bool</font></td>
+		<td width="193">
+		<span lang="PT-BR" style="COLOR: black; FONT-FAMILY: Tahoma">
+		<font size="2">{{0|OFF}|{1|ON}}</font></span></td>
+		<td width="157">
+		<span lang="PT-BR" style="COLOR: black; FONT-FAMILY: Tahoma">
+		<font size="2">1|ON</font></span></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the status of 
+the display: 1 (ON) or </span><span style="font-family: Tahoma">0 (OFF).</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below disables the display of the multimeter. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">DISP OFF </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns 0.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">DISP?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma"><a href="DISPlay-TEXT.htm">DISPlay:TEXT</a><br>
+<a href="DISPlay-TEXT-CLEar.htm">DISPlay:TEXT:CLEar</a><br>
+　</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

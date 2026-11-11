@@ -1,0 +1,100 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>DM3068数字万用表编程手册</title>
+</head>
+
+<body>
+
+<p style="margin-top: 0; margin-bottom: 0">
+<font color="#0000FF">
+<span style="font-family: Tahoma,sans-serif; font-weight: 700">
+<font size="4">DM3068 Digital Multimeter Programming Guide</font></span></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">
+This manual is used to guide users to program and control DM3068 digital multimeter using </span></font><font face="Tahoma" size="2">SCPI commands 
+via remote interfaces. </font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">DM3068 
+digital multimeter can communicate with the PC through various remote interfaces 
+such as USB, LAN</font><font size="2"><span style="font-family: Tahoma">, </span><font face="Tahoma">RS232</font><span style="font-family: Tahoma"> 
+and </span></font><font face="Tahoma" size="2">GPIB. For more information of the usage of each 
+remote interface, refer to <b>User's Guide for DM3068</b>. 
+<br>
+<b>Note:</b> the end mark of the command sent through RS232 interface is &quot;\r\n&quot;.</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b><font size="2" face="Tahoma">Contents of this Manual</font></b></p>
+<ul>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font size="2">
+	<a href="Introduction%20to%20SCPI/Introduction%20to%20SCPI.htm">
+	<font face="Tahoma">Introduction to the SCPI Language</font></a><font face="Tahoma">: 
+	introduce the syntax, meaning of symbols, parameter types and abbreviation 
+	rules of SCPI commands. </font></font></p>
+	</li>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font size="2" face="Tahoma">
+	<a href="Command%20System/Command%20System.htm">Command System</a>: 
+	introduce in detail all the commands supported by DM3068.</font></p>
+	</li>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font size="2" face="Tahoma">
+	<a href="Programming%20Demos/Programming%20Demos.htm">Programming Demos</a>: introduce how to 
+	write </font><font size="2"><span lang="EN-US" style="font-family: Tahoma">
+	remote operation program </span></font><font size="2" face="Tahoma">
+	using Visual C++, Visual Basic and LabVIEW development languages </font><font size="2"><span lang="EN-US" style="font-family: Tahoma">to control the multimeter to realize common 
+	functions using </span><font face="Tahoma">SCPI commands. </font></font></p></li>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font size="2">
+	<a href="Command%20Qucik%20Reference%20A-Z/Command%20Qucik%20Reference%20A-Z.htm">
+	<font face="Tahoma">Command Quick Reference A-Z</font></a><font face="Tahoma">: 
+	list all the commands supported by </font></font><font face="Tahoma" size="2">DM3068 
+	in alphabetical order to facilitate user's quick search. </font></p>
+	</li>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font face="Tahoma" size="2">
+	<a href="index.htm">Appendix</a>: list those commands in Agilent34401A and 
+	Fluke45 Command Set that are not compatible with DM3068.</font></p>
+	</li>
+	<li>
+	<p style="margin-top: 3pt; margin-bottom: 0; "><font size="2" face="Tahoma">
+	<a href="Contact%20Us.htm">Contact Us</a></font></p></li>
+</ul>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2"><b>
+Declaration</b></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma">　</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2"><b>
+<font face="Bookman Old Style">RIGOL</font></b><span style="FONT-FAMILY: Tahoma"> products 
+are protected by patent law in and outside of P.R.C.</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2">
+<b><font face="Bookman Old Style">RIGOL</font></b><span style="FONT-FAMILY: Tahoma"> 
+reserves the right to modify or change parts of or all the 
+specifications and pricing policies at company’s sole decision.</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2">
+<span style="FONT-FAMILY: Tahoma">Information in this publication replaces all 
+previously corresponding material.</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2">
+<b><font face="Bookman Old Style">RIGOL</font></b><span style="FONT-FAMILY: Tahoma"> shall 
+not be liable for losses caused by either incidental or consequential in 
+connection with the furnishing, use or performance of this manual as well as any 
+information contained. </span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2">
+<span style="FONT-FAMILY: Tahoma">Any part of this document is forbidden to 
+copied or photocopied or rearrange without prior written approval of</span><b><font face="Bookman Old Style"> 
+RIGOL</font></b><span style="FONT-FAMILY: Tahoma">. </span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma">　</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma">　</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma">　</font></p>
+<p class="MsoNormal"><span lang="EN-US" style="FONT-FAMILY: Tahoma">
+<font size="2">&copy; </font></span><font size="2">
+<span lang="EN-US" style="FONT-FAMILY: Tahoma">2010 </span></font>
+<span lang="EN-US" style="FONT-FAMILY: Tahoma"><font size="2">RIGOL 
+Technologies, Inc. All Rights Reserved.</font></span></p>
+
+</body>
+
+</html>

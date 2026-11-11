@@ -1,0 +1,97 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]FREQuency:VOLTage:RANGe:AUTO</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">[SENSe:]FREQuency:VOLTage:RANGe:AUTO</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]FREQuency:VOLTage:RANGe:AUTO &lt;bool&gt;</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]FREQuency:VOLTage:RANGe:AUTO?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command enables or disables the auto range function of the input voltage in 
+frequency measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the status of the auto range function of the input voltage 
+in frequency measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="49%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="289" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="328" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="62">
+<font face="Tahoma" size="2">&lt;bool&gt;</font></td>
+		<td width="85"><font size="2" face="Tahoma">Bool</font></td>
+		<td width="196">
+		<span lang="PT-BR" style="COLOR: black; FONT-FAMILY: Tahoma">
+		<font size="2">{{0|OFF}|{1|ON}}</font></span></td>
+		<td width="152">
+<font face="Tahoma" size="2">OFF|0</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns </span></font>
+<font face="Tahoma" size="2">1 
+(ON) or 0 (OFF).</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the range setting of the input voltage in frequency 
+measurement to</font><font face="Tahoma" size="2"> auto.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">FREQ:VOLT</font></span><span style="background-color: #d9d9d9"><font face="Tahoma" size="2">:RANG:AUTO</font><font face="Tahoma" size="2"> 
+ON</font></span><font face="Tahoma" size="2"><span lang="pt-br"><br>
+<br>
+</span>The query below returns 1.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">FREQ:VOLT</font></span><span style="background-color: #d9d9d9"><font face="Tahoma" size="2">:RANG:AUTO</font><font face="Tahoma" size="2">?</font></span></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../CONFigure%20Command%20Subsystem/CONFigure-FREQuency.htm">CONFigure:FREQuency</a><br>
+<a href="SENSe-FREQuency-VOLTage-RANGe.htm">[SENSe:]FREQuency:VOLTage:RANGe</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

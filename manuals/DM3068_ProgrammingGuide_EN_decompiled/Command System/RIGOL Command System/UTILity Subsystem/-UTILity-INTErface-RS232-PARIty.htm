@@ -1,0 +1,100 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:UTILity:INTErface:RS232:PARIty</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">
+:UTILity:INTErface:RS232:PARIty</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:UTILity:INTErface:RS232:PARIty {NONE|ODD|EVEN}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:UTILity:INTErface:RS232:PARIty?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">This 
+command sets the parity of serial port (RS232) communication. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query command queries the parity of serial port (RS232) communication. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">　</p>
+<table border="1" width="16%">
+	<tr>
+		<td width="72" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Value</b></font></td>
+		<td width="109" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Parity</b></font></td>
+	</tr>
+	<tr>
+		<td width="72">
+<font face="Tahoma" size="2">NONE</font></td>
+		<td width="109"><font size="2" face="Tahoma">None</font></td>
+	</tr>
+	<tr>
+		<td width="72">
+<font face="Tahoma" size="2">ODD</font></td>
+		<td width="109"><font size="2" face="Tahoma">Odd Parity</font></td>
+	</tr>
+	<tr>
+		<td width="72">
+<font face="Tahoma" size="2">EVEN</font></td>
+		<td width="109"><font size="2" face="Tahoma">Even Parity</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font face="Tahoma" size="2">The query returns the current parity setting of 
+serial port (RS232) communication in &quot;Parity Type + Data Bits&quot; format: NONE8BITS, ODD7BITS 
+or EVEN7BITS.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma" size="2">
+The command below sets the parity of serial port (RS232) communication to ODD.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:UTIL:INTE:RS232:PARI ODD </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns ODD7BITS.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:UTIL:INTE:RS232:PARI?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Command</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+<a href="-UTILity-INTErface-RS232-BAUD.htm">:UTILity:INTErface:RS232:BAUD</a><br>
+　</font></p>
+
+</body>
+
+</html>

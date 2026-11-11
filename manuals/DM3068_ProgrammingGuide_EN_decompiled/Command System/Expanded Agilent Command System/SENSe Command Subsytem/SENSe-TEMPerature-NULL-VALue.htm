@@ -1,0 +1,151 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]TEMPerature:NULL:VALue</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">[SENSe:]TEMPerature:NULL:VALue</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Syntax</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:NULL:VALue {&lt;value&gt;|MIN|MAX}</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:NULL:VALue? [{MIN|MAX}]</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Description</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+The command sets the preset value of the relative operation of the temperature 
+measurement function.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+The query command queries the preset value of the relative operation of the temperature 
+measurement function. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="587">
+	<tr>
+		<td width="100" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="96" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="279" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="88" bgcolor="#C0C0C0"><b><font face="Tahoma" size="2">Default </font></b></td>
+	</tr>
+	<tr>
+		<td width="70">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="74"><font size="2" face="Tahoma">Real</font></td>
+		<td width="279">
+		<p style="margin-top: 0; margin-bottom: 0" align="justify">
+		<font size="2" face="Tahoma">Related to the type of the temperature 
+		sensor</font></td>
+		<td width="88">
+		<font face="Tahoma" size="2">0</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<b><font face="Tahoma" size="2" color="#0000FF">Explanation</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+This command sets the preset value of the measurement value (voltage or 
+resistance). When relative operation is enabled, the multimeter first subtracts 
+the preset value from the measurement value and then converts the result to 
+temperature value using the internal conversion program. </font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+The range of the preset value of relative operation is related to the type of 
+the sensor. </font></p>
+<table border="1" width="19%">
+	<tr>
+		<td width="96" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="244" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+	</tr>
+	<tr>
+		<td width="71"><font face="Tahoma" size="2">FRTD</font></td>
+		<td><font face="Tahoma" size="2">-110 MΩ to 110 
+		MΩ</font></td>
+	</tr>
+	<tr>
+		<td width="71"><font face="Tahoma" size="2">RTD</font></td>
+		<td><font face="Tahoma" size="2">-110 
+		MΩ to 110 
+		MΩ</font></td>
+	</tr>
+	<tr>
+		<td width="71"><font size="2" face="Tahoma">FTHermistor</font></td>
+		<td><font face="Tahoma" size="2">-110 MΩ to 110 
+		MΩ</font></td>
+	</tr>
+	<tr>
+		<td width="71"><font size="2" face="Tahoma">THERmistor</font></td>
+		<td><font face="Tahoma" size="2">-110 MΩ to 110 
+		MΩ</font></td>
+	</tr>
+	<tr>
+		<td width="71"><font size="2" face="Tahoma">TC</font></td>
+		<td><font face="Tahoma" size="2">-1100 V to 1100 
+		V</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<br>
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the current 
+preset value in scientific notation. </span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b>
+<font face="Tahoma" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the preset value to 5 V (the type of the temperature 
+sensor is TC).</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TEMP</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:NULL:VAL 
+5</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 5.00000000E+00.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TEMP</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:NULL:VAL?</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma" color="#0000FF">
+<a href="../CONFigure%20Command%20Subsytem/CONFigure-TEMPerature.htm">CONFigure:TEMPerature</a></font></p>
+
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span lang="EN-US"><font size="2" face="Tahoma">
+<a href="SENSe-TEMPerature-NULL-STATe.htm">[SENSe:]TEMPerature:NULL[:STATe]</a></font></span><font size="2" face="Tahoma"><br>
+<br>
+　</font></p>
+
+</body>
+
+</html>

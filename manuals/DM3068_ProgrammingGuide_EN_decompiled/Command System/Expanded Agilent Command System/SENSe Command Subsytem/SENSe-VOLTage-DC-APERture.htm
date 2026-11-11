@@ -1,0 +1,110 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]VOLTage:DC:APERture</title>
+</head>
+
+<body>
+
+<p><b>
+<font size="4" face="Tahoma" color="#0000FF">[SENSe:]VOLTage:DC:APERture</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]VOLTage:DC:APERture {&lt;seconds&gt;|MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]VOLTage:DC:APERture? [MIN|MAX]</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">This 
+command sets the integral time 
+in aperture time for DCV measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query command queries the integral time for DCV measurement.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="49%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="81" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="137" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="251" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value </b></font><b><font size="2" face="Tahoma">(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="100">
+<font face="Tahoma" size="2">&lt;seconds&gt;</font></td>
+		<td width="81"><font size="2" face="Tahoma">Real</font></td>
+		<td width="137">
+		<p style="margin-top: 0; margin-bottom: 0" align="justify">
+		<font face="Tahoma" size="2">100us to 1s</font></td>
+		<td width="251"><font face="Tahoma" size="2">100ms</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">The 
+default unit of the parameter is s.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">This 
+command provides precise integral time while the <a href="../../Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-DC-NPLCycles.htm">[SENSe:]VOLTage:DC:NPLCycles</a> 
+command offers better power-line noise rejection characteristics (for values of 
+NPLC greater than 1).</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the current 
+integral time in scientific notation. </span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the integral time to its default value for DCV 
+measurement. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">VOLT</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DC:APER 
+DEF</span></font><span lang="pt-br"><font face="Tahoma" size="2"><br>
+<br>
+</font></span><font face="Tahoma" size="2">The query below returns 1.00000000E-01.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">VOLT</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DC:APER?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../../Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-VOLTage-DC.htm">
+CONFigure:VOLTage:DC</a><br>
+<a href="SENSe-VOLTage-DC-APERture-ENABle.htm">[SENSe:]VOLTage:DC:APERture:ENABled</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

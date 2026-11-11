@@ -1,0 +1,96 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:CALCulate:DBM:REFErence</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">:CALCulate:DBM:REFErence</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font face="Tahoma" size="2" color="#0000FF">Syntax</font></b></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:CALCulate:DBM:REFErence {&lt;value&gt;|MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:CALCulate:DBM:REFErence?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font face="Tahoma" size="2" color="#0000FF">Description</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">This 
+command sets the dBm reference resistance. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the dBm reference resistance. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="43%">
+	<tr>
+		<td width="63" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="54" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="145" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td bgcolor="#C0C0C0"><b><font size="2" face="Tahoma">Default Value
+		(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="65">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="51"><font size="2" face="Tahoma">Integer</font></td>
+		<td width="90">
+		<font size="2">
+		<span lang="EN-US" style="font-family: Tahoma; color: black">
+		2Ω</span><span style="font-family: Tahoma; color: black"> to </span></font>
+		<span lang="EN-US" style="font-family: Tahoma; color: black"><font size="2">8000Ω</font></span></td>
+		<td>
+		<span lang="EN-US" style="font-family: Tahoma; color: black">
+		<font size="2">600Ω</font></span></td>
+	</tr>
+</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2">
+<span style="font-family: Tahoma">The query returns the current dBm reference 
+resistance in scientific notation. </span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the dBm reference resistance (under DCV measurement function).</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:DBM:REFE 100</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma" size="2">The query below returns </font><span lang="pt-br"><font face="Tahoma" size="2">1.</font></span><font face="Tahoma" size="2">0<span lang="pt-br">00000E+0</span>2.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:DBM:REFE?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands </b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-DBM-.htm">:CALCulate:DBM?</a><br>
+<a href="-CALCulate-DBM-STATe.htm">:CALCulate:DBM:STATe</a></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-FUNCtion.htm">:CALCulate:FUNCtion</a></font></p>
+
+</body>
+
+</html>

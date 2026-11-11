@@ -1,0 +1,93 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>MEAS</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">MEAS</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><b>
+<font color="#0000FF" size="2" face="Tahoma">Syntax&nbsp;&nbsp; </font></b></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">MEAS?</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">MEAS1?</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">MEAS2?</span></font></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">The commands query the measurement values of the multimeter. </font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF"><b><span style="font-family: Tahoma">Explanation</span></b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2">
+<span style="font-family: Tahoma">The </span>
+<span lang="PT-BR" style="font-family: Tahoma">MEAS?</span><span style="font-family: Tahoma"> 
+command</span><span lang="PT-BR" style="font-family: Tahoma"> </span>
+</font><span style="font-family: Tahoma"><font size="2">
+queries the measurement values of the multimeter. The query returns two values 
+if the primary and secondary displays are all on and returns the value on the 
+primary display if only the primary display is on.</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2">
+<span style="font-family: Tahoma">The </span>
+<span lang="PT-BR" style="font-family: Tahoma">MEAS1?</span></font><span style="font-family: Tahoma"><font size="2"> 
+command queries the measurement value on the primary display after the next 
+trigged measurement is complete. </font></span></p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2">
+<span style="font-family: Tahoma">The </span>
+<span lang="PT-BR" style="font-family: Tahoma">MEAS2?</span></font><span style="font-family: Tahoma"><font size="2"> 
+command queries the measurement value on the secondary display after the next 
+trigged measurement is complete. Execution error 
+is generated 
+if the secondary display is turned off. </font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">The query returns the measurement values of the multimeter in scientific notation. 
+The query returns two values separated by comma if the primary and secondary 
+displays are all on. </span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">The query below returns 3.002827E-03 (ACV 
+measurement is currently enabled on the primary display and the secondary display 
+is turned off).</font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span style="background-color: #D9D9D9"><font face="Tahoma" size="2">MEAS?</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Command</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+
+<p class="MsoNormal" style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">
+<a href="VAL.htm">VAL</a></font></p>
+
+</body>
+
+</html>

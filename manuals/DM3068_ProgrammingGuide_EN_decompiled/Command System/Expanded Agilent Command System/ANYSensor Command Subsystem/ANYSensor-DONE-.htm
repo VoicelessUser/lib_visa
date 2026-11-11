@@ -1,0 +1,71 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>ANYSensor:DONE?</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">ANYSensor:DONE?&nbsp;</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif">
+<span style="font-weight: 700">Syntax</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p class="MsoNormal" style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font face="Tahoma,sans-serif"><span lang="EN-US"><font size="2">ANYSensor:DONE?</font></span></font><span lang="EN-US"><font size="2" face="Tahoma,sans-serif">&nbsp;</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif">
+<span style="font-weight: 700">Description</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma,sans-serif">Query whether the configuration of the 
+any sensor is finished.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<b><font face="Tahoma,sans-serif" size="2" color="#0000FF">Explanation</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma,sans-serif" size="2">When the arithmetic type is set to 
+interpolation (LINE), at least 2 pairs of measurement values and corresponding 
+values should be contained in the data segment; when the arithmetic type is 
+set to fitting (CURV), at least 5 pairs of measurement values and corresponding 
+values should be contained in the data segment. </font></p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma,sans-serif">If the configuration is finished, you 
+can send the </font><font face="Tahoma,sans-serif"><span lang="EN-US"><font size="2"><a href="ANYSensor-APPLy%201.htm">ANYSensor:APPLy 1</a></font></span></font><font face="Tahoma,sans-serif" size="2"> 
+command to validate the configuration. 
+If the configuration is not finished, you have to wait until the configuration 
+is finished and then send the command; otherwise, error will occur. </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma,sans-serif; color: black">The query returns </span>
+<font face="Tahoma,sans-serif">1 (finished) or 0 (not finished).</font></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b>
+<font face="Tahoma,sans-serif" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma,sans-serif" size="2">The query below returns 1.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma,sans-serif" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma,sans-serif" size="2">ANYS</font></span><span style="background-color: #d9d9d9"><font face="Tahoma,sans-serif" size="2">:DONE</font><font face="Tahoma,sans-serif" size="2">?</font></span></p>
+
+</body>
+
+</html>

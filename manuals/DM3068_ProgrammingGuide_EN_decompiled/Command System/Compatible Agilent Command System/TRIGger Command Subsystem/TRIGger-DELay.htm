@@ -1,0 +1,122 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>TRIGger:DELay</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">TRIGger:DELay</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">TRIGger:DELay {&lt;seconds&gt;|MIN|MAX}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">TRIGger:DELay? [MIN|MAX]</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command sets the trigger delay time of the mutlimeter. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the trigger delay time of the multimeter. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="40%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="133" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="198" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="77" height="22">
+<font face="Tahoma" size="2">&lt;seconds&gt;</font></td>
+		<td width="56" height="22"><font face="Tahoma" size="2">Real</font></td>
+		<td width="133" height="22"><font face="Tahoma" size="2">1s to 3600s</font></td>
+		<td width="198" height="22"><font size="2"><font face="Tahoma">Auto 
+		Delay Time</font><b><sup><font face="Tahoma">1</font></sup></b></font></td>
+	</tr>
+	</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2"><font face="Tahoma">Note</font><sup><b><font face="Tahoma">1</font></b></sup><font face="Tahoma">: 
+The auto delay time is determined by several parameters such as the measurement 
+function, range, integral time and AC filter. </font></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">Note the relation and difference 
+between this command and the <a href="../../RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-AUTO-INTErval.htm">:TRIGger:AUTO:INTErval</a></font><font size="2"><font face="Tahoma"> 
+command in </font><b><font face="Bookman Old Style">RIGOL</font></b><font face="Tahoma"> 
+Command Set: both the two commands set the trigger delay time; this command is 
+applicable to all the trigger sources (</font></font><font face="Tahoma" size="2">BUS, IMM, EXT</font><font size="2"><span style="font-family: Tahoma"> 
+or </span><font face="Tahoma">INT, refer to the </font></font><a href="TRIGger-SOURce.htm"><font size="2" face="Tahoma">TRIGger:SOURce</font></a><font size="2" face="Tahoma" color="#000000"> 
+command) while the latter is only available when the trigger source is </font>
+<font face="Tahoma" size="2">AUTO (refer to the </font><a href="../../RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-SOURce.htm"><font size="2" face="Tahoma">:TRIGger:SOURce</font></a><font size="2" face="Tahoma" color="#000000"> 
+command).</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span style="font-family: Tahoma; color: black"><font size="2">The query returns 
+the trigger delay time in scientific notation. </font></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the trigger delay time to 2s.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TRIG</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DEL 
+2 </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns 2.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TRIG</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DEL?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="TRIGger-DELay-AUTO.htm">TRIGger:DELay:AUTO</a><br>
+<a href="TRIGger-SOURce.htm">TRIGger:SOURce</a></font></p>
+<p style="margin-top: 0; margin-bottom: 0; line-height:150%"><font size="2" face="Tahoma">
+<a href="../../RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-AUTO-INTErval.htm">:TRIGger:AUTO:INTErval</a>（RIGOL）</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../../RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-SOURce.htm">
+:TRIGger:SOURce</a>（RIGOL）</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

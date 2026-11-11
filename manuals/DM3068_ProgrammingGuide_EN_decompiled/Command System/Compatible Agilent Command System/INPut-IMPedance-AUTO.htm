@@ -1,0 +1,126 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>INPut:IMPedance:AUTO</title>
+</head>
+
+<body>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="4" color="#0000FF">INPut:IMPedance:AUTO</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">INPut:IMPedance:AUTO &lt;bool&gt;</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">INPut:IMPedance:AUTO?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command enables or disables the auto mode of DC input impedance. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the status of the auto mode of DC input impedance. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="44%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="111" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="110" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="77">
+<font face="Tahoma" size="2">&lt;bool&gt;</font></td>
+		<td width="104"><font size="2" face="Tahoma">Bool</font></td>
+		<td width="161">
+		<span lang="PT-BR" style="COLOR: black; FONT-FAMILY: Tahoma">
+		<font size="2">{{0|OFF}|{1|ON}}</font></span></td>
+		<td width="147"><font face="Tahoma" size="2">OFF|0</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" face="Tahoma">When auto mode is disabled (OFF|0), the DC input 
+impedance is fixed at </font><font size="2">
+<span lang="EN-US" style="font-family: Tahoma; color: black">10MΩ</span><span style="font-family: Tahoma; color: black"> 
+for all ranges of DCV measurement. </span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" face="Tahoma">When auto mode is enabled (ON|1), the DC input 
+impedance is </font>
+<span lang="EN-US" style="font-family: Tahoma; color: black"><font size="2">set 
+to &gt;10GΩ 
+for </font></span><font size="2">
+<span lang="EN-US" style="font-family: Tahoma; color: black">200mV</span><span style="font-family: Tahoma; color: black">, </span>
+<span lang="EN-US" style="font-family: Tahoma; color: black">2V</span><span style="font-family: Tahoma; color: black"> 
+and </span></font><span lang="EN-US" style="font-family: Tahoma; color: black"><font size="2">
+20V ranges and 10MΩ for </font></span><font size="2">
+<span lang="EN-US" style="font-family: Tahoma; color: black">200V</span><span style="font-family: Tahoma; color: black"> 
+and </span></font><span lang="EN-US" style="font-family: Tahoma; color: black"><font size="2">1000V 
+ranges. </font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns </span></font><font face="Tahoma" size="2">1 
+(ON) or 0 (OFF).</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below enables the auto mode of DC input impedance.&nbsp; </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">INP:IMP:AUTO ON</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 1.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">INP:IMP:AUTO?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="CONFigure%20Command%20Subsystem/CONFigure-VOLTage-DC.htm">
+CONFigure:VOLTage:DC</a></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-IMPedance-AUTO.htm">[SENSe:]VOLTage:DC:IMPedance:AUTO</a><br>
+　</font></p>
+
+</body>
+
+</html>

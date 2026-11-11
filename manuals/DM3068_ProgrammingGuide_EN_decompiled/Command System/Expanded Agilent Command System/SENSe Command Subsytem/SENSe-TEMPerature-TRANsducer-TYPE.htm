@@ -1,0 +1,96 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]TEMPerature:TRANsducer:TYPE</title>
+</head>
+
+<body>
+
+<p><b>
+<font size="4" face="Tahoma" color="#0000FF">[SENSe:]</font></b><b><font size="4" face="Tahoma" color="#0000FF">TEMPerature:TRANsducer:TYPE</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:TRANsducer:TYPE &lt;probe_type&gt;
+</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:TRANsducer:TYPE? </font></span>
+</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+command sets the sensor type in temperature measurement.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+The query command queries the sensor type in temperature measurement.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1">
+	<tr>
+		<td width="100" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="96" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="232" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="113" bgcolor="#C0C0C0"><b><font face="Tahoma" size="2">
+		Default</font></b></td>
+	</tr>
+	<tr>
+		<td width="100">
+<font face="Tahoma" size="2">&lt;</font><span lang="EN-US"><font size="2" face="Tahoma">probe_type</font></span><font face="Tahoma" size="2">&gt;</font></td>
+		<td width="90"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="314">
+		<font size="2" face="Tahoma">{FRTD|RTD|FTHermistor|THERmistor|TC|ANY}</font></td>
+		<td width="152"><font face="Tahoma" size="2">ANY</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">This 
+command also sets the gate times of FREQ and PERIOD measurements.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">When the 
+instrument is resorted to factory setting (<a href="../../Common%20Command%20System/IEEE%20488.2%20Common%20Commands/RST.htm">*RST</a> 
+), the sensor type is ANY by default.</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the current 
+sensor type (</span></font><font size="2" face="Tahoma">FRTD, RTD, FTH, THER, TC 
+or ANY).</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the sensor type in temperature measurement to FRTD.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">TEMP:TRAN:TYPE FRTD</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns FRTD.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">TEMP:TRAN:TYPE?</span></font></p>
+
+</body>
+
+</html>

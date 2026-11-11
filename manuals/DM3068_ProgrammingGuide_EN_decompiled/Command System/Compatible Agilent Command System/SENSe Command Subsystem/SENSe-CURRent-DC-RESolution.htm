@@ -1,0 +1,162 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]CURRent:DC:RESolution</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">[SENSe:]CURRent:DC:RESolution</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]CURRent:DC:RESolution {&lt;resolution&gt;|MIN|MAX}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]CURRent:DC:RESolution? [MIN|MAX]</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command sets the resolution for DC current measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the resolution for DC current measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="60%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="231" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="338" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="80" align="justify">
+<font face="Tahoma" size="2">&lt;resolution&gt;</font></td>
+		<td width="79" align="justify"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="231" align="justify">
+		<p align="justify"><font face="Tahoma" size="2">As shown in the table 
+		below</font></td>
+		<td width="338" align="justify"><font size="2"><font face="Tahoma">
+		0.1ppm×Range (10PLC Integral Time)</font><b><sup><font face="Tahoma">1</font></sup></b></font></td>
+		</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2">
+<font face="Tahoma">Note</font><sup><b><font face="Tahoma">1</font></b></sup><font face="Tahoma">:
+</font></font><font face="Tahoma" size="2">1ppm = 0.000001, represents &quot;one 
+millionth of&quot;; 1PLC 
+= 0.02s.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">The resolution is related to the integral time as shown in the table below.
+</font></p>
+<table border="1" height="106">
+	<tr>
+		<td width="164" bgcolor="#C0C0C0" align="justify">
+		<font size="2" face="Tahoma"><b>Integral Time</b></font></td>
+		<td width="213" bgcolor="#C0C0C0" align="justify">
+		<font size="2" face="Tahoma"><b>Resolution</b></font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">0.006PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">6ppm×Range 
+		(MAX)</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">0.02PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">3ppm×Range</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">0.06PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		1.5ppm×Range</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">0.2PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		0.7ppm×Range</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">1PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		0.3ppm×Range</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">2PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		0.2ppm×Range</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">10PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		0.1ppm×Range&nbsp;&nbsp;&nbsp; 
+		</font></td>
+	</tr>
+	<tr>
+		<td width="164" align="justify">
+<font face="Tahoma" size="2">100PLC</font></td>
+		<td width="213" align="justify"><font face="Tahoma" size="2">
+		0.03ppm×Range (MIN)</font></td>
+	</tr>
+	</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the current 
+resolution in scientific notation. </span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below selects the minimum resolution (the current range is 200mA) 
+for DC current measurement. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">CURR</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DC:RES 
+MIN</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 6.00000000E-09, namely 0.03ppm×Range.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">CURR</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:DC:RES?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Command</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+<a href="../CONFigure%20Command%20Subsystem/CONFigure-CURRent-DC.htm">CONFigure:CURRent:DC</a></font></p>
+
+</body>
+
+</html>

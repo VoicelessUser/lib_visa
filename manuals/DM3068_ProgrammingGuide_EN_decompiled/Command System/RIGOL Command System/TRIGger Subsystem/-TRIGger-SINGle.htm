@@ -1,0 +1,121 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:TRIGger:SINGle</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">
+:TRIGger:SINGle</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:TRIGger:SINGle {&lt;value&gt;|MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:TRIGger:SINGle?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">This 
+command sets the number of samples of single trigger. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the number of samples of single trigger. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="47%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="111" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="229" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value </b></font><b><font size="2" face="Tahoma">(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="83">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="66"><font size="2" face="Tahoma">Integer</font></td>
+		<td width="111"><font face="Tahoma" size="2">1 to 50000</font></td>
+		<td width="229"><font face="Tahoma" size="2">1</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">1 The multimeter reads specified number of readings 
+every time it receives a trigger signal. </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma" size="2">2 Note the relation and difference 
+between this command and the <a href="../../Compatible%20Agilent%20Command%20System/SAMPle-COUNt.htm">SAMPle:COUNt</a></font><font face="Tahoma" size="2"> 
+command in Compatible Agilent Command Set: both the two commands set the 
+number of samples of single trigger; this command is only available when the 
+trigger source is SINGLE (refer to the </font><a href="-TRIGger-SOURce.htm"><font size="2" face="Tahoma">:TRIGger:SOURce</font></a><font size="2" face="Tahoma" color="#000000"> 
+command) while the latter is applicable to all the trigger sources (</font><font face="Tahoma" size="2">BUS, IMM, EXT</font><font size="2"><span style="font-family: Tahoma"> 
+or </span><font face="Tahoma">INT, refer to the </font></font><a href="../../Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SOURce.htm"><font size="2" face="Tahoma">TRIGger:SOURce</font></a><font size="2" face="Tahoma" color="#000000"> 
+command).</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2"><span style="font-family: Tahoma">The query returns any integer 
+between </span></font><font face="Tahoma" size="2">1 and 50000.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the number of samples of single trigger to 20.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:TRIG:SING 20</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 20.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:TRIG:SING?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0; line-height:150%"><font size="2" face="Tahoma">
+<a href="-TRIGger-SINGle-TRIGgered.htm">:TRIGger:SINGle:TRIGgered</a></font></p>
+<p style="margin-top: 0; margin-bottom: 0; line-height:150%"><font size="2" face="Tahoma">
+<a href="-TRIGger-SOURce.htm">:TRIGger:SOURce</a></font></p>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">
+<a href="../../Compatible%20Agilent%20Command%20System/SAMPle-COUNt.htm">SAMPle:COUNt</a></font><font face="宋体" size="2">（</font><font face="Tahoma" size="2">Agilent</font><font face="宋体" size="2">）</font></p>
+
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+<a href="../../Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SOURce.htm">TRIGger:SOURce</a></font><font size="2" face="宋体">（</font><font size="2" face="Tahoma">Agilent</font><font size="2" face="宋体">）</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+　</p>
+
+</body>
+
+</html>

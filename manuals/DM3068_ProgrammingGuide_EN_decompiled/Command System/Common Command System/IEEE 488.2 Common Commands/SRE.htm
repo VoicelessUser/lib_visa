@@ -1,0 +1,193 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>*SRE</title>
+<style>
+<!--
+ table.MsoNormalTable
+	{mso-style-parent:"";
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif"}
+-->
+</style>
+</head>
+
+<body>
+
+<p><font size="4">
+<span style="font-family: Tahoma,sans-serif; color: #0000FF; font-weight: 700">
+*SRE</span></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif">
+<span style="font-weight: 700">Syntax</span></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma,sans-serif" size="2">*SRE 
+&lt;value&gt; <br>
+*SRE?</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif">
+<span style="font-weight: 700">Description</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="color: black; font-family: Tahoma,sans-serif">This command sets enable register 
+for the status byte register to generate a service request.</span></font></p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma,sans-serif">The query command queries the enable 
+register for the status byte register.</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif"><b>Parameter</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<table border="1" width="40%">
+	<tr>
+		<td width="69" bgcolor="#C0C0C0">
+		<font size="2" face="Tahoma,sans-serif"><b>Name</b></font></td>
+		<td width="58" bgcolor="#C0C0C0">
+		<font size="2" face="Tahoma,sans-serif"><b>Type</b></font></td>
+		<td width="79" bgcolor="#C0C0C0">
+		<font size="2" face="Tahoma,sans-serif"><b>Range</b></font></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma,sans-serif"><b>Default 
+		Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="51">
+<font face="Tahoma,sans-serif" size="2">&lt;value&gt;</font></td>
+		<td width="68"><font size="2" face="Tahoma,sans-serif">Integer</font></td>
+		<td width="95"><font face="Tahoma,sans-serif" size="2">0 to 255</font></td>
+		<td><font size="2" face="Tahoma,sans-serif">0</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif"><b>Explanation</b></font></p>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">
+　</p>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">
+<span style="color: black; font-family: Tahoma,sans-serif"><font size="2">The 
+definition of each bit in the status byte register is as shown in the table 
+below. Wherein, bit 0 and bit 1 are not used and are always treated as </font></span>
+<font size="2"><font face="Tahoma,sans-serif">0</font><span style="font-family: Tahoma,sans-serif">, 
+bit 6 is no need to set, therefore, the </span><font face="Tahoma,sans-serif">range of &lt;value&gt; are the 
+decimal numbers corresponding to the binary numbers ranging from 00000000 (0 in 
+decimal) to 11111111</font><span style="font-family: Tahoma,sans-serif"> (</span><font face="Tahoma,sans-serif">255 
+in </font><span style="font-family: Tahoma,sans-serif">decimal)</span><font face="Tahoma,sans-serif"> 
+and of which the bit 0, bit 1 and bit 6 are 0</font><span style="font-family: Tahoma,sans-serif">.</span></font></p>
+<table border="1" width="37%">
+	<tr>
+		<td bgcolor="#C0C0C0" width="48">
+		<font size="2" face="Tahoma,sans-serif"><b>Bit</b></font></td>
+		<td bgcolor="#C0C0C0" width="72">
+		<font size="2" face="Tahoma,sans-serif"><b>Weights</b></font></td>
+		<td bgcolor="#C0C0C0"><b>
+		<span style="font-size: 10.0pt; font-family: 宋体">名称</span></b></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma,sans-serif"><b>Enable</b></font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">7</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">128</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		OPE</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Standard Operation Summary</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">6</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">64</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		RQS</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Request Service</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">5</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">32</font></td>
+		<td>
+		<p class="MsoNormal">
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		ESB</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Standard Event Summary</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">4</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">16</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		MAV</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Message Available Summary</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">3</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">8</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		QUES</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Questionable Data Summary</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">2</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">4</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		EQ</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Error Queue</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">1</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">Not Used</font></td>
+		<td>
+		<p class="MsoNormal">
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		--</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma,sans-serif" size="2">0</font></td>
+		<td width="72"><font face="Tahoma,sans-serif" size="2">Not Used</font></td>
+		<td>
+		<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;,&quot;sans-serif&quot;">
+		--</span></td>
+		<td><font face="Tahoma,sans-serif" size="2">Not Used</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma,sans-serif"><b>Return Format</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma,sans-serif" size="2">The query returns an integer which 
+equals to the sum of the weights of all the bits that have already been set in 
+the register. For example, the query returns 144 if bit 4 (16 in decimal) and 
+bit 7 (128 in decimal) are enabled.</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma,sans-serif" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma,sans-serif" size="2">The command below enables bit 4 (16 in 
+decimal) of the enable register.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma,sans-serif" size="2"><br>
+</font></span><font face="Tahoma,sans-serif" size="2">
+<span style="background-color: #d9d9d9">*SRE 
+16</span></font><span lang="pt-br"><font face="Tahoma,sans-serif" size="2"><br>
+<br>
+</font></span><font face="Tahoma,sans-serif" size="2">The query below returns 
+16.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma,sans-serif" size="2"><br>
+</font></span><font face="Tahoma,sans-serif" size="2">
+<span style="background-color: #d9d9d9">*SRE?</span></font></p>
+
+</body>
+
+</html>

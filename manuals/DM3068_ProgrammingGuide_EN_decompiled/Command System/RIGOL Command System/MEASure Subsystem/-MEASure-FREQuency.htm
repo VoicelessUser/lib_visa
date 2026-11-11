@@ -1,0 +1,122 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:MEASure:FREQuency</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">:MEASure:FREQuency</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:MEASure:FREQuency {&lt;range&gt;|MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command sets the voltage range of the input signal under frequency 
+measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="40%">
+	<tr>
+		<td width="60" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="85" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="98" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Default Value </b></font><b><font size="2" face="Tahoma">
+		(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="60">
+<font face="Tahoma" size="2">&lt;range&gt;</font></td>
+		<td width="68"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="98">
+		<span lang="EN-US" style="font-family: Tahoma">
+		<font size="2">0</font></span><font size="2"><span style="font-family: Tahoma" lang="en-us">|1|2|3|4</span></font></td>
+		<td><span lang="en-us"><font size="2">
+		<span style="font-family: Tahoma">2</span></font></span></td>
+	</tr>
+</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+measurable frequency range is from 3Hz to 1MHz. The corresponding relations 
+between the values of the parameter and ranges are as 
+shown in the table below. Use the </font><a href="-MEASure-FREQuency-RANGe-.htm"><font face="Tahoma" size="2">:MEASure:FREQuency:RANGe?</font></a><font face="Tahoma" size="2">&nbsp;command to query the current range 
+setting.</font></p>
+<table border="1" width="21%">
+	<tr>
+		<td width="108" bgcolor="#C0C0C0" align="left">
+		<font size="2" face="Tahoma"><b>Parameter</b></font></td>
+		<td width="143" bgcolor="#C0C0C0" align="left">
+		<font size="2" face="Tahoma"><b>Range</b></font></td>
+	</tr>
+	<tr>
+		<td width="108" align="left">
+<font face="Tahoma" size="2">0</font></td>
+		<td width="143" align="left"><font size="2" face="Tahoma">200mV (MIN)</font></td>
+	</tr>
+	<tr>
+		<td width="108" align="left">
+<font face="Tahoma" size="2">1</font></td>
+		<td width="143" align="left"><font face="Tahoma" size="2">2V</font></td>
+	</tr>
+	<tr>
+		<td width="108" align="left">
+<font face="Tahoma" size="2">2</font></td>
+		<td width="143" align="left"><font face="Tahoma" size="2">20V (DEF)</font></td>
+	</tr>
+	<tr>
+		<td width="108" align="left">
+<font face="Tahoma" size="2">3</font></td>
+		<td width="143" align="left"><font face="Tahoma" size="2">200V</font></td>
+	</tr>
+	<tr>
+		<td width="108" align="left">
+<font face="Tahoma" size="2">4</font></td>
+		<td width="143" align="left"><font face="Tahoma" size="2">750V (MAX)</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<font face="Tahoma" size="2">The command below sets the voltage range under frequency measurement to 200V.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:MEAS:FREQ 3</span></font></p>
+
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">
+<a href="-MEASure.htm">:MEASure MANU</a></font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">
+<a href="-MEASure-FREQuency-.htm">:MEASure:FREQuency?</a></font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">
+<a href="-MEASure-FREQuency-RANGe-.htm">:MEASure:FREQuency:RANGe? </a></font>
+</p>
+
+</body>
+
+</html>

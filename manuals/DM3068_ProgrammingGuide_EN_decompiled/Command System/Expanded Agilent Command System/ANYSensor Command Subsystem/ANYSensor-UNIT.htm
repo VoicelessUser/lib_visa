@@ -1,0 +1,101 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>ANYSensor:UNIT</title>
+</head>
+
+<body>
+
+<p><font face="Tahoma" color="#0000FF" size="4"><b>ANYSensor:UNIT</b></font><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Syntax</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma"><span lang="EN-US"><font size="2">ANYSensor:UNIT &quot;&lt;unit&gt;&quot;</font></span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma"><span lang="EN-US"><font size="2">ANYSensor:UNIT?</font></span></font><span lang="EN-US"><font size="2" face="Tahoma">&nbsp;</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Description</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">Set 
+the unit of the sensor.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+Query the unit of the sensor.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="581">
+	<tr>
+		<td width="70" bgcolor="#C0C0C0" align="center">
+		<p align="left"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="204" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="285" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+	</tr>
+	<tr>
+		<td width="70">
+<font face="Tahoma" size="2">&lt;</font><font face="Tahoma"><span lang="EN-US"><font size="2">unit</font></span></font><font face="Tahoma" size="2">&gt;</font></td>
+		<td width="204"><font size="2" face="Tahoma">ASCII character string</font></td>
+		<td width="285">
+		<font size="2" face="Tahoma">The length can not exceed 2 characters</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<b><font face="Tahoma,sans-serif" size="2" color="#0000FF">Explanation</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma,sans-serif" size="2">The unit set by this command becomes 
+valid only after finishing the configuration and sending the </font>
+<font face="Tahoma"><span lang="EN-US"><font size="2">
+<a href="ANYSensor-APPLy%201.htm">ANYSensor:APPLy 1</a></font></span></font><font face="Tahoma,sans-serif" size="2"> 
+command.</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query returns the unit of the current sensor.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b>
+<font face="Tahoma" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the unit of the current sensor to mV.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">ANYS</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:UNIT </span></font>
+<span style="background-color: #D9D9D9"><font face="Tahoma" size="2">&quot;mV&quot;</font></span><font face="Tahoma" size="2"><span lang="pt-br"><br>
+<br>
+</span>The query below returns &quot;mV&quot;.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">ANYS</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:UNIT?</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<br>
+　</font></p>
+
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>COMP</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">COMP</font></b><font size="2" face="Tahoma">
+<br>
+　</font></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><b>
+<font color="#0000FF" size="2" face="Tahoma">Syntax&nbsp;&nbsp; </font></b></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">COMP</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">COMP?</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<font face="Tahoma">This command enables the </font>
+<span style="font-family: Tahoma">COMP function modifier. </span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">The query command queries the last compare result. </font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF"><b><span style="font-family: Tahoma">Explanation</span></b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" face="Tahoma">After the modifier is enabled, the multimeter 
+switches to dual-display mode with the primary display displaying the measurement 
+reading and the secondary display displaying the compare result. </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" face="Tahoma">The reading hold function is enabled automatically 
+(use the </font><span lang="PT-BR" style="font-family: Tahoma"><font size="2"><a href="../Function%20Modifier%20Commands%20and%20Queries/HOLDCLR.htm">HOLDCLR</a></font></span><font size="2"><span style="font-family: Tahoma"> 
+command to disable the reading hold function). At this point, the query command
+</span></font><font size="2" face="Tahoma"><a href="../Function%20Modifier%20Commands%20and%20Queries/MOD-.htm">MOD?<span style="text-decoration: none">
+</span> </a></font>
+<font size="2"><span style="font-family: Tahoma">returns 68.</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<span style="font-family: Tahoma"><font size="2">The query returns the last 
+compare result:</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2"><span style="font-family: Tahoma">Returns </span>
+<span lang="PT-BR" style="font-family: Tahoma; color: black">HI</span><span style="font-family: Tahoma; color: black"> 
+if the measurement reading is above the upper limit of the compare range;</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<span style="font-family: Tahoma; color: black"><font size="2">Returns </font></span>
+<span lang="PT-BR" style="font-family: Tahoma; color: black"><font size="2">LO</font></span><font size="2"><span style="font-family: Tahoma; color: black"> 
+if the measurement reading is below the lower limit of the compare range;</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<span style="font-family: Tahoma; color: black"><font size="2">Returns </font></span>
+<font size="2"><span lang="PT-BR" style="font-family: Tahoma; color: black">PASS</span><span style="font-family: Tahoma; color: black"> 
+if the measurement reading is within the compare range;</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<span style="font-family: Tahoma; color: black"><font size="2">Returns — if 
+the measurement has not been finished. </font></span></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+<a href="COMPCLR.htm">COMPCLR </a><br>
+<a href="COMPHI.htm">COMPHI</a><br>
+<a href="COMPLO.htm">COMPLO</a></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+<a href="../Function%20Modifier%20Commands%20and%20Queries/HOLD.htm">HOLD </a><br>
+<a href="../Function%20Modifier%20Commands%20and%20Queries/HOLDCLR.htm">HOLDCLR </a></font></p>
+<p class="MsoNormal" style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+<a href="../Function%20Modifier%20Commands%20and%20Queries/MOD-.htm">MOD? </a></font></p>
+
+</body>
+
+</html>

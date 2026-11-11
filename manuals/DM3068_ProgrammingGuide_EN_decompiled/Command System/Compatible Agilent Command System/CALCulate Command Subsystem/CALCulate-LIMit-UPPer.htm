@@ -1,0 +1,125 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>CALCulate:LIMit:UPPer</title>
+</head>
+
+<body>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<b>
+<font face="Tahoma" size="4" color="#0000FF">CALCulate:LIMit:UPPer</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">CALCulate:LIMit:UPPer {&lt;value&gt;|MIN|MAX}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">CALCulate:LIMit:UPPer? [MIN|MAX]</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">This 
+command sets the upper limit of P/F operation. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query command queries the current upper limit of P/F operation. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="56%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="386" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="135" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="70" align="left">
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="66" align="left">
+		<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+		Real</font></td>
+		<td width="386" align="left">
+		<p style="margin-top: 0px; margin-bottom: 0px">
+		<font face="Tahoma" size="2">-110% to 110% of the maximum range of </font><span style="font-family: Tahoma; color: black">
+		<font size="2">the measurement function currently selected</font></span></td>
+		<td width="135" align="left">
+		<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">
+		0</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">The 
+upper limit can not be lower than the current lower limit (the <a href="CALCulate-LIMit-LOWer.htm">CALCulate:LIMit:LOWer</a> 
+command).</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">The unit 
+of the limit is determined by the current measurement function. </font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">Use the<a href="CALCulate-FUNCtion.htm"><span style="text-decoration: none">
+</span>CALCulate:FUNCtion</a></font><font face="Tahoma" size="2"> command to 
+select LIMit operation and the </font><a href="CALCulate-STATe.htm"><font face="Tahoma" size="2">CALCulate:STATe</font></a><font face="Tahoma" size="2"> 
+to enable the operation before using this command. </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span style="font-family: Tahoma; color: black"><font size="2">The query returns 
+the current upper limit in scientific notation. </font></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the upper limit of P/F operation to </font>
+<font size="2"><font face="Tahoma">5</font><span style="font-family: Tahoma">.</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">CALC:LIM:UPP 5</span></font><span lang="pt-br"><font face="Tahoma" size="2"><br>
+<br>
+</font></span><font face="Tahoma" size="2">
+The query below returns 5.000000E+00.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">CALC:LIM:UPP?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">
+<a href="CALCulate-FUNCtion.htm">CALCulate:FUNCtion</a></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font face="Tahoma" size="2">
+<a href="CALCulate-STATe.htm">CALCulate:STATe </a> </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">
+<a href="CALCulate-LIMit-LOWer.htm">CALCulate:LIMit:LOWer</a><br>
+　</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

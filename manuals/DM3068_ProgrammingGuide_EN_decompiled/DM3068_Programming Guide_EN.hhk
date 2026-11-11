@@ -1,0 +1,1441 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD>
+<BODY>
+<OBJECT type="text/site properties">
+</OBJECT>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*CLS">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/CLS.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*ESE">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/ESE.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*ESR">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/ESR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*IDN">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/IDN.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*OPC">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/OPC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*OPC">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/OPC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*PSC">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/PSC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*RST">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/RST.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*SRE">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/SRE.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*STB">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/STB.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*TRG">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/TRG.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*TST">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/TST.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="*WAI">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/WAI.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DB:REFErence">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DB-REFErence.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DB:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DB-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DB?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DB-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DBM:REFErence">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DBM-REFErence.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DBM:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DBM-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:DBM?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-DBM-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:FUNCtion">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-FUNCtion.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:PF:LOWEr">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-PF-LOWEr.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:PF:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-PF-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:PF:UPPEr">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-PF-UPPEr.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:PF?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-PF-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:REL:OFFSet">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-REL-OFFSet.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:REL:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-REL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:STATistic:AVERage?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-STATistic-AVERage-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:STATistic:COUNt?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-STATistic-COUNt-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:STATistic:MAX?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-STATistic-MAX-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:STATistic:MIN?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-STATistic-MIN-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":CALCulate:STATistic:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/-CALCulate-STATistic-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2:CLEar">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-CLEar.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2:FREQuency">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-FREQuency.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2:ON?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-ON-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2:VALUe1?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-VALUe1-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2:VALUe2? ">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-VALUE2-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion2?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/-FUNCtion2-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:CAPacitance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-CAPacitance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:CONTinuity">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-CONTinuity.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:CURRent:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-CURRent-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:CURRent:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-CURRent-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:DIODe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-DIODe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:FREQuency">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-FREQuency.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:FRESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-FRESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:PERiod">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-PERiod.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:RESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-RESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:VOLTage:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-VOLTage-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion:VOLTage:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-VOLTage-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":FUNCtion?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/-FUNCtion-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CAPacitance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CAPacitance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CAPacitance:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CAPacitance-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CAPacitance?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CAPacitance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CONTinuity">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CONTinuity.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CONTinuity?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CONTinuity-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:AC:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-AC-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:AC?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-AC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:DC:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-DC-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:CURRent:DC?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-CURRent-DC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:DIODe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-DIODe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FREQuency">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FREQuency.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FREQuency:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FREQuency-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FREQuency?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FREQuency-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FRESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FRESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FRESistance:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FRESistance-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:FRESistance?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-FRESistance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:PERiod">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-PERiod.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:PERiod:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-PERiod-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:PERiod?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-PERiod-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:RESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-RESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:RESistance:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-RESistance-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:RESistance?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-RESistance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:AC:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-AC-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:AC?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-AC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:DC:IMPEdance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-DC-IMPEdance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:DC:RANGe?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-DC-RANGe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure:VOLTage:DC?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-VOLTage-DC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":MEASure?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/-MEASure-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:CURRent:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-CURRent-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:CURRent:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-CURRent-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:FRESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-FRESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:RESistance">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-RESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:SENSor">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-SENSor.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:VOLTage:AC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-VOLTage-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":RATE:VOLTage:DC">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/-RATE-VOLTage-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:BEEPer">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-BEEPer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:BEEPer:STATe">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-BEEPer-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:CLOCk?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-CLOCk-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:CONFigure:DEFault">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-CONFigure-DEFault.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:CONFigure:POWEron">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-CONFigure-POWEron.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:DISPlay:BRIGht">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-DISPlay-BRIGht.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:DISPlay:CONTrast">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-DISPlay-CONTrast.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:DISPlay:INVErt">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-DISPlay-INVErt.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:EDITion?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-EDITion-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:FORMat:DECImal">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-FORMat-DECImal.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:FORMat:SEPArate">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-FORMat-SEPArate.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:LANGuage">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-LANGuage.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:MACAddr?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-MACAddr-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:OPENtimes?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-OPENtimes-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:SERIal?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-SERIal-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":SYSTem:TYPE?">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/-SYSTem-TYPE-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:AUTO:HOLD">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-AUTO-HOLD.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:AUTO:HOLD:SENSitivity">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-AUTO-HOLD-SENSitivity.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:AUTO:INTErval">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-AUTO-INTErval.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:EXT">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-EXT.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:SINGle">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-SINGle.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:SINGle:TRIGgered">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-SINGle-TRIGgered.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:SOURce">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-SOURce.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":TRIGger:VMComplete">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/-TRIGger-VMComplete.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:GPIB:ADDRess">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-GPIB-ADDRess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:AUTOip">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-AUTOip.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:DHCP">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-DHCP.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:DNS">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-DNS.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:GATEway">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-GATEway.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:IP">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-IP.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:MANUip">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-MANUip.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:LAN:MASK">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-LAN-MASK.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:RS232:BAUD">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-RS232-BAUD.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value=":UTILity:INTErface:RS232:PARIty">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/-UTILity-INTErface-RS232-PARIty.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="AAC">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/AAC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ADC">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/ADC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries/AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate Command Subsystem">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/CALCulate%20Subsystem/CALCulate%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:AVERage?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-AVERage-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:CLEar">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-CLEar.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:COUNt?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-COUNt-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:MAXimum?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-MAXimum-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:MINimum?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-MINimum-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:PTPeak?">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-PTPeak-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:AVERage:SDEViation?">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-AVERage-SDEViation-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:DB:REFerence">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-DB-REFerence.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:DBM:REFerence">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-DBM-REFerence.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:FUNCtion">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-FUNCtion.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:LIMit:LOWer">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-LIMit-LOWer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:LIMit:UPPer">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-LIMit-UPPer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:NULL:OFFSet">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-NULL-OFFSet.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CALCulate:STATe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CALCulate%20Command%20Subsystem/CALCulate-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CLR2">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/CLR2.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CMDSet">
+		<param name="Local" value="Command%20System/Common%20Command%20System/CMDSet.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Command Abbreviation">
+		<param name="Local" value="Introduction%20to%20SCPI/Command%20Abbreviation/Command%20Abbreviation.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Contact Us">
+		<param name="Local" value="Contact%20Us.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Command Qucik Reference A-Z">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/Command%20Qucik%20Reference%20A-Z.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Command System">
+		<param name="Local" value="Command%20System/Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Common Comand System">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/Common%20Comand%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Common Command System">
+		<param name="Local" value="Command%20System/Common%20Command%20System/Common%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="COMP">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compare%20Commands%20and%20Queries/COMP.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Compare Commands and Queries">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compare%20Commands%20and%20Queries/Compare%20Commands%20and%20Queries.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Compatible Agilent Command System">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/Compatible%20Agilent%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Compatible Agilent Command System">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/Compatible%20Agilent%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Compatible Fluke Command System">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/Compatible%20Fluke%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Compatible Fluke Command System">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compatible%20Fluke%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="COMPCLR">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compare%20Commands%20and%20Queries/COMPCLR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="COMPHI">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compare%20Commands%20and%20Queries/COMPHI.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="COMPLO">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Compare%20Commands%20and%20Queries/COMPLO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:CAPacitance">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/CONFigure-CAPacitance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:CONTinuity">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-CONTinuity.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:CURRent:AC">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-CURRent-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:CURRent:DC">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-CURRent-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:DIODe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-DIODe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:FREQuency">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-FREQuency.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:FRESistance">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-FRESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:PERiod">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-PERiod.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:RESistance">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-RESistance.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:VOLTage:AC">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-VOLTage-AC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure:VOLTage:DC">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-VOLTage-DC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONFigure?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="CONT">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/CONT.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DATA Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DATA%20Command%20Subsystem/DATA%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DATA:FEED RDG_STORE,{&quot;CALCulate&quot;|&quot;&quot;}">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DATA%20Command%20Subsystem/DATA-FEED%20RDG_STORE-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DATA:FEED?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DATA%20Command%20Subsystem/DATA-FEED-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DATA:POINts?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DATA%20Command%20Subsystem/DATA-POINts-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DB">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/DB.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DBCLR">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/DBCLR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DBREF">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/DBREF.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DIODE">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/DIODE.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DISPlay">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DISPlay%20Command%20Subsystem/DISPlay.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DISPlay Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DISPlay%20Command%20Subsystem/DISPlay%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DISPlay:TEXT">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DISPlay%20Command%20Subsystem/DISPlay-TEXT.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DISPlay:TEXT:CLEar">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/DISPlay%20Command%20Subsystem/DISPlay-TEXT-CLEar.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="DM3068 Digital Multimeter Programming Guide">
+		<param name="Local" value="Overview.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Expanded Agilent Command System">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/Expanded%20Agilent%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Expanded Agilent Command System">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/Expanded%20Agilent%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FETCh?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/FETCh-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FIXED">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries/FIXED.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FORMAT">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/FORMAT.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FREQ">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/FREQ.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FUNC">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/FUNC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Function Commands and Queries">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/Function%20Commands%20and%20Queries.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Function Modifier Commands and Queries">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/Function%20Modifier%20Commands%20and%20Queries.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FUNCtion Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion%20Subsystem/FUNCtion%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="FUNCtion2 Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/FUNCtion2%20Subsystem/FUNCtion2%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="HOLD">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/HOLD.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="HOLDCLR">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/HOLDCLR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="HOLDTHRESH">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/HOLDTHRESH.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="IEEE 488.2 Common Commands">
+		<param name="Local" value="Command%20System/Common%20Command%20System/IEEE%20488.2%20Common%20Commands/IEEE%20488.2%20Common%20Commands.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Index">
+		<param name="Local" value="index.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="INITiate">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/INITiate.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="INPut:IMPedance:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/INPut-IMPedance-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Introduction to SCPI">
+		<param name="Local" value="Introduction%20to%20SCPI/Introduction%20to%20SCPI.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="LabVIEW 8.6 Programming Demo">
+		<param name="Local" value="Programming%20Demos/LabVIEW%208.6%20Programming%20Demo.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MAX">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MAX.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MAXSET">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MAXSET.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEAS">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Measurement%20Queries/MEAS.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/MEASure%20Subsystem/MEASure%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:CAPacitance?">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/MEASure-CAPacitance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:CONTinuity?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-CONTinuity-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:CURRent:AC?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-CURRent-AC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:CURRent:DC?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-CURRent-DC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:DIODe?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-DIODe-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:FREQuency?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-FREQuency-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:FRESistance?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-FRESistance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:PERiod?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-PERiod-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:RESistance?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-RESistance-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:VOLTage:AC?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-VOLTage-AC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MEASure:VOLTage:DC?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/MEASure%20Command%20Subsystem/MEASure-VOLTage-DC-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Measurement Queries">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Measurement%20Queries/Measurement%20Queries.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MIN">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MIN.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MINSET">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MINSET.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MMCLR">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MMCLR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="MOD?">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/MOD-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="OHMS">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/OHMS.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Parameter Type">
+		<param name="Local" value="Introduction%20to%20SCPI/Parameter%20Type/Parameter%20Type.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Programming Demos">
+		<param name="Local" value="Programming%20Demos/Programming%20Demos.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Programming Examples">
+		<param name="Local" value="Programming Examples/Programming Examples.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Programming Preparations">
+		<param name="Local" value="Programming%20Demos/Programming%20Preparations.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RANGE">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries/RANGE.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Range and Measurement Rate Commands and Queries">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RATE">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Range%20and%20Measurement%20Rate%20Commands%20and%20Queries/RATE.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RATE Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RATE%20Subsystem/RATE%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="READ?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/READ-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="REL">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/REL.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RELCLR">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/RELCLR.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RELSET">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Modifier%20Commands%20and%20Queries/RELSET.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RIGOL Comand System">
+		<param name="Local" value="Command%20Qucik%20Reference%20A-Z/RIGOL%20Comand%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="RIGOL Command System">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/RIGOL%20Command%20System.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="ROUTe:TERMinals?">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/ROUTe-TERMinals-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SAMPle:COUNt">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SAMPle-COUNt.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SENSe Command Subsystem">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SENSe Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SERIAL?">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/SERIAL-.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus Subsystem">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:OPERation:CONDition?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-OPERation-CONDition.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:OPERation:ENABle">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-OPERation-ENABle.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:OPERation[:EVENt]?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-OPERation[-EVENt].htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:PRESet">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-PRESet.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:QUEStionable:CONDition?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-QUEStionable-CONDition.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:QUEStionable:ENABle">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-QUEStionable-ENABle.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="STATus:QUEStionable[:EVENt]?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/STATus%20Subsystem/STATus-QUEStionable[-EVENt].htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Symbol Description">
+		<param name="Local" value="Introduction%20to%20SCPI/Symbol%20Description/Symbol%20Description.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Syntax">
+		<param name="Local" value="Introduction%20to%20SCPI/Syntax/Syntax.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SYSTem%20Command%20Subsystem/SYSTem%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/SYSTem%20Subsystem/SYSTem%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem Subsystem">
+		<param name="Local" value="Command%20System/Common%20Command%20System/SYSTem%20Subsystem/SYSTem%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem:BEEPer">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SYSTem%20Command%20Subsystem/SYSTem-BEEPer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem:BEEPer:STATe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SYSTem%20Command%20Subsystem/SYSTem-BEEPer-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem:COMMunicate:GPIB:ADDRess">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SYSTem-COMMunicate-GPIB-ADDRess.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem:ERRor?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/SYSTem%20Subsystem/SYSTem-ERRor.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="SYSTem:VERSion?">
+		<param name="Local" value="Command%20System/Common%20Command%20System/SYSTem%20Subsystem/SYSTem-VERSion.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGGER">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/TRIGGER.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger Command Subsystem">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger Command Subsystem">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger%20Command%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/TRIGger%20Subsystem/TRIGger%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:COUNt">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-COUNt.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:DELay">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-DELay.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:DELay:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-DELay-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:LEVel">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-LEVel.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:SLOPe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SLOPe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="TRIGger:SOURce">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SOURce.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="UTILity Subsystem">
+		<param name="Local" value="Command%20System/RIGOL%20Command%20System/UTILity%20Subsystem/UTILity%20Subsystem.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="VAC">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/VAC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="VAL">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Measurement%20Queries/VAL.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="VDC">
+		<param name="Local" value="Command%20System/Compatible%20Fluke%20Command%20System/Function%20Commands%20and%20Queries/VDC.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Visual Basic 6.0 Programming Demo">
+		<param name="Local" value="Programming%20Demos/Visual%20Basic%206.0%20Programming%20Demo.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Visual C++ 6.0 Programming Demo">
+		<param name="Local" value="Programming%20Demos/Visual%20C++%206.0%20Programming%20Demo.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CAPacitance:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CAPacitance-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CAPacitance:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CAPacitance-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CAPacitance:RANGe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CAPacitance-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CAPacitance:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CAPacitance-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:BANDwidth">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-AC-BANDwidth.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-AC-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-AC-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:PEAK:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-AC-PEAK-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-AC-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-AC-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:AC:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENS-CURRent-AC-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:APERture:ENABled">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-APERture-ENABled.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:NPLCycles">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-DC-NPLCycles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:PEAK:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-PEAK-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-DC-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-DC-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-CURRent-DC-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]CURRent:DC:ZERO:AUTO">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-CURRent-DC-ZERO-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]DETector:BANDwidth">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-DETector-BANDwidth.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:APERture">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FREQuency-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FREQuency-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FREQuency-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FREQuency-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:RANGe:LOWer">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FREQuency-RANGe-LOWer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:VOLTage:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FREQuency-VOLTage-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FREQuency:VOLTage:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FREQuency-VOLTage-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FRESistance-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:APERture:ENABled">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FRESistance-APERture-ENABled.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:NPLCycles">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FRESistance-NPLCycles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FRESistance-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FRESistance-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:OCOMpensated">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-FRESistance-OCOMpensated.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FRESistance-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FRESistance-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FRESistance:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FRESistance-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]FUNCtion">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-FUNCtion.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:APERture">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-PERiod-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-PERiod-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-PERiod-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-PERiod-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:RANGe:LOWer">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-PERiod-RANGe-LOWer.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:VOLTage:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-PERiod-VOLTage-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]PERiod:VOLTage:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-PERiod-VOLTage-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:APERture:ENABled">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-APERture-ENABled.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:NPLCycles">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-RESistance-NPLCycles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:OCOMpensated">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-OCOMpensated.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-RESistance-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-RESistance-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-RESistance-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]RESistance:ZERO:AUTO">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-RESistance-ZERO-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:BANDwidth">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-AC-BANDwidth.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-AC-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-AC-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:PEAK:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-AC-PEAK-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-AC-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-AC-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:AC:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-AC-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:APERture">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-APERture.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:APERture:ENABle">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-APERture-ENABle.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:IMPedance:AUTO">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-IMPedance-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:NPLCycles">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-DC-NPLCycles.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:NULL:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-NULL-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:NULL:VALue">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-NULL-VALue.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:PEAK:STATe">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-PEAK-STATe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:RANGe">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-DC-RANGe.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:RANGe:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-DC-RANGe-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:RESolution">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-VOLTage-DC-RESolution.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]VOLTage:DC:ZERO:AUTO">
+		<param name="Local" value="Command%20System/Expanded%20Agilent%20Command%20System/SENSe%20Command%20Subsytem/SENSe-VOLTage-DC-ZERO-AUTO.htm">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="[SENSe:]ZERO:AUTO">
+		<param name="Local" value="Command%20System/Compatible%20Agilent%20Command%20System/SENSe%20Command%20Subsystem/SENSe-ZERO-AUTO.htm">
+		</OBJECT>
+</UL>
+</BODY>
+</HTML>

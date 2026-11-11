@@ -1,0 +1,138 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:RATE:FRESistance</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">:RATE:FRESistance</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:RATE:FRESistance {F|M|S}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:RATE:FRESistance?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">This 
+command sets the measurement rate for 4-wire resistance measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the measurement rate for 4-wire resistance measurement. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="26%">
+	<tr>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="113" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="176" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="74"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="118">
+<font face="Tahoma" size="2">F|M|S</font></td>
+		<td width="82"><font face="Tahoma" size="2">S</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">The corresponding relations 
+between the values of the parameter and measurement rates are as shown in the 
+table below</font><font size="2"><sup><b><font face="Tahoma">1</font></b></sup><font face="Tahoma">:</font></font></p>
+<table border="1" width="66%">
+	<tr>
+		<td width="150" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Parameter Value</b></font></td>
+		<td width="184" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Measurement Rate/s</b></font></td>
+		<td width="122" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Integral Time</b></font></td>
+		<td width="366" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Corresponding Setting of Instrument </b></font></td>
+	</tr>
+	<tr>
+		<td width="74">
+<font face="Tahoma" size="2">F</font></td>
+		<td width="118"><font face="Tahoma" size="2">2500 (3000)</font></td>
+		<td width="81"><font face="Tahoma" size="2">400 (333) us</font></td>
+		<td width="366"><font face="Tahoma" size="2">0.02NPLC</font></td>
+	</tr>
+	<tr>
+		<td width="74"><font face="Tahoma" size="2">M</font></td>
+		<td width="118"><font face="Tahoma" size="2">250 (300)</font></td>
+		<td width="81"><font face="Tahoma" size="2">4 (3.33) ms</font></td>
+		<td width="366"><font face="Tahoma" size="2">0.2NPLC</font></td>
+	</tr>
+	<tr>
+		<td width="74"><font face="Tahoma" size="2">S</font></td>
+		<td width="118"><font face="Tahoma" size="2">0.5 (0.6)</font></td>
+		<td width="81"><font face="Tahoma" size="2">2 (1.67) s</font></td>
+		<td width="366"><font face="Tahoma" size="2">100NPLC</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2"><font face="Tahoma">Note</font><sup><b><font face="Tahoma">1</font></b></sup><font face="Tahoma">: 
+the integral time is related to the power frequency, frequencies ranging from </font>
+<span lang="EN-US" style="font-family: Tahoma">55 
+Hz</span><span style="font-family: Tahoma"> to </span>
+<span lang="EN-US" style="font-family: Tahoma">66 
+Hz</span><span style="font-family: Tahoma"> are treated as </span>
+<span lang="EN-US" style="font-family: Tahoma">60 
+Hz</span><span style="font-family: Tahoma"> and other frequencies are treated as
+</span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2">50 
+Hz</font></span><font size="2"><span style="font-family: Tahoma">. In the table 
+above, the parameters enclosed in the parentheses are parameters under </span>
+</font><span lang="EN-US" style="font-family: Tahoma"><font size="2">60 
+Hz power frequency.</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">T</font><font size="2"><font face="Tahoma">he 
+query returns </font><span style="font-family: Tahoma">FAST</span><font face="Tahoma">,
+</font><span style="font-family: Tahoma">MEDIUM</span><font face="Tahoma"> or
+</font><span style="font-family: Tahoma">SLOW</span><font face="Tahoma">.</font></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the measurement rate to MEDIUM for 4-wire 
+resistance measurement function.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:RATE:FRES </span></font>
+<span style="background-color: #D9D9D9"><font face="Tahoma" size="2">M</font></span><font face="Tahoma" size="2"><span lang="pt-br"><br>
+<br>
+</span>The query below returns MEDIUM.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:RATE:FRES?</span></font></p>
+
+</body>
+
+</html>

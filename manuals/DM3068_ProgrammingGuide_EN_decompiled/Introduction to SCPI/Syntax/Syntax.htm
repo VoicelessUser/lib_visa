@@ -1,0 +1,58 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>命令格式</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" color="#0000FF" size="4">Syntax</font></b></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span lang="PT-BR" style="font-family: Tahoma"><font size="2">SCPI commands 
+present a hierarchical tree structure and contain multiple sub-systems, each of 
+which is made up of a root keyword and one or more sub-keywords. The command 
+string usually starts with </font></span><font size="2"><font face="Tahoma">&quot;</font><span lang="PT-BR" style="color: black; font-family: Tahoma">:</span><span style="color: black; font-family: Tahoma">&quot;</span><span lang="PT-BR" style="color: black; font-family: Tahoma">, 
+the keywords are separated by</span><font face="Tahoma"><span lang="PT-BR" style="COLOR: black">
+</span></font><span style="COLOR: black; FONT-FAMILY: Tahoma">&quot;</span><span lang="PT-BR" style="color: black; font-family: Tahoma">:</span><span style="color: black; font-family: Tahoma">&quot;
+</span><span lang="PT-BR" style="color: black; font-family: Tahoma">and are 
+followed by the parameter settings available, </span>
+<span style="color: black; font-family: Tahoma">&quot;</span><span lang="PT-BR" style="color: black; font-family: Tahoma">?</span><span style="color: black; font-family: Tahoma">&quot;</span><span lang="PT-BR" style="color: black; font-family: Tahoma"> 
+is added at the end of the command string to indicate query and the command and 
+parameter are separated by </span>
+<span style="color: black; font-family: Tahoma">&quot;</span><span lang="PT-BR" style="color: black; font-family: Tahoma">space</span><span style="color: black; font-family: Tahoma">&quot;</span></font><span lang="PT-BR" style="color: black; font-family: Tahoma"><font size="2">.</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">&nbsp;</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2"><span style="font-family: Tahoma">For example,</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="pt-br">
+<font size="2"><span style="font-family: Tahoma">
+:TRIGger:AUTO:INTErval? <br>
+:TRIGger:AUTO:INTErval &lt;value&gt;</span></font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span lang="PT-BR" style="font-family: Tahoma"><font size="2"><br>
+</font></span><span lang="pt-br"><font size="2">
+<span style="font-family: Tahoma; font-weight: 700">TRIGger</span></font></span><font size="2"><span style="font-family: Tahoma"> 
+is the root keyword of the command. </span>
+<span style="font-family: Tahoma; font-weight: 700" lang="pt-br">AUTO</span><span style="font-family: Tahoma"> 
+and </span><span style="font-family: Tahoma; font-weight: 700" lang="pt-br">INTErval</span><span style="font-family: Tahoma; font-weight: 700"> </span>
+<span style="font-family: Tahoma; ">are the second-level and third-level 
+keywords respectively. The command string starts with &quot;:</span><span style="font-family: Tahoma">&quot; 
+which separates the multiple-level keywords. &quot;</span><span lang="PT-BR" style="font-family: Tahoma; color: black">?</span><span style="font-family: Tahoma">&quot; 
+represents query and </span></font><span lang="pt-br"><font size="2">
+<span style="font-family: Tahoma; font-weight: 700">&lt;value&gt;</span></font></span><font size="2"><span style="font-family: Tahoma"> 
+represents parameters available for setting. The command </span>
+<span style="font-family: Tahoma; font-weight: 700" lang="pt-br">:TRIGger:AUTO:INTErval</span><span style="font-family: Tahoma"> 
+and parameter </span>
+<span style="font-family: Tahoma; font-weight: 700" lang="pt-br">&lt;value&gt;</span><span style="font-family: Tahoma; "> 
+are separated by &quot;space&quot;. </span></font><span style="font-family: Tahoma">
+<font size="2">&nbsp;The form of representation and the type of the parameter 
+are different in different commands. For detailed information, refer to the 
+introductions in <a href="../Symbol%20Description/Symbol%20Description.htm"><b>
+Symbol Description</b></a> and
+<a href="../Parameter%20Type/Parameter%20Type.htm"><b>Parameter Type</b></a>.</font></span></p>
+
+</body>
+
+</html>

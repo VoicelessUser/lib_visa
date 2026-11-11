@@ -1,0 +1,254 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>RANGE</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">RANGE</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><b>
+<font color="#0000FF" size="2" face="Tahoma">Syntax&nbsp;&nbsp; </font></b></p>
+
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">RANGE &lt;value range&gt;</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">RANGE1?</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">RANGE2?</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+This command sets the range for the measurement function on the primary display.</font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">The query commands query the current range 
+setting. </font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="38%">
+	<tr>
+		<td width="124" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="97" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="232" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+	</tr>
+	<tr>
+		<td width="124">
+<font face="Tahoma" size="2">&lt;</font><font size="2"><span style="font-family: Tahoma">value 
+range</span></font><font face="Tahoma" size="2">&gt;</font></td>
+		<td width="97"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="232">
+		<font face="Tahoma" size="2">1|2|3|4|5|6|7|8|9</font></td>
+	</tr>
+</table>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF"><b><span style="font-family: Tahoma">Explanation</span></b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">1 </font><font size="2">
+<span style="font-family: Tahoma">RANGE1? queries the range presently selected 
+on the primary display; RANGE2? queries the range presently selected on the 
+secondary display and if the secondary display is inactive, an execution error 
+is generated.</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2"><span style="font-family: Tahoma">2 </span></font>
+<font size="2" face="Tahoma">The corresponding relations between the values of 
+the parameter and ranges under different measurement functions are as shown in the 
+table below. </font></p>
+<table border="1" width="66%">
+	<tr>
+		<td width="198" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Parameter Value</b></font></td>
+		<td width="68" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">DCV</span></font></td>
+		<td width="133" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">ACV/FREQ/PERIOD</span></font></td>
+		<td width="117" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">2WR/4WR</span></font></td>
+		<td width="79" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">ACI</span></font></td>
+		<td width="79" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">DCI</span></font></td>
+		<td width="99" bgcolor="#C0C0C0"><font size="2">
+		<span style="font-family: Tahoma; font-weight:700">CAP</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">1</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">200mV</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">200mV</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">200Ω</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">200uA</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">200uA</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">2nF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">2</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">2V</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">2V</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">2kΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">2mA</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">2mA</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">20nF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">3</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">20V</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">20V</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">20kΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">20mA</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">20mA</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">200nF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">4</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">200V</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">200V</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">200kΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">200mA</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">200mA</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">2uF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">5</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">1000V</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">750V</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">2MΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">2A</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">2A</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">20uF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">6</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">20MΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">10A</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">10A</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">200uF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">7</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">100MΩ</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">2mF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">8</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">20mF</span></font></td>
+	</tr>
+	<tr>
+		<td width="198">
+<font size="2"><span style="font-family: Tahoma">9</span></font></td>
+		<td width="68"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="133"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="117"><font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="79">
+		<font size="2"><span style="font-family: Tahoma">----</span></font></td>
+		<td width="99">
+		<font size="2"><span style="font-family: Tahoma">100mF</span></font></td>
+	</tr>
+</table>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">The query returns </span></font><font face="Tahoma" size="2">1, 2, 3, 4, 5, 6, 7, 8 
+or 9</font><font size="2"><span style="font-family: Tahoma">. </span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">The command below sets the range to </font><font size="2"><span style="font-family: Tahoma">20V</span></font><font face="Tahoma" size="2"> 
+for DC voltage measurement</font><font face="Tahoma" size="2">.</font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span style="background-color: #D9D9D9"><font face="Tahoma" size="2">RANGE 3</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">The query below returns 3.</font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<span style="background-color: #D9D9D9"><font face="Tahoma" size="2">RANGE1?</font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+
+<p class="MsoNormal" style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma">
+<a href="FIXED.htm">FIXED </a><br>
+</font><span lang="en-us"><font size="2" face="Tahoma">
+<a href="../Function%20Commands%20and%20Queries/AAC.htm">AAC </a><br>
+<a href="../Function%20Commands%20and%20Queries/ADC.htm">ADC </a><br>
+<a href="../Function%20Commands%20and%20Queries/FREQ.htm">FREQ </a><br>
+<a href="../Function%20Commands%20and%20Queries/FUNC.htm">FUNC</a><br>
+<a href="../Function%20Commands%20and%20Queries/OHMS.htm">OHMS </a><br>
+<a href="../Function%20Commands%20and%20Queries/VAC.htm">VAC </a><br>
+<a href="../Function%20Commands%20and%20Queries/VDC.htm">VDC </a></font></span></p>
+
+</body>
+
+</html>

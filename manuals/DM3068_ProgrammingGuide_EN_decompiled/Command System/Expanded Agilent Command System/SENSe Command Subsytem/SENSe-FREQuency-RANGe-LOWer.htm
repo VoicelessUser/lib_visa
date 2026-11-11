@@ -1,0 +1,151 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]FREQuency:RANGe:LOWer</title>
+</head>
+
+<body>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<b>
+<font size="4" face="Tahoma" color="#0000FF">[SENSe:]FREQuency:RANGe:LOWer</font></b></p>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">　</p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]FREQuency:RANGe:LOWer {&lt;filter&gt;}MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">[SENSe:]FREQuency:RANGe:LOWer? [MIN|MAX]</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">This 
+command selects 
+the type of AC filter for FREQ measurement.&nbsp; </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the AC filter type currently selected. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="36%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="77" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="84" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="189" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value </b></font><b><font size="2" face="Tahoma">(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="44">
+<font face="Tahoma" size="2">&lt;filter&gt;</font></td>
+		<td width="77"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="84">
+		<p style="margin-top: 0; margin-bottom: 0" align="justify">
+		<font face="Tahoma" size="2">3|20|200</font></td>
+		<td width="189"><font face="Tahoma" size="2">20</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font face="Tahoma" size="2">This command 
+sets the filter type of both the FREQ measurement and the PERIOD measurement. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">
+<span lang="EN-US" style="FONT-FAMILY: Tahoma"><font size="2"> 
+DM3068</font></span><span style="font-family: Tahoma"><font size="2"> 
+provides three types of AC filters: Slow, Medium and Fast. The corresponding 
+relations between the values of the parameter and filter types are as shown in the table 
+below. You can set the parameter to the </font></span><font size="2">
+<span style="font-family: Tahoma">lowest desired frequency and the instrument 
+selects the appropriate filter. For example, </span></font><font face="Tahoma" size="2">
+the FREQ:RANG:LOW 
+15</font><font size="2"><span style="font-family: Tahoma"><b> </b>command sets 
+the lowest frequency to </span></font><font face="Tahoma" size="2">15Hz</font><font size="2"><span style="font-family: Tahoma"> 
+and the instrument selects Slow filter (</span></font><font face="Tahoma" size="2">3Hz).</font></p>
+<table width="37%" border="1">
+	<tr>
+		<td width="171" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Parameter Value</b></font></td>
+		<td width="154" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Filter 
+		Type</b></font></td>
+		<td width="184" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Filter 
+		Bandwidth</b></font></td>
+	</tr>
+	<tr>
+		<td align="justify" width="83"><font face="Tahoma" size="2">3</font></td>
+		<td width="154" align="justify">
+		<font size="2" face="Tahoma">Slow</font></td>
+		<td width="184" align="justify">
+		<font face="Tahoma" size="2">3Hz to 300kHz</font></td>
+	</tr>
+	<tr>
+		<td align="justify" width="83"><font face="Tahoma" size="2">20</font></td>
+		<td width="154" align="justify">
+		<font size="2" face="Tahoma">Medium</font></td>
+		<td width="184" align="justify">
+		<font face="Tahoma" size="2">20Hz to 300kHz</font></td>
+	</tr>
+	<tr>
+		<td align="justify" width="83">
+		<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px" align="justify">
+		<font face="Tahoma" size="2">200</font></td>
+		<td width="154" align="justify">
+		<font size="2" face="Tahoma">Fast</font></td>
+		<td width="184" align="justify">
+		<font face="Tahoma" size="2">200Hz to 300kHz</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the type (</span></font><font face="Tahoma" size="2">3, 20 
+or 200) </font><font size="2">
+<span style="font-family: Tahoma; color: black">of the current filter.</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below <span lang="pt-br">s</span>elects Medium filter(20Hz) for FREQ 
+measurement. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">FREQ</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:RANG:LOW 
+20</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 20.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">FREQ</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:RANG:LOW?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Command</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../../Compatible%20Agilent%20Command%20System/CONFigure%20Command%20Subsystem/CONFigure-FREQuency.htm">CONFigure:FREQuency</a></font></p>
+
+</body>
+
+</html>

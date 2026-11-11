@@ -1,0 +1,206 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:CALCulate:FUNCtion</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">:CALCulate:FUNCtion</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font face="Tahoma" size="2" color="#0000FF">Syntax</font></b></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:CALCulate:FUNCtion &lt;math&gt;</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:CALCulate:FUNCtion?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font face="Tahoma" size="2" color="#0000FF">Description</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command selects the type of math operation or disables math operation function. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the type of the math operation currently selected. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="53%">
+	<tr>
+		<td width="63" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="54" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="145" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td bgcolor="#C0C0C0"><b><font size="2" face="Tahoma">Default Value
+		</font></b></td>
+	</tr>
+	<tr>
+		<td width="65">
+<font face="Tahoma" size="2">&lt;math&gt;</font></td>
+		<td width="84"><font size="2" face="Tahoma">Discrete</font></td>
+		<td width="296"><font face="Tahoma" size="2">
+		NONE|REL|DB|DBM|MIN|MAX|AVERAGE|TOTAL|PF</font></td>
+		<td><font face="Tahoma" size="2">NONE</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">
+<font size="2" face="Tahoma">The values of the parameter &lt;math&gt;, their 
+corresponding math operations and measurement functions which support them are as 
+shown in the table below. </font></p>
+<table border="1" width="53%">
+	<tr>
+		<td bgcolor="#C0C0C0" width="67"><font size="2" face="Tahoma"><b>
+		Parameter</b></font></td>
+		<td bgcolor="#C0C0C0" width="232" colspan="2">
+		<font size="2" face="Tahoma"><b>Definition</b></font></td>
+		<td bgcolor="#C0C0C0" width="306"><font size="2" face="Tahoma"><b>
+		Measurement Functions</b></font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">NONE</font></td>
+		<td width="232" colspan="2"><font size="2" face="Tahoma">Disable 
+		the operation</font></td>
+		<td width="306"><font size="2" face="Tahoma">All functions</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">REL</font></td>
+		<td width="232" colspan="2"><font size="2" face="Tahoma">Relative 
+		operation</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">DB</font></td>
+		<td width="232" colspan="2"><font face="Tahoma" size="2">dB operation</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">DBM</font></td>
+		<td width="232" colspan="2"><font face="Tahoma" size="2">dBm operation</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">MIN</font></td>
+		<td width="204"><font size="2" face="Tahoma">Minimum</font></td>
+		<td width="22" rowspan="4">
+		<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+		Statistic operations</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">MAX</font></td>
+		<td width="204"><font size="2" face="Tahoma">Maximum</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">AVERAGE</font></td>
+		<td width="204"><font size="2" face="Tahoma">Average value</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+	</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">TOTAL</font></td>
+		<td width="204"><font size="2"><font face="Tahoma">Enable </font>
+		<span lang="EN-US" style="font-family: Tahoma">MIN</span><span style="font-family: Tahoma">,
+		</span><span lang="EN-US" style="font-family: Tahoma">MAX</span><span style="font-family: Tahoma"> 
+		and </span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2">
+		AVERAGE at the same time </font></span></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+		</tr>
+	<tr>
+		<td width="67"><font face="Tahoma" size="2">PF</font></td>
+		<td width="232" colspan="2"><font size="2" face="Tahoma">Limit operation</font></td>
+		<td width="306"><font size="2" face="Tahoma">DCV/ACV/DCI/ACI/OHM/CAP/FREQ/SENSOR</font></td>
+	</tr>
+</table>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span style="font-family: Tahoma; color: black"><font size="2">The query returns </font></span><font size="2">
+<span lang="PT-BR" style="font-family: Tahoma">REL</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">DB</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">DBM</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">MIN</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">MAX</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">AVERAGE</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">TOTAL</span><span style="font-family: Tahoma"> 
+or </span><span lang="PT-BR" style="font-family: Tahoma">PF</span><span style="font-family: Tahoma">, 
+returns a combination such as </span>
+<span lang="PT-BR" style="font-family: Tahoma">REL+PF</span><span style="font-family: Tahoma"> 
+when multiple operation functions are enabled at the same time and returns
+</span><span lang="PT-BR" style="font-family: Tahoma; color: black">NONE</span><span style="font-family: Tahoma; color: black"> 
+when all the operation functions are disabled. </span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below enables </font><font size="2">
+<span lang="PT-BR" style="font-family: Tahoma">PF</span><span style="font-family: Tahoma"> 
+operation.</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:FUNC PF </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns PF.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:FUNC?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below enables </font><font size="2">
+<span lang="PT-BR" style="font-family: Tahoma">REL</span><span style="font-family: Tahoma"> 
+operation. </span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:FUNC REL </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns PF + </font>
+<font size="2">
+<span lang="PT-BR" style="font-family: Tahoma">REL</span><font face="Tahoma">.</font></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:CALC:FUNC?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-DB-STATe.htm">:CALCulate:DB:STATe</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-DBM-STATe.htm">:CALCulate:DBM:STATe</a></font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+<a href="-CALCulate-PF-STATe.htm">:CALCulate:PF:STATe</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-REL-STATe.htm">:CALCulate:REL:STATe</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font size="2" face="Tahoma">
+<a href="-CALCulate-STATistic-STATe.htm">:CALCulate:STATistic:STATe</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

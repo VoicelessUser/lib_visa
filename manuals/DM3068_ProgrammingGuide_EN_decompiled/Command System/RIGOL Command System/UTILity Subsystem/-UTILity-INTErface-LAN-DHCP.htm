@@ -1,0 +1,124 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>:UTILity:INTErface:LAN:DHCP </title>
+</head>
+
+<body>
+
+<p><font face="Tahoma">
+<b><font color="#0000FF" size="4">:UTILity:INTErface:LAN:DHCP </font></b></font>
+<font size="2" face="Tahoma">
+<br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:UTILity:INTErface:LAN:DHCP &lt;bool&gt;</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">:UTILity:INTErface:LAN:DHCP?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">This 
+command enables or disables DHCP mode. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query command returns the status of DHCP.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0cm; margin-bottom: .0001pt; text-indent:0cm; line-height:normal; margin-left:0cm; margin-right:0cm">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="40%">
+	<tr>
+		<td width="83" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="66" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="111" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="110" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="56">
+<font face="Tahoma" size="2">&lt;bool&gt;</font></td>
+		<td width="65"><font size="2" face="Tahoma">Bool</font></td>
+		<td width="180">
+		<span lang="PT-BR" style="COLOR: black; FONT-FAMILY: Tahoma">
+		<font size="2">{{0|OFF}|{1|ON}}</font></span></td>
+		<td width="110"><font face="Tahoma" size="2">1|ON</font></td>
+	</tr>
+</table>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span lang="EN-US" style="font-family:&quot;Tahoma&quot;">
+There are three
+IP configuration modes: </span></font><font face="Tahoma" size="2">DHCP, Auto </font>
+<font size="2"><span lang="EN-US" style="font-family:&quot;Tahoma&quot;">IP</span><span style="font-family: Tahoma"> 
+and Manual </span><span lang="EN-US" style="font-family:
+&quot;Tahoma&quot;">IP</span><span style="font-family: Tahoma">;</span></font></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">The priority order (from high to low) of the 
+configuration modes is </span><span lang="EN-US" style="font-family:&quot;Tahoma&quot;">DHCP</span><span style="font-family: Tahoma">, 
+Auto </span><span lang="EN-US" style="font-family:&quot;Tahoma&quot;">IP</span><span style="font-family: Tahoma"> 
+and Manual </span><span lang="EN-US" style="font-family:
+&quot;Tahoma&quot;">IP</span><span style="font-family: Tahoma"> when all the 
+three configuration modes are ON.</span></font></p>
+<p style="margin-top: 0; margin-bottom: 0"><span style="font-family: Tahoma">
+<font size="2">The three </font></span>
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">IP configuration 
+modes can not be all set to OFF at the same time. </font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2"><span style="font-family: Tahoma">The query returns </span><font face="Tahoma">ON 
+or OFF</font><span style="font-family: Tahoma">.</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below disables DHCP.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:UTIL:INTE:LAN:DHCP 0 </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns OFF.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">:UTIL:INTE:LAN:DHCP?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="-UTILity-INTErface-LAN-AUTOip.htm">:UTILity:INTErface:LAN:AUTOip </a> <br>
+<a href="-UTILity-INTErface-LAN-MANUip.htm">:UTILity:INTErface:LAN:MANUip</a></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="-UTILity-INTErface-LAN-DNS.htm">:UTILity:INTErface:LAN:DNS</a></font></p>
+
+</body>
+
+</html>

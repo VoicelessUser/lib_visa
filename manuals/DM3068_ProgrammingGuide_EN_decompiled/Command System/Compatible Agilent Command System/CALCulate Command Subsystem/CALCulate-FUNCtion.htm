@@ -1,0 +1,128 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>CALCulate:FUNCtion</title>
+</head>
+
+<body>
+
+<p><b><font face="Tahoma" size="4" color="#0000FF">CALCulate:FUNCtion</font></b><font face="Tahoma" size="2"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">CALCulate:FUNCtion {NULL|DB|DBM|AVERage|LIMit}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">CALCulate:FUNCtion?</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">
+This command selects the math operation. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font size="2" face="Tahoma">The 
+query command queries the math operation selected. </font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="35%">
+	<tr>
+		<td width="145" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Parameter Value</b></font></td>
+		<td width="284" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Operation Type</b></font></td>
+	</tr>
+	<tr>
+		<td width="145">
+<font face="Tahoma" size="2">NULL</font></td>
+		<td width="284"><font size="2" face="Tahoma">Null Operation (Relative 
+		Operation)</font></td>
+	</tr>
+	<tr>
+		<td width="145">
+<font face="Tahoma" size="2">DB</font></td>
+		<td width="284"><font face="Tahoma" size="2">dB Operation</font></td>
+	</tr>
+	<tr>
+		<td width="145">
+<font face="Tahoma" size="2">DBM</font></td>
+		<td width="284"><font face="Tahoma" size="2">dBm Operation</font></td>
+	</tr>
+	<tr>
+		<td width="145">
+<font face="Tahoma" size="2">AVERage</font></td>
+		<td width="284"><font size="2" face="Tahoma">Statistic Operations</font></td>
+	</tr>
+	<tr>
+		<td width="145">
+<font face="Tahoma" size="2">LIMit</font></td>
+		<td width="284"><font face="Tahoma" size="2">Limit Operation (P/F 
+		Operation)</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2">
+<span style="font-family: Tahoma">The NULL operation in Agilent Command Set 
+corresponds to the relative operation (REL) in DM3068 Command Set and the LIMIT 
+operation to P/F</span><font face="Tahoma"> operation (no more repetition in the 
+following part).</font></font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">This 
+command only selects math operation type for multimeter and does not enable the 
+operation. After sending this command, you can enable the operation using the
+<a href="CALCulate-STATe.htm">CALCulate:STATe ON</a> command.&nbsp; </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span style="font-family: Tahoma; color: black"><font size="2">The query returns </font></span><font size="2">
+<span style="font-family: Tahoma">NULL, </span>
+<span lang="PT-BR" style="font-family: Tahoma">DB</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">DBM</span><span style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma">AVER</span><span style="font-family: Tahoma"> 
+or LIM.</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below selects DBM operation.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">CALC:FUNC DBM </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns DBM.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="background-color: #d9d9d9">CALC:FUNC?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Command</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font face="Tahoma" size="2">
+<a href="CALCulate-STATe.htm">CALCulate:STATe </a> </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

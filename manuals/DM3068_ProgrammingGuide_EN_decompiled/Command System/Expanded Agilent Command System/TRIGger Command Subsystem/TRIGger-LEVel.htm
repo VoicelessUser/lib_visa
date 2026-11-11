@@ -1,0 +1,114 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>TRIGger:LEVel</title>
+</head>
+
+<body>
+
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="4" color="#0000FF">TRIGger:LEVel</font></b></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Syntax</b></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">TRIGger:LEVel {&lt;level&gt;|MIN|MAX|DEF}</font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font face="Tahoma" size="2">TRIGger:LEVel? </font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Description</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">This 
+command sets the 
+level on which a trigger occurs when the trigger source is set to INTernal.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">The 
+query command queries the level.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">&nbsp;</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="702">
+	<tr>
+		<td width="73" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="138" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="281" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="182" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>
+		Default Value </b></font><b><font size="2" face="Tahoma">(DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="73">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="138"><font size="2" face="Tahoma">Real</font></td>
+		<td width="281"><font face="Tahoma" size="2">0 to +110% of the selected&nbsp; 
+		range of current measurement function</font></td>
+		<td width="182"><font face="Tahoma" size="2">0</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">The unit 
+of the parameter depends on the measurement function selected currently.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">This 
+command is only available when the trigger source of the multimeter is &quot;INTernal&quot; 
+(for details, refer to the </font><a href="../../Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SOURce.htm"><font size="2" face="Tahoma">TRIGger:SOURce</font></a><font size="2" face="Tahoma"> 
+command).</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><span style="font-family: Tahoma">
+<font size="2">The multimeter triggers on the rising or falling edge of the 
+input signal and acquires readings when the input level is beyond the specified 
+trigger level. </font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b><font size="2" color="#0000FF" face="Tahoma">Return Format</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<span style="font-family: Tahoma; color: black"><font size="2">The query returns 
+the trigger level in scientific notation. </font></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Example</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the trigger level to the maximum. </font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TRIG</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:LEV 
+MAX </span>
+<span lang="pt-br">
+<br>
+<br>
+</span>The query below returns 2.20000000E-01.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TRIG</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:LEV?</span></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" face="Tahoma">
+<a href="../../Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-DELay.htm">TRIGger:DELay</a><br>
+<a href="../../Compatible%20Agilent%20Command%20System/TRIGger%20Command%20Subsystem/TRIGger-SOURce.htm">TRIGger:SOURce</a></font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px">　</p>
+
+</body>
+
+</html>

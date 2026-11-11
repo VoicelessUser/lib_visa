@@ -1,0 +1,700 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>Visual Basic 6.0 编程示例</title>
+<style>
+<!--
+span.1Char
+	{font-family:"Tahoma","sans-serif";
+	color:blue;
+	font-weight:bold}
+ p.MsoNormal
+	{mso-style-parent:"";
+	margin-bottom:.0001pt;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	font-size:10.5pt;
+	font-family:"Tahoma","sans-serif";
+	margin-left:0cm; margin-right:0cm; margin-top:0cm}
+p.MsoBodyText
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:6.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	text-justify:inter-ideograph;
+	font-size:10.5pt;
+	font-family:"Tahoma","sans-serif";
+	}
+-->
+</style>
+<!--[if !mso]>
+<style>
+ table.MsoNormalTable
+	{mso-style-parent:"";
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif"}
+div.WordSection1
+	{page:WordSection1;}
+</style>
+<![endif]-->
+</head>
+
+<body>
+
+<p class="2" style="text-align: justify; text-justify: inter-ideograph; margin-top:0; margin-bottom:0">
+<span lang="EN-US" style="font-family: Tahoma; color: #0000FF">
+<font size="4">Visual Basic 6.0</font></span><span style="font-family: Tahoma; color: #0000FF"><font size="4"> 
+Programming Demo</font></span></p>
+<p class="MsoNormal" style="margin:0; ">
+<span lang="EN-US" style="font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin:0; ">
+　</p>
+<p class="MsoNormal" style="MARGIN: 0px">
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">Enter the Visual 
+Basic 6.0 programming environment and follow the steps below:</font></span></p>
+<p class="MsoNormal" style="margin:0; ">　</p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt"><b>
+<span lang="EN-US"><font size="2" face="Tahoma">1.</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;</font></span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">Build 
+a standard application program project (Standard EXE).</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt">　</p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt; margin-right: 0cm; margin-top: 0cm; margin-bottom: 6.0pt">
+<b><span lang="EN-US"><font size="2" face="Tahoma">2.</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">Open <b>
+Project</b></font></span><font size="2"><span style="font-family: Tahoma">→</span><b><span lang="EN-US" style="font-family: Tahoma">Add 
+File…</span></b></font><span lang="EN-US" style="font-family: Tahoma"><font size="2"> 
+and add </font></span><font size="2">
+<span lang="EN-US" style="font-family: Tahoma; font-weight:700">USB_Func.bas</span><span style="font-family: Tahoma"> 
+and </span><span lang="EN-US" style="font-family: Tahoma"><b>VISA_FUNBox.bas</b></span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2">. 
+The two modules 
+contain all VISA functions and constant statements to the project.</font></span></p>
+<p class="MsoNormal" style="text-indent: 15.75pt">
+<font face="Tahoma">
+<img border="0" src="vb_add.png" width="443" height="309"></font></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">Then add the <b>
+Declare Sub Sleep Lib &quot;kernel32&quot; (ByVal dwMilliseconds As Long) statement</b> 
+into the<b> </b></font></span><b><font size="2">
+<span lang="EN-US" style="font-family: Tahoma">USB_Func.bas</span></font></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">, 
+or create a new module to declare the <b>Sleep</b> function.</font></span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt"><span lang="EN-US">
+<font size="2" face="Tahoma">&nbsp;</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt"><b>
+<span lang="PT-BR"><font size="2" face="Tahoma">3.</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="PT-BR"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">Add the
+</font></span><font size="2">
+<span lang="PT-BR" style="font-family: Tahoma; font-weight:700">Text</span><span lang="EN-US" style="font-family: Tahoma">,
+</span><span lang="PT-BR" style="font-family: Tahoma; font-weight:700">Edit</span><span lang="EN-US" style="font-family: Tahoma"> 
+and </span><span lang="PT-BR" style="font-family: Tahoma"><b>Button</b> controls</span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2"> 
+as shown in the figure below.</font></span></p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+<font face="Tahoma">
+<img border="0" src="vbjm.png" width="427" height="351"></font></p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt"><b>
+<font face="Tahoma">
+<span lang="EN-US" style="font-size: 10.0pt; ">4.</span></font><span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:7.0pt; font-family:Tahoma" lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">
+Encapsulate the write and read operations of VISA.</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<font face="Tahoma">
+<span lang="EN-US" style="font-size: 10.0pt; ">1)</span></font><span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:7.0pt; font-family:Tahoma" lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>
+<span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:10.0pt; font-family:Tahoma">
+Write Operation</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Write Operation</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+Public Function Device_Send(cmd As String)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Dim err As Long</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Dim cmdstr As String</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; </span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; cmdstr = cmd + Chr$(10)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; err = viVPrintf(g_lVisaIO, cmdstr, 0)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; If (err &lt; VI_SUCCESS) Then</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If CurrentLang = English Then</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MsgBox &quot;Cann't Connect to Device&quot;, 48, &quot;System Message&quot;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Else</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MsgBox &quot;Device unconnected&quot;, 48, &quot;Message&quot;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End If</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; End If</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+End Function</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<font face="Tahoma">
+<span lang="EN-US" style="font-size: 10.0pt; ">2)</span></font><span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:7.0pt; font-family:Tahoma" lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>
+<span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:10.0pt; font-family:Tahoma">
+Read Operation</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+Read Operation</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+Public Function ReadDeviceData() As String</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp; &nbsp;&nbsp;Dim strTemp As String * 256</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Dim strReturn As String</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Dim strZero As String</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Dim intNpos As Integer</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; Call viVScanf(g_lVisaIO, &quot;%t&quot;, strTemp)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; strZero = Chr(0)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; intNpos = InStr(strTemp, strZero)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; strReturn = Left(strTemp, intNpos - 1)</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;&nbsp;&nbsp; ReadDeviceData = strReturn</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+End Function</span></p>
+<p class="MsoNormal" style="margin-left:42.0pt">
+<span lang="EN-US" style="font-size:10.0pt;font-family:&quot;Tahoma&quot;">
+&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt"><b>
+<font face="Tahoma">
+<span lang="EN-US" style="font-size: 10.0pt; ">5.</span></font><span style="font-style:normal; font-variant:normal; font-weight:normal; font-size:7.0pt; font-family:Tahoma" lang="EN-US">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">Add the 
+control event codes</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">1)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Choose a 
+device</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Choose a device</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CobDevName_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;g_strCurrentDevice 
+= CobDevName.Text</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">Dim 
+intFuncReturn As Long</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">Dim 
+strReturn As String</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">Dim 
+strTemp As String</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+viClose (g_lVisaIO)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+intFuncReturn = viOpen(g_lrsrcManager, g_strCurrentDevice, 0, 5000, g_lVisaIO)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+If intFuncReturn &gt;= 0 Then</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Device_Send (&quot;*idn?&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; strReturn = ReadDeviceData</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; strTemp = UCase(Left(strReturn, 25))</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If strTemp = &quot;RIGOL TECHNOLOGIES,DM3068&quot; Then</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Device_Send (&quot;CMDSET RIGOL&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; With Form1</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .Picture1.BackColor = &amp;HFF00&amp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdSend.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdClose.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdRead.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdCLR.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdDCV.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdDCI.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdDCVRd.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cmd2NDCLR.Enabled = True</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End With</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Else</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; viClose (g_lVisaIO)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; With Form1</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .Picture1.BackColor = &amp;HFF&amp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End With</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MsgBox &quot;Not RIGOL&nbsp; DM3068</span><span style="font-size: 10.0pt; font-family: Tahoma">！</span><span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&quot;, 
+48, &quot;Message&quot;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdSend.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CmdClose.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdRead.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdCLR.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdDCV.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CmdDCI.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cmd2NDCLR.Enabled = False</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End If</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+Else</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; With Form1</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .Picture1.BackColor = &amp;HFF&amp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End With</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+End If</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">2)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Refresh the 
+connection</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Refresh the connection</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdRefresh_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+With Form1</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+.CobDevName.Clear</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+With</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Init</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">3)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family:Tahoma">Disconnect the 
+connection</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Disconnect the connection</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdClose_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">If 
+Form1.Picture1.BackColor = &amp;HFF&amp; Then&nbsp;&nbsp; </span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+MsgBox &quot;Device unconnected</span><span style="font-size: 10.0pt; font-family: Tahoma">！</span><span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&quot;, 
+48, &quot;Message&quot; ' </span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Else</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+Dim intFuncReturn As Integer</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+intFuncReturn = viClose(g_lVisaIO)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+If intFuncReturn &gt;= 0 Then</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; With Form1</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; .Picture1.BackColor = &amp;HFF&amp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; End With</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+Else</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MsgBox &quot;Device unconnected</span><span style="font-size: 10.0pt; font-family: Tahoma">！</span><span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&quot;, 
+48, &quot;Message&quot;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;&nbsp;&nbsp; 
+End If</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+If</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">4)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family:Tahoma">Send the 
+command</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Write the command to the instrument</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdSend_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">Dim 
+strCmd As String</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+strCmd = TextCmd.Text</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (strCmd)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">5)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family:Tahoma">Read the 
+return value</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Read the return value from the instrument</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdRead_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+TextReturn.Text = ReadDeviceData</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">6)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+Clear the return value</span></font></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Clear the data from the return data dialog</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdCLR_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+TextReturn.Text = &quot;&quot;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">7)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Switch to </span>
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">DCV</span><span style="font-size: 10.0pt; font-family: Tahoma"> 
+measurement</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Switch to DCV measurement function</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdDCV_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function:voltage:dc&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">8)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family:Tahoma">Switch to
+</span><span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">DCV 
+measurement and return the current reading</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Switch to DCV measurement function and read current reading</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdDCV_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function:voltage:dc&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Sleep (200)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:measure:voltage:dc?&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+TextReturn.Text = ReadDeviceData</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">9)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Switch to </span>
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">ACV</span><span style="font-size: 10.0pt; font-family: Tahoma"> 
+measurement</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Switch to ACV measurement function</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdACV_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function:volt:ac&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">10)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Switch to </span>
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">DCI 
+measurement </span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Switch to DCI measurement function</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub CmdDCI_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function:current:dc&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">11)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+Enable&nbsp;
+</span></font><span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">FREQ 
+measurement of </span><font face="Tahoma">
+<span lang="EN-US" style="font-size: 10.0pt">the secondary measurement function</span></font></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+'Enable FREQ function on the secondary display</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub Cmd2NDFREQ_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">Dim 
+strReturn As String</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function2:freq&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">&nbsp;</span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">12)</span><font face="Tahoma"><span lang="EN-US" style="font-size: 10.0pt">&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font><span style="font-size: 10.0pt; font-family: Tahoma">Disable the 
+secondary measurement function and clear the return value</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma; color: green">
+' Close the 2ND measurement function and clear the data from the return data 
+dialog</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Private Sub Cmd2NDCLR_Click()</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+Device_Send (&quot;:function2:clear&quot;)</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">
+TextReturn.Text = &quot;&quot;</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+<span lang="EN-US" style="font-size: 10.0pt; font-family: Tahoma">End 
+Sub</span></p>
+<p class="MsoNormal" style="margin-left: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 21.0pt"><b>
+<span lang="EN-US"><font size="2" face="Tahoma">6.</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;</font></span></b><span lang="EN-US" style="font-family: Tahoma"><font size="2">Execution 
+result</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US"><font size="2" face="Tahoma">1)</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span><span lang="EN-US" style="font-family: Tahoma"><font size="2">Click &quot;</font></span><font size="2" face="Tahoma"><span lang="en-us">Choose 
+a device</span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2">&quot; 
+to search for multimeter resources;</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US"><font size="2" face="Tahoma">2)</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span><span lang="EN-US" style="font-family: Tahoma"><font size="2">Input &quot;*IDN?&quot; 
+in the &quot;Command&quot; edit box;</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US"><font size="2" face="Tahoma">3)</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span><span lang="EN-US" style="font-family: Tahoma"><font size="2">Click &quot;</font></span><font size="2" face="Tahoma"><span lang="en-us">Send</span></font><span lang="EN-US" style="font-family: Tahoma"><font size="2">&quot; 
+to write the command into the multimeter;</font></span></p>
+<p class="MsoNormal" style="text-indent: -21.0pt; margin-left: 42.0pt">
+<span lang="EN-US"><font size="2" face="Tahoma">4)</font></span><span style="font-style: normal; font-variant: normal; font-weight: normal; font-family: Tahoma" lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;
+</font>
+</span><span lang="EN-US" style="font-family: Tahoma"><font size="2">Click 
+&quot;Read&quot; to read the return value.</font></span></p>
+<p class="MsoNormal" align="left" style="text-align: left; margin-left: 21.0pt">
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">&nbsp;</font></span></p>
+<p class="MsoNormal" style="MARGIN-LEFT: 21pt; TEXT-ALIGN: left" align="left">
+<span lang="EN-US" style="font-family: Tahoma"><font size="2">The execution 
+result is as shown in the figure below:</font></span></p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+<img border="0" src="vb_result.png" width="427" height="351"></p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+<p class="MsoNormal" style="text-indent: 21.0pt">
+　</p>
+
+</body>
+
+</html>

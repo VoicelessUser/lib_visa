@@ -1,0 +1,179 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>STATus:OPERation:ENABle</title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">STATus:OPERation:ENABle</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Syntax</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">STATus:OPERation:ENABle 
+&lt;value&gt;</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">STATus:OPERation:ENABle?</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Description</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">
+This command sets the value of the enable register for the operation status 
+register.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">The 
+query command queries the value of the enable register for the operation status 
+register. </font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1" width="36%">
+	<tr>
+		<td width="69" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="58" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="79" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Default Value</b></font></td>
+	</tr>
+	<tr>
+		<td width="61">
+<font face="Tahoma" size="2">&lt;value&gt;</font></td>
+		<td width="63"><font size="2" face="Tahoma">Integer</font></td>
+		<td width="71"><font face="Tahoma" size="2">0 to 65535</font></td>
+		<td><font size="2" face="Tahoma">0</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">The 
+definition of each bit in the operation status register is as shown in the table 
+below, wherein, bit 1 to bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">3, bit</font></span><font size="2"><span style="font-family: Tahoma">
+</span></font><font face="Tahoma" size="2">6, bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">7 and bit </font></span><font face="Tahoma" size="2">11 
+to bit <span style="COLOR: black; ">15 </span></font>
+<span style="color: black; font-family: Tahoma"><font size="2">are not used and 
+are always treated as </font></span><font size="2"><font face="Tahoma">0</font><span style="font-family: Tahoma">, 
+therefore, the </span><font face="Tahoma">range of &lt;value&gt; are the decimal 
+numbers corresponding to the binary numbers ranging from 0000000000000000 (0 in 
+decimal) to 1111111111111111</font><span style="font-family: Tahoma"> (</span><font face="Tahoma">65535 
+in </font><span style="font-family: Tahoma">decimal)</span><font face="Tahoma"> 
+and of which</font></font><font size="2" face="Tahoma"> the bit 1 to bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">3, bit</font></span><font size="2"><span style="font-family: Tahoma">
+</span></font><font face="Tahoma" size="2">6, bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">7 and bit </font></span><font face="Tahoma" size="2">11 
+to bit <span style="COLOR: black; ">15</span></font><font size="2"><font face="Tahoma"> 
+are 0</font><span style="font-family: Tahoma">.</span></font></p>
+<table border="1" width="36%">
+	<tr>
+		<td bgcolor="#C0C0C0" width="48"><font size="2" face="Tahoma"><b>Bit</b></font></td>
+		<td bgcolor="#C0C0C0" width="72"><font size="2" face="Tahoma"><b>Weights</b></font></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td bgcolor="#C0C0C0" width="204"><font size="2" face="Tahoma"><b>Enable</b></font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">11-15</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="204"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">10</font></td>
+		<td width="72"><font face="Tahoma" size="2">1024</font></td>
+		<td><font face="Tahoma" size="2">LOCK</font></td>
+		<td width="204"><font face="Tahoma" size="2">Instrument Locked</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">9</font></td>
+		<td width="72"><font face="Tahoma" size="2">512</font></td>
+		<td><font face="Tahoma" size="2">MTHR</font></td>
+		<td width="204"><font face="Tahoma" size="2">Memory Threshold</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">8</font></td>
+		<td width="72"><font face="Tahoma" size="2">256</font></td>
+		<td><font face="Tahoma" size="2">CONF</font></td>
+		<td width="204"><font face="Tahoma" size="2">Configuration Change</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">6-7</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="204"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font size="2" face="Tahoma">5</font></td>
+		<td width="72"><font face="Tahoma" size="2">32</font></td>
+		<td><font face="Tahoma" size="2">TRIG</font></td>
+		<td width="204"><font face="Tahoma" size="2">Waiting for Trigger </font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">4</font></td>
+		<td width="72"><font face="Tahoma" size="2">16</font></td>
+		<td><font face="Tahoma" size="2">MEAS</font></td>
+		<td width="204"><font face="Tahoma" size="2">Measuring</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">1-3</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="204"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">0</font></td>
+		<td width="72"><font face="Tahoma" size="2">1</font></td>
+		<td><font face="Tahoma" size="2">CAL</font></td>
+		<td width="204"><font face="Tahoma" size="2">Calibration in Progress</font></td>
+	</tr>
+</table>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">The 
+query returns an integer which equals to the sum of the weights of all the bits 
+that have already been set 
+in the register. For example, the query returns 528 if bit 4 (16 in decimal) 
+and </font>
+<font face="Tahoma,sans-serif" size="2">bit </font><font face="Tahoma" size="2">9 (512 in decimal) are enabled.</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">The 
+command below enables bit 4 (16 in decimal) of the enable register.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="BACKGROUND-COLOR: #d9d9d9">STAT<span lang="pt-br">:</span>OPER:ENAB<span lang="pt-br">
+16</span></span></font><span lang="pt-br"><font face="Tahoma" size="2"><br>
+<br>
+</font></span><font face="Tahoma" size="2">The query below returns 16.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><font face="Tahoma" size="2">
+<span style="BACKGROUND-COLOR: #d9d9d9">STAT<span lang="pt-br">:</span>OPER:ENAB</span></font><span lang="pt-br"><font face="Tahoma" size="2"><span style="BACKGROUND-COLOR: #d9d9d9">?</span> </font></span></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma"><a href="STATus-OPERation-CONDition.htm">STATus:OPERation:CONDition?
+</a> <br>
+<a href="STATus-OPERation[-EVENt].htm">STATus:OPERation[:EVENt]?</a></font></p>
+<p style="line-height: 150%; margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma"><a href="STATus-PRESet.htm">STATus:PRESet </a></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+
+</body>
+
+</html>

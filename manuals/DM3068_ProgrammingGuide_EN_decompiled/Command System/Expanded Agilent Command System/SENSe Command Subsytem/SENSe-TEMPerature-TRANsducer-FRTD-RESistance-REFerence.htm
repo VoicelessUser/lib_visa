@@ -1,0 +1,103 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>[SENSe:]TEMPerature:TRANsducer:FRTD:RESistance[:REFerence]</title>
+</head>
+
+<body>
+
+<p><b>
+<font size="4" face="Tahoma" color="#0000FF">[SENSe:]</font></b><font size="4" face="Tahoma" color="#0000FF"><b>TEMPerature:TRANsduce</b></font><b><font size="4" face="Tahoma" color="#0000FF">r:FRTD:RESistance[:REFerence]</font></b><font size="2" face="Tahoma"><br>
+　</font></p>
+
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Syntax</span></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:TRANsducer:FRTD:RESistance[:REFerence] 
+{&lt;reference&gt;|MIN|MAX|DEF} </font></span></p>
+<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0"><span lang="EN-US">
+<font size="2" face="Tahoma">[SENSe:]TEMPerature:TRANsducer:FRTD:RESistance[:REFerence]? 
+[{MIN|MAX}]&nbsp;</font></span></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma">
+<span style="font-weight: 700">Description</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+command sets the rated resistance (R0) of 4-wire RTD.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query returns the rated resistance (R0) of&nbsp; 4-wire RTD.</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2" color="#0000FF" face="Tahoma"><b>Parameter</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<table border="1">
+	<tr>
+		<td width="100" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td width="96" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Type</b></font></td>
+		<td width="232" bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Range</b></font></td>
+		<td width="113" bgcolor="#C0C0C0"><b><font face="Tahoma" size="2">
+		Default (DEF)</font></b></td>
+	</tr>
+	<tr>
+		<td width="100">
+<font face="Tahoma" size="2">&lt;</font><span lang="EN-US"><font size="2" face="Tahoma">reference</font></span><font face="Tahoma" size="2">&gt;</font></td>
+		<td width="130"><font size="2" face="Tahoma">Integer</font></td>
+		<td width="154">
+		<font size="2" face="Tahoma">49 Ω to 2100 
+		Ω</font></td>
+		<td width="152"><font size="2" face="Tahoma">100 Ω</font></td>
+	</tr>
+	</table>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="line-height: normal; margin-top: 0; margin-bottom: 0">
+<b><font face="Tahoma" size="2" color="#0000FF">Explanation</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">
+The rated resistance of
+RTD refers to the resistance at 0℃, namely R0.</font></p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2"><font face="Tahoma">
+This command affects the R0 values of both the RTD and </font>
+<span lang="en-us"><font face="Tahoma">FRTD</font></span><font face="Tahoma">.</font></font></p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">
+<font size="2">
+<span style="font-family: Tahoma; color: black">The query returns the current R0 
+value in scientific notation.</span></font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="text-indent: 0cm; line-height: normal; margin-left: 0cm; margin-right: 0cm; margin-top: 0cm; margin-bottom: .0001pt">
+<b>
+<font face="Tahoma" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><font face="Tahoma" size="2">
+The command below sets the rated resistance (R0) of 4-wire </font>
+<font face="Tahoma" size="2">RTD to 200 
+Ω.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TEMP</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:TRAN:FRTD:RES 
+200</span><span lang="pt-br"><br>
+<br>
+</span>The query below returns 2.00000000E+02.</font></p>
+<p style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px"><span lang="pt-br">
+<font face="Tahoma" size="2"><br>
+</font></span><span style="background-color: #D9D9D9">
+<font face="Tahoma" size="2">TEMP</font></span><font face="Tahoma" size="2"><span style="background-color: #d9d9d9">:TRAN:FRTD:RES?</span></font></p>
+
+</body>
+
+</html>

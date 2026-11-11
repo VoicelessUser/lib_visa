@@ -1,0 +1,174 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+<title>STATus:QUEStionable[:EVENt]? </title>
+</head>
+
+<body>
+
+<p><b><font size="4" face="Tahoma" color="#0000FF">STATus:QUEStionable[:EVENt]?</font></b><font size="2" face="Tahoma"> </font>
+</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Syntax</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">STATus:QUEStionable[:EVENt]? </font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Description</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font size="2" face="Tahoma">This 
+command queries the value of the event register for the questionable data 
+register. </font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Explanation</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">
+<font size="2" face="Tahoma">The definition of each bit in the questionable data 
+register is as shown in the table below, wherein, bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">3, bit</font></span><font size="2"><span style="font-family: Tahoma">
+</span></font><font face="Tahoma" size="2">6, bit </font><span style="COLOR: black; ">
+<font face="Tahoma" size="2">7, bit </font></span><font face="Tahoma" size="2">13 
+and bit <span style="COLOR: black; ">15 </span></font>
+<span style="color: black; font-family: Tahoma"><font size="2">are not used and 
+are always treated as </font></span><font face="Tahoma" size="2">0.</font></p>
+<table border="1" width="47%">
+	<tr>
+		<td bgcolor="#C0C0C0" width="48"><font size="2" face="Tahoma"><b>Bit</b></font></td>
+		<td bgcolor="#C0C0C0" width="72"><font size="2" face="Tahoma"><b>Weights</b></font></td>
+		<td bgcolor="#C0C0C0"><font size="2" face="Tahoma"><b>Name</b></font></td>
+		<td bgcolor="#C0C0C0" width="204"><font size="2" face="Tahoma"><b>Enable</b></font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">15</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="313"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">14</font></td>
+		<td width="72"><font face="Tahoma" size="2">16384</font></td>
+		<td><font face="Tahoma" size="2">MEM</font></td>
+		<td width="313"><font face="Tahoma" size="2">Memory Overflow</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">13</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="313"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">12</font></td>
+		<td width="72"><font face="Tahoma" size="2">4096</font></td>
+		<td><font face="Tahoma" size="2">ULIM</font></td>
+		<td width="313"><font face="Tahoma" size="2">Upper Limit Failed</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">11</font></td>
+		<td width="72"><font face="Tahoma" size="2">2048</font></td>
+		<td><font face="Tahoma" size="2">LLIM</font></td>
+		<td width="313"><font face="Tahoma" size="2">Lower Limit Failed</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">10</font></td>
+		<td width="72"><font face="Tahoma" size="2">1024</font></td>
+		<td><font face="Tahoma" size="2">CAP</font></td>
+		<td width="313"><font face="Tahoma" size="2">Capacitance 
+		Overload/Underflow</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">9</font></td>
+		<td width="72"><font face="Tahoma" size="2">512</font></td>
+		<td><font face="Tahoma" size="2">RES</font></td>
+		<td width="313"><font face="Tahoma" size="2">Resistance Overload</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">8</font></td>
+		<td width="72"><font face="Tahoma" size="2">256</font></td>
+		<td><font face="Tahoma" size="2">CAL</font></td>
+		<td width="313"><font face="Tahoma" size="2">Calibration Corrupt</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">6-7</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="313"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font size="2" face="Tahoma">5</font></td>
+		<td width="72"><font face="Tahoma" size="2">32</font></td>
+		<td><font face="Tahoma" size="2">FREQ</font></td>
+		<td width="313"><font face="Tahoma" size="2">Frequency 
+		Overload/Underflow</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">4</font></td>
+		<td width="72"><font face="Tahoma" size="2">16</font></td>
+		<td><font face="Tahoma" size="2">TEMP</font></td>
+		<td width="313"><font face="Tahoma" size="2">Temperature Overload</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">3</font></td>
+		<td width="72"><font face="Tahoma" size="2">Not Used</font></td>
+		<td><font face="Tahoma" size="2">--</font></td>
+		<td width="313"><font face="Tahoma" size="2">Not Used</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">2</font></td>
+		<td width="72"><font face="Tahoma" size="2">4</font></td>
+		<td><font face="Tahoma" size="2">TIME</font></td>
+		<td width="313"><font face="Tahoma" size="2">Sample Timing Violation</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">1</font></td>
+		<td width="72"><font face="Tahoma" size="2">2</font></td>
+		<td><font face="Tahoma" size="2">CURR</font></td>
+		<td width="313"><font face="Tahoma" size="2">Current Overload</font></td>
+	</tr>
+	<tr>
+		<td width="48"><font face="Tahoma" size="2">0</font></td>
+		<td width="72"><font face="Tahoma" size="2">1</font></td>
+		<td><font face="Tahoma" size="2">VOLT</font></td>
+		<td width="313"><font face="Tahoma" size="2">Voltage Overload</font></td>
+	</tr>
+</table>
+<p class="MsoNormal" style="MARGIN-TOP: 0px; MARGIN-BOTTOM: 0px; TEXT-ALIGN: left" align="left">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Return Format</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><font face="Tahoma" size="2">The 
+query returns an integer which equals to the sum of the weights of all the bits 
+that have already been set 
+in the register. For example, the query returns 528 if bit 4 (16 in decimal) 
+and </font>
+<font face="Tahoma,sans-serif" size="2">bit </font><font face="Tahoma" size="2">9 (512 in decimal) are enabled.</font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0"><b>
+<font face="Tahoma" size="2" color="#0000FF">Example</font></b></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">The 
+query below returns<span lang="pt-br"> </span>512 (bit 9 has already been 
+set).</font></p>
+<p style="margin-top: 0px; margin-bottom: 0px">　</p>
+<p style="margin-top: 0px; margin-bottom: 0px"><font face="Tahoma" size="2">
+<span style="BACKGROUND-COLOR: #d9d9d9">STAT:QUES<span lang="pt-br">?</span></span></font><span lang="pt-br"><font face="Tahoma" size="2">
+</font></span></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" color="#0000FF" face="Tahoma"><b>Related Commands</b></font></p>
+<p style="margin-top: 0; margin-bottom: 0">　</p>
+
+<p style="margin-top: 0; margin-bottom: 0">
+<font size="2" face="Tahoma"><a href="STATus-QUEStionable-CONDition.htm">STATus:QUEStionable:CONDition?</a> <br>
+<a href="STATus-QUEStionable-ENABle.htm">STATus:QUEStionable:ENABle</a></font></p>
+
+</body>
+
+</html>
