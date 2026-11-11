@@ -1,5 +1,4 @@
 from ..base_classes import VisaComp
-from time import sleep
 from dataclasses import dataclass
 
 
@@ -234,49 +233,33 @@ class Channel:
         self._device._set_parameter(
             self._comm_list.set_off.format(channel=self.num_channel))
 
-    def wait_for_target(self):
-        """Ожидает установления активной величины (V в CV, I в CC).
-
-        Compliance: если пассивная величина достигла лимита (0.95 от него)
-        — выключает выход и бросает ошибку: в CV это КЗ, в CC — обрыв/нет
-        нагрузки.
-        """
+    def check_compliance(self, mode: str):
+        """Разовая проверка аварийного режима (без ожидания): в CV ток у
+        лимита = КЗ, в CC напряжение у лимита = обрыв/нет нагрузки."""
         _check_channel_exists(self.num_channel, self._num_channels)
-        mode = self.mode.ask()
-
         if mode == 'CV':
-            target = self.set.voltage
+            passive = abs(self.meas.current)
             limit = abs(self.limit.current)
+            fault = 'КЗ'
         else:
-            target = self.set.current
+            passive = abs(self.meas.voltage)
             limit = abs(self.limit.voltage)
+            fault = 'обрыв / нет нагрузки'
 
-        for _ in range(int(self._max_time_wait / self._delay)):
-            if mode == 'CV':
-                actual = self.meas.voltage
-                passive = abs(self.meas.current)
-            else:
-                actual = self.meas.current
-                passive = abs(self.meas.voltage)
-
-            if limit > 0 and passive >= limit * 0.95:
-                self.off()
-                fault = 'КЗ' if mode == 'CV' else 'обрыв / нет нагрузки'
-                msg = f'Канал {self.num_channel} в compliance ({mode}): {fault}'
-                self._device.logger.error(msg)
-                raise RuntimeError(msg)
-
-            if target == 0:
-                if abs(actual) < self._tolerance:
-                    break
-            elif abs(target - actual) / abs(target) < self._tolerance:
-                break
-
-            sleep(self._delay)
+        if limit > 0 and passive >= limit * 0.95:
+            self.off()
+            msg = f'Канал {self.num_channel} в compliance ({mode}): {fault}'
+            self._device.logger.error(msg)
+            raise RuntimeError(msg)
 
     def safe_on(self):
-        """Включает выход с мягким стартом: 20% уставки -> ожидание -> полная
-        уставка. В CV ramp по напряжению, в CC — по току."""
+        """Включает выход в два этапа: 20% уставки -> полная, с разовой
+        проверкой КЗ после каждого этапа.
+
+        Ожидания установления нет: B2962A выходит на уставку быстрее
+        первого же измерения (см. vac/settle_test.py), wait-циклы только
+        тормозят.
+        """
         _check_channel_exists(self.num_channel, self._num_channels)
         mode = self.mode.ask()
 
@@ -285,17 +268,17 @@ class Channel:
             # Этап 1: soft-start на 20%
             self.set.voltage = target / 5
             self.on()
-            self.wait_for_target()
+            self.check_compliance(mode)
             # Этап 2: полная уставка
             self.set.voltage = target
-            self.wait_for_target()
+            self.check_compliance(mode)
         else:
             target = self.set.current
             self.set.current = target / 5
             self.on()
-            self.wait_for_target()
+            self.check_compliance(mode)
             self.set.current = target
-            self.wait_for_target()
+            self.check_compliance(mode)
 
 
 class BaseSourceMeter(VisaComp):
