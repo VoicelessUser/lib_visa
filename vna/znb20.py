@@ -9,11 +9,22 @@ from math import floor, ceil
 class ZNB20Commands:
     """Контейнер для SCPI команд анализатора цепей ZNB20"""
     
-    # Sweep type commands
+    # Sweep type commands.
+    # Проверено на железе (ZNB20-2Port, fw 2.88):
+    #   LIN/LOG/POW — обычные развёртки по частоте/мощности;
+    #   CW   — это CW TIME: ось X становится временем, прибор пишет S21(t)
+    #          на фикс. частоте :FREQ:CW (на экране режим выглядит как TIME).
+    #          CALC:DATA:STIM? при этом возвращает фиктивную ось 0..1,
+    #          а не частоты -> Meas.find_point/find_list_points в CW не работают;
+    #   POIN — режим генерации одной фиксированной точки:
+    #          :SWE:TYPE POIN; :FREQ:CW <f>; :SWE:POIN 1 — непрерывное
+    #          измерение на фикс. частоте, данные в CALC:DATA? FDAT постоянно
+    #          обновляются. Удобно для циклов по мощности (:SOUR:POW).
     SWEEP_TYPE_LIN: str = ":SWEep:TYPE LIN;"
     SWEEP_TYPE_LOG: str = ":SWEep:TYPE LOG;"
     SWEEP_TYPE_POW: str = ":SWEep:TYPE POW;"
     SWEEP_TYPE_CW: str = ":SWEep:TYPE CW;"
+    SWEEP_TYPE_POINT: str = ":SWEep:TYPE POIN;"
     
     # Power sweep commands
     POWER_START: str = ":SOURce{chanel}:POWer:STARt {power_dbm};"
@@ -37,6 +48,61 @@ class ZNB20Commands:
     
     # Trace selection
     ACTIVE_TRACE: str = "CALC:PAR:SEL '{trace_name}';"
+
+    # Calibration queries
+    CORR_STATE: str = "SENSe{channel}:CORRection:SSTate?"
+    CORR_DATE: str = "SENSe{channel}:CORRection:DATE?"
+    CORR_COUNT: str = "SENSe{channel}:CORRection:DATA:PARameter:COUNt?"
+    CORR_PARAMS: str = "SENSe{channel}:CORRection:DATA:PARameter{num}?"
+    CORR_STIMULUS: str = "SENSe{channel}:CORRection:STIMulus?"
+
+    # Установка развёртки канала точно по сетке калибровки (без интерполяции)
+    SWEEP_TYPE_LIN_CH: str = ":SENS{channel}:SWEep:TYPE LIN;"
+    FREQ_STAR_CH: str = ":SENS{channel}:FREQ:STAR {freq};"
+    FREQ_STOP_CH: str = ":SENS{channel}:FREQ:STOP {freq};"
+    SWEEP_POINTS_CH: str = ":SENS{channel}:SWEep:POINts {points};"
+
+    # Непрерывный CW-генератор на порту 1 (рецепт проверен на железе 2026-11-10)
+    SWEEP_MODE_HOLD: str = ":SENS{channel}:SWEep:MODE HOLD;"
+    INIT_CONT_OFF: str = ":INIT{channel}:CONT OFF;"
+    SWEEP_TYPE_POINT_CH: str = ":SENS{channel}:SWEep:TYPE POIN;"
+    CW_FREQ_CH: str = ":SENS{channel}:FREQuency:CW {freq};"
+    BANDWIDTH_RES_CH: str = ":SENS{channel}:BANDwidth:RESolution {ifbw};"
+    SRC_POWER_CH: str = ":SOUR{channel}:POWer {power};"
+    SRC_POWER_STATE_CH: str = ":SOUR{channel}:POW{port}:STATe {state};"
+    TRIGGER_SOURCE_IMM: str = ":TRIGger:SOURce IMM;"
+    TRACE_DEF: str = ":CALC{channel}:PARameter:SDEF '{trace_name}','{param}';"
+    TRACE_DEL: str = ":CALC{channel}:PARameter:DELete '{trace_name}';"
+    TRACE_SELECT: str = ":CALC{channel}:PARameter:SELect '{trace_name}';"
+    TRACE_FORMAT: str = ":CALC{channel}:FORMat {format};"
+    WINDOW_ON: str = ":DISPlay:WINDow{window}:STATe ON;"
+    WINDOW_SLOT_DEL: str = ":DISPlay:WINDow{window}:TRACe{index}:DELete;"
+    WINDOW_FEED: str = ":DISPlay:WINDow{window}:TRACe{index}:FEED '{trace_name}';"
+    WINDOW_AUTO: str = ":DISPlay:WINDow{window}:TRACe{index}:Y:AUTO ONCE;"
+    CHANNEL_CATALOG: str = ":CONFigure:CHANnel:CATalog?"
+    TRACE_CATALOG: str = ":CALC{channel}:PARameter:CATalog?"
+    WINDOW_CATALOG: str = ":DISPlay:WINDow{window}:TRACe:CATalog?"
+    MEMORY_CATALOG: str = "MEMory:CATalog?"
+    STORE_STATE: str = "MMEMory:STORe:STATe {channel},'{path}'"
+    LOAD_STATE: str = "MMEMory:LOAD:STATe {channel},'{path}'"
+    SWEEP_MODE_QUERY: str = ":SENS{channel}:SWEep:MODE?"
+    SWEEP_TYPE_QUERY: str = ":SENS{channel}:SWEep:TYPE?"
+    SWEEP_POINTS_QUERY_CH: str = ":SENS{channel}:SWEep:POINts?"
+    CW_FREQ_QUERY: str = ":SENS{channel}:FREQuency:CW?"
+    SRC_POWER_QUERY: str = ":SOUR{channel}:POWer?"
+    SRC_POWER_STATE_QUERY: str = ":SOUR{channel}:POW{port}:STATe?"
+    BANDWIDTH_QUERY: str = ":SENS{channel}:BANDwidth:RESolution?"
+    SWEEP_TYPE_POW_CH: str = ":SENS{channel}:SWEep:TYPE POW;"
+    SWEEP_TIME_AUTO_CH: str = ":SENS{channel}:SWEep:TIME:AUTO {state};"
+    SWEEP_TIME_CH: str = ":SENS{channel}:SWEep:TIME {time};"
+    AVER_COUNT_CH: str = ":SENS{channel}:AVERage:COUNt {count};"
+    AVER_STATE_CH: str = ":SENS{channel}:AVERage:STATe {state};"
+    INIT_CONT_ON: str = ":INIT{channel}:CONT ON;"
+    POW_START_CH: str = ":SOUR{channel}:POWer:STARt {power};"
+    POW_STOP_CH: str = ":SOUR{channel}:POWer:STOP {power};"
+    Y_RLEVEL: str = ":DISPlay:WINDow{window}:TRACe{index}:Y:RLEVel {value};"
+    Y_PDIV: str = ":DISPlay:WINDow{window}:TRACe{index}:Y:PDIVision {value};"
+    Y_RPOS: str = ":DISPlay:WINDow{window}:TRACe{index}:Y:RPOSition {value};"
 
 
 class SweepType:
@@ -62,8 +128,25 @@ class SweepType:
         return self._device
 
     def cw(self):
-        """Установить режим непрерывной волны (CW)"""
+        """Установить CW-развёртку. На ZNB это CW TIME: ось X = время.
+
+        Прибор пишет S21(t) на фикс. частоте freq.set_cw().
+        Внимание: meas.freq_data() возвращает фиктивную ось 0..1 (не частоты),
+        find_point/find_list_points в этом режиме не работают.
+        """
         self._device._set_parameter(self._comlist.SWEEP_TYPE_CW)
+        return self._device
+
+    def point(self):
+        """Режим генерации одной фиксированной точки (POIN).
+
+        В GUI прибора (fw 2.88) этот режим подписан как "CW".
+        Проверено на железе: SWE:TYPE POIN + freq.set_cw() + sweep.set_points(1)
+        даёт непрерывное измерение на фикс. частоте: meas.amp_data() постоянно
+        обновляется, после power.set_source_power() нужен паз ~0.25-0.5 с.
+        Рабочий сценарий - циклы по мощности источника с чтением amp_data.
+        """
+        self._device._set_parameter(self._comlist.SWEEP_TYPE_POINT)
         return self._device
 
 
@@ -262,6 +345,381 @@ class Meas:
 
 
 
+class Cal:
+    """Калибровка: запрос параметров и точная установка развёртки под калибровку.
+
+    Коррекция ZNB применяется БЕЗ интерполяции только когда сетка развёртки
+    канала совпадает с калибровочной (тип, диапазон, число точек).
+
+    Основная калибровка прибора (снята с ZNB20-2Port fw 2.88, 2026-11-10,
+    SSTate?='CAL', дата набора 9/11/2026 06:50): LIN, 1 МГц - 20 ГГц, 2000 точек.
+    """
+
+    # Основная калибровка = CORRection:DATA:PARameter1? прибора
+    MAIN = {'star': 1_000_000, 'stop': 20_000_000_000, 'points': 2000}
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
+        self._device = device
+        self._comlist = comlist
+
+    def _q(self, cmd: str):
+        """Запрос без ретраев-сюрпризов: None при ошибке связи."""
+        r = self._device._ask_parameter(cmd).strip()
+        if r.startswith('Error') or r == 'Not connected':
+            return None
+        return r
+
+    def params(self, channel: int = 1):
+        """Параметры активной калибровки канала.
+
+        Возвращает dict: state ('CAL'/'CAL OFF'), date, num (число наборов),
+        star, stop, points, port, type. star/stop/points/port = None, если
+        наборов нет. Формат CORRection:DATA:PARameter<N>? =
+        "<start>,<stop>,<points>,<port>,<тип свипа>".
+        """
+        state = self._q(self._comlist.CORR_STATE.format(channel=channel))
+        date = self._q(self._comlist.CORR_DATE.format(channel=channel))
+        count = self._q(self._comlist.CORR_COUNT.format(channel=channel))
+        num = int(float(count)) if count else 0
+        out = {
+            'state': state.strip("'") if state else None,
+            'date': date.strip("'") if date else None,
+            'num': num,
+            'star': None, 'stop': None, 'points': None, 'port': None, 'type': None,
+        }
+        if num >= 1:
+            raw = self._q(self._comlist.CORR_PARAMS.format(channel=channel, num=1))
+            if raw:
+                f = raw.split(',')
+                if len(f) == 5:
+                    out['star'] = float(f[0])
+                    out['stop'] = float(f[1])
+                    out['points'] = int(float(f[2]))
+                    out['port'] = int(float(f[3]))
+                    out['type'] = f[4].strip()
+        return out
+
+    def stimulus(self, channel: int = 1) -> list[float]:
+        """Сетка калибровочных точек, Гц (пустой список, если калибровки нет)."""
+        raw = self._q(self._comlist.CORR_STIMULUS.format(channel=channel))
+        if not raw:
+            return []
+        return [float(x) for x in raw.split(',')]
+
+    def sweep_vs_cal(self, channel: int = 1) -> dict:
+        """Совпадает ли сетка развёртки канала с калибровочной.
+
+        Возвращает {'match': bool/None, 'sweep_points': int, 'cal_points': int}.
+        match=None - калибровки нет или развёртка не читается.
+        """
+        raw = self._q(self._comlist.FREQ_DATA.format(channel=channel))
+        cal_stim = self.stimulus(channel)
+        if raw is None or not cal_stim:
+            return {'match': None, 'sweep_points': 0, 'cal_points': len(cal_stim)}
+        sweep = [float(x) for x in raw.split(',')]
+        tol = 1.0  # Гц
+        match = len(sweep) == len(cal_stim) and all(
+            abs(a - b) <= tol for a, b in zip(sweep, cal_stim)
+        )
+        return {'match': match, 'sweep_points': len(sweep), 'cal_points': len(cal_stim)}
+
+    def main(self, channel: int = 1) -> dict:
+        """Выставить развёртку канала точно по основной калибровке (без интерполяции).
+
+        Ставит SWE:TYPE LIN + FREQ:STAR/STOP + POIN из MAIN и возвращает
+        sweep_vs_cal() для контроля.
+        """
+        self._device._set_parameter(self._comlist.SWEEP_TYPE_LIN_CH.format(channel=channel))
+        self._device._set_parameter(self._comlist.FREQ_STAR_CH.format(channel=channel, freq=self.MAIN['star']))
+        self._device._set_parameter(self._comlist.FREQ_STOP_CH.format(channel=channel, freq=self.MAIN['stop']))
+        self._device._set_parameter(self._comlist.SWEEP_POINTS_CH.format(channel=channel, points=self.MAIN['points']))
+        return self.sweep_vs_cal(channel)
+
+
+class Gen:
+    """Непрерывный CW-генератор на порту 1 (рецепт проверен на железе 2026-11-10).
+
+    Уроки железа, зашитые в рецепт:
+      - SWE:MODE HOLD: остановленная развёртка = непрерывный несущий без
+        перезапусков (STEPPED-генерация ZNB глушит источник между проходами
+        развёртки - на осциллографе "то генерация есть, то 0");
+      - только однопортовая трейса S11 и POW2 OFF: иначе ZNB циклично
+        переключает источник между портами (для S21/реверса нужен порт 2);
+      - IFBW 1 Гц: быстрая авторегулировка приёмника дёргает уровень источника;
+      - одна трейса gen_ch1 (S11, SWR): 2-портовые трейсы держат порт 2
+        задействованным (в GUI порта выглядит как "2xsingle").
+    """
+
+    TRACE_NAME = 'gen_ch1'
+    GEN_FILE = 'gen_cont'
+    VNA_DIR = r'C:\Users\Public\Documents\Rohde-Schwarz\VNA'
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
+        self._device = device
+        self._comlist = comlist
+
+    def cw(self, channel: int = 1, freq_hz: float = 10_000_000,
+           power_dbm: float = 5, ifbw_hz: float = 1, window: int = 1) -> dict:
+        """Поднять непрерывный генератор на порту 1 и вернуть состояние.
+
+        Порядок важен: HOLD до смены настроек (без циклов при настройке),
+        трейса gen_ch1 до удаления Trc1 (окно не должно остаться пустым).
+        """
+        c = self._comlist
+        dev = self._device
+        # генератор: остановленная развёртка держит чистое CW
+        dev._set_parameter(c.SWEEP_MODE_HOLD.format(channel=channel))
+        dev._set_parameter(c.INIT_CONT_OFF.format(channel=channel))
+        dev._set_parameter(c.SWEEP_TYPE_POINT_CH.format(channel=channel))
+        dev._set_parameter(c.SWEEP_POINTS_CH.format(channel=channel, points=1))
+        dev._set_parameter(c.CW_FREQ_CH.format(channel=channel, freq=freq_hz))
+        dev._set_parameter(c.SRC_POWER_CH.format(channel=channel, power=power_dbm))
+        dev._set_parameter(c.BANDWIDTH_RES_CH.format(channel=channel, ifbw=ifbw_hz))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=1, state='ON'))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=2, state='OFF'))
+        dev._set_parameter(c.TRIGGER_SOURCE_IMM)
+        # одна трейса gen_ch1 (S11, SWR): создаём, затем удаляем ВСЕ посторонние
+        # (Trc1/S21 тянет порт 2 в работу - "2xsingle"; чужие имена копятся от экспериментов)
+        dev._set_parameter(c.TRACE_DEF.format(channel=channel, trace_name=self.TRACE_NAME, param='S11'))
+        cat = dev._ask_parameter(c.TRACE_CATALOG.format(channel=channel))
+        if cat:
+            fields = [f.strip().strip("'") for f in cat.strip("'").split(',')]
+            names = fields[0::2]  # CAT = пары "имя,параметр"
+            for name in names:
+                if name and name != self.TRACE_NAME:
+                    dev._set_parameter(c.TRACE_DEL.format(channel=channel, trace_name=name))
+        # окно: DELete слотов посторонних/мёртвых трейс, затем чистый FEED
+        # (STAT OFF единственного окна запрещён прибором: -114)
+        wcat = dev._ask_parameter(c.WINDOW_CATALOG.format(window=window))
+        if wcat:
+            fields = [f.strip().strip("'") for f in wcat.strip("'").split(',')]
+            for slot, name in zip(fields[0::2], fields[1::2]):
+                if slot.isdigit() and name != self.TRACE_NAME:
+                    dev._set_parameter(c.WINDOW_SLOT_DEL.format(window=window, index=slot))
+        dev._set_parameter(c.WINDOW_ON.format(window=window))
+        dev._set_parameter(c.WINDOW_FEED.format(window=window, index=1, trace_name=self.TRACE_NAME))
+        dev._set_parameter(c.WINDOW_AUTO.format(window=window, index=1))
+        dev._set_parameter(c.TRACE_SELECT.format(channel=channel, trace_name=self.TRACE_NAME))
+        dev._set_parameter(c.TRACE_FORMAT.format(channel=channel, format='SWR'))
+        return self.state(channel=channel, window=window)
+
+    def state(self, channel: int = 1, window: int = 1) -> dict:
+        """Состояние генератора: каналы/трейсы/окно + все настройки порта 1."""
+        c = self._comlist
+
+        def q(cmd: str):
+            r = self._device._ask_parameter(cmd).strip()
+            return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';')
+
+        return {
+            'channels': q(c.CHANNEL_CATALOG),
+            'traces': q(c.TRACE_CATALOG.format(channel=channel)),
+            'window': q(c.WINDOW_CATALOG.format(window=window)),
+            'swe_mode': q(c.SWEEP_MODE_QUERY.format(channel=channel)),
+            'swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel)),
+            'points': q(c.SWEEP_POINTS_QUERY_CH.format(channel=channel)),
+            'freq_cw': q(c.CW_FREQ_QUERY.format(channel=channel)),
+            'power_dbm': q(c.SRC_POWER_QUERY.format(channel=channel)),
+            'ifbw_hz': q(c.BANDWIDTH_QUERY.format(channel=channel)),
+            'port1_on': q(c.SRC_POWER_STATE_QUERY.format(channel=channel, port=1)),
+            'port2_on': q(c.SRC_POWER_STATE_QUERY.format(channel=channel, port=2)),
+        }
+
+    def is_generator_state(self, channel: int = 1, state: dict | None = None) -> bool:
+        """Прибор сейчас в режиме генерации?
+
+        Критерий режима (частота/мощность/IFBW - параметры, не режим):
+        POIN + 1 точка + HOLD + источник на порту 1, порт 2 выключен.
+        """
+        st = state if state is not None else self.state(channel=channel)
+        return (
+            st.get('swe_type') == 'POIN'
+            and st.get('points') == '1'
+            and st.get('swe_mode') == 'HOLD'
+            and st.get('port1_on') == '1'
+            and st.get('port2_on') == '0'
+        )
+
+    def _drain_errors(self, limit: int = 10) -> None:
+        """Вычитать очередь ошибок SCPI (чтобы ошибки LOAD не копились)."""
+        for _ in range(limit):
+            r = self._device._ask_parameter('SYST:ERR?').strip()
+            if r.startswith('0,'):
+                break
+
+    def ensure(self, channel: int = 1, window: int = 1,
+               freq_hz: float = 10_000_000, power_dbm: float = 5,
+               ifbw_hz: float = 1) -> dict:
+        """Проверить режим генерации; если нет - работать через файл gen_cont.znx.
+
+        Логика:
+          - режим генерации уже стоит -> ничего не менять (правки пользователя
+            остаются временными до его ручного Save);
+          - иначе, если gen_cont.znx существует -> загрузить его (LOAD:STATe)
+            и работать в нём;
+          - файла нет (или он не генераторный) -> настроить канал по рецепту
+            cw() и сохранить как gen_cont.znx.
+        """
+        st = self.state(channel=channel, window=window)
+        if self.is_generator_state(channel, st):
+            return {'action': 'уже в режиме генерации', 'state': st}
+
+        cat = self._device._ask_parameter(self._comlist.MEMORY_CATALOG)
+        file_in_list = bool(cat) and (self.GEN_FILE + '.znx') in cat
+
+        if file_in_list:
+            path = f"{self.VNA_DIR}\\{self.GEN_FILE}"
+            self._device._set_parameter(
+                self._comlist.LOAD_STATE.format(channel=channel, path=path))
+            self._drain_errors()  # битый/удалённый файл: -250 не оставлять в очереди
+            st = self.state(channel=channel, window=window)
+            if self.is_generator_state(channel, st):
+                return {'action': f'загружен {self.GEN_FILE}.znx', 'state': st}
+
+        # файла нет / он не генераторный: настроить и создать
+        st = self.cw(channel=channel, window=window,
+                     freq_hz=freq_hz, power_dbm=power_dbm, ifbw_hz=ifbw_hz)
+        path = f"{self.VNA_DIR}\\{self.GEN_FILE}"
+        self._device._set_parameter(
+            self._comlist.STORE_STATE.format(channel=channel, path=path))
+        return {'action': f'настроен и создан {self.GEN_FILE}.znx',
+                'state': self.state(channel=channel, window=window)}
+
+
+class Amp:
+    """Проверка усилителя: собирает конфигурацию пресета пользователя
+    (снята с открытого пресета 2026-11-10, hmc451lc/visa_amp, слепок
+    amp_preset_snapshot.json).
+
+    Ch1 - АЧХ:   LIN 1 МГц-20 ГГц, 2000 точек, авто-время, IFBW 50 кГц,
+                 +5 дБм, усреднение 10 (выкл), трейсы S21/Ref/S12/S11/S22 (MLOG).
+    Ch2 - сжатие: POW-свип на CW 2 ГГц, -40.01..+5 дБм, 2000 точек,
+                 ручное время 0.0868 с, 0 дБм, трейса pow (S21, MLOG).
+    Все трейсы в одном окне, 5 дБ/див, RLEV 0.
+
+    Ограничение: калибровка через SCPI не переносится - на чистом файле
+    setup() ставит все настройки, но CAL будет OFF. Калибровочные данные
+    живут в файле пресета (*.znx).
+    """
+
+    # Ch1 - частотный свип
+    F_STAR = 1_000_000
+    F_STOP = 20_000_000_000
+    POINTS = 2000
+    IFBW_HZ = 50_000
+    AVER_COUNT = 10
+    CH1_POWER_DBM = 5
+    CH1_TRACES = [('S21', 'S21'), ('Ref', 'S21'), ('S12', 'S12'),
+                  ('S11', 'S11'), ('S22', 'S22')]
+    # Ch2 - свип по мощности
+    CW_HZ = 2_000_000_000
+    P_START = -40.01
+    P_STOP = 5
+    CH2_POWER_DBM = 0
+    CH2_SWEEP_TIME = 0.0868
+    TRACE_POW = ('pow', 'S21')
+    # масштаб всех трейс (RPOS в процентах: 50% = 5-е деление из 10, центр)
+    SCALE_PDIV_DB = 5
+    SCALE_RLEV_DB = 0
+    SCALE_RPOS = 50
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
+        self._device = device
+        self._comlist = comlist
+
+    def setup(self, channel: int = 1, window: int = 1) -> dict:
+        """Собрать проверку усилителя на чистом файле и вернуть слепок состояния.
+
+        Порядок: настройки Ch1 -> трейсы Ch1 -> трейса pow (SDEF на CALC2
+        неявно создаёт канал 2) -> настройки Ch2 -> раскладка окна.
+        """
+        c = self._comlist
+        dev = self._device
+
+        # --- Ch1: АЧХ ---
+        dev._set_parameter(c.INIT_CONT_ON.format(channel=channel))
+        dev._set_parameter(c.SWEEP_TYPE_LIN_CH.format(channel=channel))
+        dev._set_parameter(c.FREQ_STAR_CH.format(channel=channel, freq=self.F_STAR))
+        dev._set_parameter(c.FREQ_STOP_CH.format(channel=channel, freq=self.F_STOP))
+        dev._set_parameter(c.SWEEP_POINTS_CH.format(channel=channel, points=self.POINTS))
+        dev._set_parameter(c.SWEEP_TIME_AUTO_CH.format(channel=channel, state='ON'))
+        dev._set_parameter(c.BANDWIDTH_RES_CH.format(channel=channel, ifbw=self.IFBW_HZ))
+        dev._set_parameter(c.AVER_COUNT_CH.format(channel=channel, count=self.AVER_COUNT))
+        dev._set_parameter(c.AVER_STATE_CH.format(channel=channel, state='OFF'))
+        dev._set_parameter(c.SRC_POWER_CH.format(channel=channel, power=self.CH1_POWER_DBM))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=1, state='ON'))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel, port=2, state='ON'))
+        dev._set_parameter(c.TRIGGER_SOURCE_IMM)
+
+        # --- трейсы Ch1: чужие удалить, свои создать ---
+        cat = dev._ask_parameter(c.TRACE_CATALOG.format(channel=channel))
+        if cat:
+            fields = [f.strip().strip("'") for f in cat.strip("'").split(',')]
+            for name in fields[0::2]:
+                if name:
+                    dev._set_parameter(c.TRACE_DEL.format(channel=channel, trace_name=name))
+        for name, param in self.CH1_TRACES:
+            dev._set_parameter(c.TRACE_DEF.format(channel=channel, trace_name=name, param=param))
+            dev._set_parameter(c.TRACE_SELECT.format(channel=channel, trace_name=name))
+            dev._set_parameter(c.TRACE_FORMAT.format(channel=channel, format='MLOG'))
+
+        # --- Ch2: свип по мощности (SDEF на CALC2 неявно создаёт канал 2) ---
+        pow_name, pow_param = self.TRACE_POW
+        dev._set_parameter(c.TRACE_DEF.format(channel=channel + 1, trace_name=pow_name, param=pow_param))
+        dev._set_parameter(c.SWEEP_TYPE_POW_CH.format(channel=channel + 1))
+        dev._set_parameter(c.CW_FREQ_CH.format(channel=channel + 1, freq=self.CW_HZ))
+        dev._set_parameter(c.SWEEP_POINTS_CH.format(channel=channel + 1, points=self.POINTS))
+        dev._set_parameter(c.SWEEP_TIME_CH.format(channel=channel + 1, time=self.CH2_SWEEP_TIME))
+        dev._set_parameter(c.SWEEP_TIME_AUTO_CH.format(channel=channel + 1, state='OFF'))
+        dev._set_parameter(c.BANDWIDTH_RES_CH.format(channel=channel + 1, ifbw=self.IFBW_HZ))
+        dev._set_parameter(c.AVER_COUNT_CH.format(channel=channel + 1, count=self.AVER_COUNT))
+        dev._set_parameter(c.AVER_STATE_CH.format(channel=channel + 1, state='OFF'))
+        dev._set_parameter(c.SRC_POWER_CH.format(channel=channel + 1, power=self.CH2_POWER_DBM))
+        dev._set_parameter(c.POW_START_CH.format(channel=channel + 1, power=self.P_START))
+        dev._set_parameter(c.POW_STOP_CH.format(channel=channel + 1, power=self.P_STOP))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel + 1, port=1, state='ON'))
+        dev._set_parameter(c.SRC_POWER_STATE_CH.format(channel=channel + 1, port=2, state='ON'))
+        dev._set_parameter(c.INIT_CONT_ON.format(channel=channel + 1))
+        dev._set_parameter(c.TRIGGER_SOURCE_IMM)
+        dev._set_parameter(c.TRACE_SELECT.format(channel=channel + 1, trace_name=pow_name))
+        dev._set_parameter(c.TRACE_FORMAT.format(channel=channel + 1, format='MLOG'))
+
+        # --- окно: вычистить слоты и разложить все шесть трейс ---
+        wcat = dev._ask_parameter(c.WINDOW_CATALOG.format(window=window))
+        if wcat:
+            fields = [f.strip().strip("'") for f in wcat.strip("'").split(',')]
+            for slot in fields[0::2]:
+                if slot.isdigit():
+                    dev._set_parameter(c.WINDOW_SLOT_DEL.format(window=window, index=slot))
+        dev._set_parameter(c.WINDOW_ON.format(window=window))
+        feed_names = [n for n, _ in self.CH1_TRACES] + [pow_name]
+        for i, name in enumerate(feed_names, start=1):
+            dev._set_parameter(c.WINDOW_FEED.format(window=window, index=i, trace_name=name))
+            dev._set_parameter(c.Y_RLEVEL.format(window=window, index=i, value=self.SCALE_RLEV_DB))
+            dev._set_parameter(c.Y_PDIV.format(window=window, index=i, value=self.SCALE_PDIV_DB))
+            dev._set_parameter(c.Y_RPOS.format(window=window, index=i, value=self.SCALE_RPOS))
+
+        return self.state(channel=channel, window=window)
+
+    def state(self, channel: int = 1, window: int = 1) -> dict:
+        """Слепок собранной конфигурации (каналы, трейсы, окно)."""
+        c = self._comlist
+
+        def q(cmd: str):
+            r = self._device._ask_parameter(cmd).strip()
+            return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';')
+
+        return {
+            'channels': q(c.CHANNEL_CATALOG),
+            'ch1_traces': q(c.TRACE_CATALOG.format(channel=channel)),
+            'ch2_traces': q(c.TRACE_CATALOG.format(channel=channel + 1)),
+            'ch1_swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel)),
+            'ch2_swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel + 1)),
+            'ch2_cw': q(c.CW_FREQ_QUERY.format(channel=channel + 1)),
+            'window': q(c.WINDOW_CATALOG.format(window=window)),
+        }
+
+
 class ZNB20(VisaComp):
     """
     Анализатор цепей Rohde & Schwarz ZNB20.
@@ -278,6 +736,9 @@ class ZNB20(VisaComp):
         self.power = Power(self, self._comlist)
         self.sweep = Sweep(self, self._comlist)
         self.meas = Meas(self, self._comlist)
+        self.cal = Cal(self, self._comlist)
+        self.gen = Gen(self, self._comlist)
+        self.amp = Amp(self, self._comlist)
         
 
 
