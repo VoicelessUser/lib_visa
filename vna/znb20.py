@@ -517,6 +517,9 @@ class Preset(abc.ABC):
         self._comlist = comlist
         self._sys = system
 
+    # имя файла пресета в System.SETUPS_DIR (переопределяется в подклассах)
+    FILE_NAME: str | None = None
+
     def _read(self, cmd: str):
         r = self._device._ask_parameter(cmd).strip()
         return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';').strip("'")
@@ -572,6 +575,21 @@ class Preset(abc.ABC):
         return {'action': 'пресет применён', 'state': st,
                 'verified': self._verify_state(st)}
 
+    def save_file(self, channel: int = 1) -> bool:
+        """Сохранить текущее состояние канала как файл этого пресета."""
+        assert self.FILE_NAME, 'у пресета не задан FILE_NAME'
+        return self._sys.new_file(self.FILE_NAME, channel=channel)
+
+    def open_file(self, channel: int = 1, window: int = 1) -> dict:
+        """Открыть готовый файл пресета из System.SETUPS_DIR и проверить его.
+
+        Возвращает {'loaded': bool, 'verified': bool, 'state': dict}.
+        """
+        assert self.FILE_NAME, 'у пресета не задан FILE_NAME'
+        loaded = self._sys.load_file(self.FILE_NAME, channel=channel)
+        st = self.state(channel=channel, window=window)
+        return {'loaded': loaded, 'verified': self._verify_state(st), 'state': st}
+
 
 class Gen(Preset):
     """Непрерывный CW-генератор на порту 1 (рецепт проверен на железе 2026-11-10).
@@ -588,6 +606,7 @@ class Gen(Preset):
     """
 
     TRACE_NAME = 'gen_ch1'
+    FILE_NAME = 'gen_cont'
     GEN_FILE = 'gen_cont'
 
     def __init__(self, device: VisaComp, comlist: ZNB20Commands, system: System):
@@ -701,16 +720,15 @@ class Gen(Preset):
         if self._verify_state(st):
             return {'action': 'уже в режиме генерации', 'state': st}
 
-        if self._sys.file_exists(self.GEN_FILE):
-            self._sys.load_file(self.GEN_FILE, channel=channel)
-            st = self.state(channel=channel, window=window)
-            if self._verify_state(st):
-                return {'action': f'загружен {self.GEN_FILE}.znx', 'state': st}
+        if self._sys.file_exists(self.FILE_NAME):
+            r = self.open_file(channel=channel, window=window)
+            if r['verified']:
+                return {'action': f'загружен {self.FILE_NAME}.znx', 'state': r['state']}
 
         # файла нет / он не генераторный: настроить и создать
         st = self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
-        self._sys.new_file(self.GEN_FILE, channel=channel)
-        return {'action': f'настроен и создан {self.GEN_FILE}.znx',
+        self._sys.new_file(self.FILE_NAME, channel=channel)
+        return {'action': f'настроен и создан {self.FILE_NAME}.znx',
                 'state': self.state(channel=channel, window=window)}
 
 
@@ -731,6 +749,7 @@ class Amp(Preset):
     """
 
     # Ch1 - частотный свип
+    FILE_NAME = 'amp_test'
     F_STAR = 1_000_000
     F_STOP = 20_000_000_000
     POINTS = 2000
@@ -877,6 +896,7 @@ class Passive(Preset):
     IFBW_HZ = 50_000
     AVER_COUNT = 10
     POWER_DBM = 5
+    FILE_NAME = 'passive_test'
     TRACES = [('S21', 'S21'), ('Ref', 'S21'), ('S12', 'S12'),
               ('S11', 'S11'), ('S22', 'S22')]
     SCALE_PDIV_DB = 5
