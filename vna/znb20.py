@@ -449,7 +449,7 @@ class System:
 
     VNA_DIR = r'C:\Users\Public\Documents\Rohde-Schwarz\VNA'
     # папка пользовательских пресетов (то, что видно в диалоге recall на панели)
-    SETUPS_DIR = VNA_DIR + r'\recallsets'
+    SETUPS_DIR = r'C:\Users\instrument\presets'
 
     def __init__(self, device: VisaComp, comlist: ZNB20Commands):
         self._device = device
