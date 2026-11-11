@@ -1,3 +1,4 @@
+import abc
 from dataclasses import dataclass
 from ..base_classes import VisaComp
 from math import floor, ceil
@@ -83,6 +84,7 @@ class ZNB20Commands:
     TRACE_CATALOG: str = ":CALC{channel}:PARameter:CATalog?"
     WINDOW_CATALOG: str = ":DISPlay:WINDow{window}:TRACe:CATalog?"
     MEMORY_CATALOG: str = "MEMory:CATalog?"
+    MEMORY_DIR_CATALOG: str = "MMEMory:CATalog? '{path}'"
     STORE_STATE: str = "MMEMory:STORe:STATe {channel},'{path}'"
     LOAD_STATE: str = "MMEMory:LOAD:STATe {channel},'{path}'"
     SWEEP_MODE_QUERY: str = ":SENS{channel}:SWEep:MODE?"
@@ -436,7 +438,140 @@ class Cal:
         return self.sweep_vs_cal(channel)
 
 
-class Gen:
+class System:
+    """Системные операции прибора: очередь ошибок SCPI и файлы настроек.
+
+    Файлы создаются/грузятся через MMEMory:STORe/LOAD:STATe в папку
+    C:\\Users\\Public\\Documents\\Rohde-Schwarz\\VNA (список - MEMory:CATalog?,
+    расширение .znx дописывается прибором само). Изменения, внесённые после
+    загрузки файла, прибор держит временными до ручного Save на панели.
+    """
+
+    VNA_DIR = r'C:\Users\Public\Documents\Rohde-Schwarz\VNA'
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
+        self._device = device
+        self._comlist = comlist
+
+    def drain_errors(self, limit: int = 10) -> None:
+        """Вычитать очередь ошибок SCPI (чтобы ошибки не копились)."""
+        for _ in range(limit):
+            r = self._device._ask_parameter('SYST:ERR?').strip()
+            if r.startswith('0,'):
+                break
+
+    def files(self) -> list[str]:
+        """Файлы настроек в папке прибора (MMEMory:CATalog? по VNA_DIR).
+
+        ВНИМАНИЕ: MEMory:CATalog? (без пути) - это список НЕДАВНИХ файлов
+        для recall, а не полный каталог: для проверки существования файла
+        он не годится. Ответ MMEM:CATalog?: '<всего>,<свободно>,' затем
+        тройки '<имя>,<размер>,<дата>' (<DIR> вместо размера у папок).
+        """
+        r = self._device._ask_parameter(
+            self._comlist.MEMORY_DIR_CATALOG.format(path=self.VNA_DIR)).strip()
+        if r.startswith('Error') or r == 'Not connected' or r == '':
+            return []
+        rest = [t.strip() for t in r.split(',')][2:]
+        names = rest[0::3]
+        sizes = rest[1::3]
+        return [n.strip("'") for n, s in zip(names, sizes) if n and s != '<DIR>']
+
+    def file_exists(self, name: str) -> bool:
+        """Есть ли файл name(.znx) в списке recall."""
+        return (name + '.znx') in self.files()
+
+    def new_file(self, name: str, channel: int = 1) -> bool:
+        """Создать файл name.znx с текущим состоянием канала."""
+        self._device._set_parameter(
+            self._comlist.STORE_STATE.format(channel=channel, path=f'{self.VNA_DIR}\\{name}'))
+        self.drain_errors()
+        return self.file_exists(name)
+
+    def load_file(self, name: str, channel: int = 1) -> bool:
+        """Загрузить файл name.znx в канал (успех = файл остался в списке)."""
+        self._device._set_parameter(
+            self._comlist.LOAD_STATE.format(channel=channel, path=f'{self.VNA_DIR}\\{name}'))
+        self.drain_errors()  # битый/удалённый файл: -250 не оставлять в очереди
+        return self.file_exists(name)
+
+
+class Preset(abc.ABC):
+    """Базовый класс пресетов ZNB20 (Gen, Amp, Passive).
+
+    Подкласс обязан определить:
+      - _verify_state(state): критерий "прибор сейчас в этом пресете";
+      - _install(channel, window): собрать пресет заново (записи SCPI),
+        вернуть слепок состояния.
+
+    Базовые методы:
+      - verify(): опросить прибор и подтвердить, что активен этот пресет;
+      - apply(): если пресет уже активен - ничего не менять; иначе
+        _install() и повторная проверка.
+    """
+
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands, system: System):
+        self._device = device
+        self._comlist = comlist
+        self._sys = system
+
+    def _read(self, cmd: str):
+        r = self._device._ask_parameter(cmd).strip()
+        return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';').strip("'")
+
+    def _trace_names(self, cat) -> list[str]:
+        """Имена трейс из ответа CATalog (формат: пары "имя,параметр" в одной кавычке)."""
+        if not cat:
+            return []
+        fields = [f.strip().strip("'") for f in cat.strip("'").split(',')]
+        return [n for n in fields[0::2] if n]
+
+    def _channel_numbers(self, cat) -> list[int]:
+        """Номера каналов из ответа CONFigure:CHANnel:CATalog? (пары "номер,имя")."""
+        if not cat:
+            return []
+        fields = [f.strip() for f in cat.strip("'").split(',')]
+        out = []
+        for x in fields[0::2]:
+            try:
+                out.append(int(float(x)))
+            except ValueError:
+                continue
+        return out
+
+    def state(self, channel: int = 1, window: int = 1) -> dict:
+        c = self._comlist
+        return {
+            'channels': self._read(c.CHANNEL_CATALOG),
+            'traces': self._read(c.TRACE_CATALOG.format(channel=channel)),
+            'swe_type': self._read(c.SWEEP_TYPE_QUERY.format(channel=channel)),
+            'swe_mode': self._read(c.SWEEP_MODE_QUERY.format(channel=channel)),
+            'window': self._read(c.WINDOW_CATALOG.format(window=window)),
+        }
+
+    @abc.abstractmethod
+    def _verify_state(self, state: dict) -> bool:
+        """Критерий: прибор сейчас в этом пресете?"""
+
+    @abc.abstractmethod
+    def _install(self, channel: int, window: int) -> dict:
+        """Собрать пресет заново; вернуть слепок состояния."""
+
+    def verify(self, channel: int = 1, window: int = 1) -> bool:
+        """Опросить прибор и подтвердить, что активен этот пресет."""
+        return self._verify_state(self.state(channel=channel, window=window))
+
+    def apply(self, channel: int = 1, window: int = 1) -> dict:
+        """Если пресет уже активен - ничего не менять; иначе установить."""
+        st = self.state(channel=channel, window=window)
+        if self._verify_state(st):
+            return {'action': 'пресет уже активен', 'state': st}
+        st = self._install(channel, window)
+        return {'action': 'пресет применён', 'state': st,
+                'verified': self._verify_state(st)}
+
+
+class Gen(Preset):
     """Непрерывный CW-генератор на порту 1 (рецепт проверен на железе 2026-11-10).
 
     Уроки железа, зашитые в рецепт:
@@ -452,18 +587,22 @@ class Gen:
 
     TRACE_NAME = 'gen_ch1'
     GEN_FILE = 'gen_cont'
-    VNA_DIR = r'C:\Users\Public\Documents\Rohde-Schwarz\VNA'
 
-    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
-        self._device = device
-        self._comlist = comlist
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands, system: System):
+        super().__init__(device, comlist, system)
 
     def cw(self, channel: int = 1, freq_hz: float = 10_000_000,
            power_dbm: float = 5, ifbw_hz: float = 1, window: int = 1) -> dict:
-        """Поднять непрерывный генератор на порту 1 и вернуть состояние.
+        """Принудительно поднять генератор (без проверки режима) и вернуть слепок."""
+        return self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
+
+    def _install(self, channel: int = 1, window: int = 1,
+                 freq_hz: float = 10_000_000, power_dbm: float = 5,
+                 ifbw_hz: float = 1) -> dict:
+        """Собрать генератор заново.
 
         Порядок важен: HOLD до смены настроек (без циклов при настройке),
-        трейса gen_ch1 до удаления Trc1 (окно не должно остаться пустым).
+        трейса gen_ch1 до удаления посторонних (окно не должно остаться пустым).
         """
         c = self._comlist
         dev = self._device
@@ -526,26 +665,22 @@ class Gen:
         }
 
     def is_generator_state(self, channel: int = 1, state: dict | None = None) -> bool:
-        """Прибор сейчас в режиме генерации?
-
-        Критерий режима (частота/мощность/IFBW - параметры, не режим):
-        POIN + 1 точка + HOLD + источник на порту 1, порт 2 выключен.
-        """
+        """Псевдоним verify() (режим генерации - это и есть пресет Gen)."""
         st = state if state is not None else self.state(channel=channel)
-        return (
-            st.get('swe_type') == 'POIN'
-            and st.get('points') == '1'
-            and st.get('swe_mode') == 'HOLD'
-            and st.get('port1_on') == '1'
-            and st.get('port2_on') == '0'
-        )
+        return self._verify_state(st)
 
-    def _drain_errors(self, limit: int = 10) -> None:
-        """Вычитать очередь ошибок SCPI (чтобы ошибки LOAD не копились)."""
-        for _ in range(limit):
-            r = self._device._ask_parameter('SYST:ERR?').strip()
-            if r.startswith('0,'):
-                break
+    def _verify_state(self, state: dict) -> bool:
+        """Критерий пресета (частота/мощность/IFBW - параметры, не режим):
+        POIN + 1 точка + HOLD + источник на порту 1, порт 2 выключен,
+        трейса gen_ch1 на месте."""
+        return (
+            state.get('swe_type') == 'POIN'
+            and state.get('points') == '1'
+            and state.get('swe_mode') == 'HOLD'
+            and state.get('port1_on') == '1'
+            and state.get('port2_on') == '0'
+            and self.TRACE_NAME in self._trace_names(state.get('traces'))
+        )
 
     def ensure(self, channel: int = 1, window: int = 1,
                freq_hz: float = 10_000_000, power_dbm: float = 5,
@@ -561,32 +696,23 @@ class Gen:
             cw() и сохранить как gen_cont.znx.
         """
         st = self.state(channel=channel, window=window)
-        if self.is_generator_state(channel, st):
+        if self._verify_state(st):
             return {'action': 'уже в режиме генерации', 'state': st}
 
-        cat = self._device._ask_parameter(self._comlist.MEMORY_CATALOG)
-        file_in_list = bool(cat) and (self.GEN_FILE + '.znx') in cat
-
-        if file_in_list:
-            path = f"{self.VNA_DIR}\\{self.GEN_FILE}"
-            self._device._set_parameter(
-                self._comlist.LOAD_STATE.format(channel=channel, path=path))
-            self._drain_errors()  # битый/удалённый файл: -250 не оставлять в очереди
+        if self._sys.file_exists(self.GEN_FILE):
+            self._sys.load_file(self.GEN_FILE, channel=channel)
             st = self.state(channel=channel, window=window)
-            if self.is_generator_state(channel, st):
+            if self._verify_state(st):
                 return {'action': f'загружен {self.GEN_FILE}.znx', 'state': st}
 
         # файла нет / он не генераторный: настроить и создать
-        st = self.cw(channel=channel, window=window,
-                     freq_hz=freq_hz, power_dbm=power_dbm, ifbw_hz=ifbw_hz)
-        path = f"{self.VNA_DIR}\\{self.GEN_FILE}"
-        self._device._set_parameter(
-            self._comlist.STORE_STATE.format(channel=channel, path=path))
+        st = self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
+        self._sys.new_file(self.GEN_FILE, channel=channel)
         return {'action': f'настроен и создан {self.GEN_FILE}.znx',
                 'state': self.state(channel=channel, window=window)}
 
 
-class Amp:
+class Amp(Preset):
     """Проверка усилителя: собирает конфигурацию пресета пользователя
     (снята с открытого пресета 2026-11-10, hmc451lc/visa_amp, слепок
     amp_preset_snapshot.json).
@@ -623,12 +749,42 @@ class Amp:
     SCALE_RLEV_DB = 0
     SCALE_RPOS = 50
 
-    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
-        self._device = device
-        self._comlist = comlist
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands, system: System):
+        super().__init__(device, comlist, system)
 
     def setup(self, channel: int = 1, window: int = 1) -> dict:
-        """Собрать проверку усилителя на чистом файле и вернуть слепок состояния.
+        """Проверить пресет и установить, если он не активен (см. Preset.apply)."""
+        return self.apply(channel=channel, window=window)
+
+    def state(self, channel: int = 1, window: int = 1) -> dict:
+        st = super().state(channel=channel, window=window)
+        st['ch1_traces'] = st['traces']
+        st['ch1_swe_type'] = st['swe_type']
+        # канала 2 может не быть (одноканальный файл): запрос CALC2 оставит
+        # -114 в очереди - читаем только если канал существует
+        if channel + 1 in self._channel_numbers(st['channels']):
+            st['ch2_traces'] = self._read(self._comlist.TRACE_CATALOG.format(channel=channel + 1))
+            st['ch2_swe_type'] = self._read(self._comlist.SWEEP_TYPE_QUERY.format(channel=channel + 1))
+            st['ch2_cw'] = self._read(self._comlist.CW_FREQ_QUERY.format(channel=channel + 1))
+        else:
+            st['ch2_traces'] = None
+            st['ch2_swe_type'] = None
+            st['ch2_cw'] = None
+        return st
+
+    def _verify_state(self, state: dict) -> bool:
+        """Пресет = оба канала с нужными свипами и ровно своими трейсами."""
+        want_ch1 = {n for n, _ in self.CH1_TRACES}
+        want_ch2 = {self.TRACE_POW[0]}
+        return (
+            state.get('swe_type') == 'LIN'
+            and set(self._trace_names(state.get('traces'))) == want_ch1
+            and state.get('ch2_swe_type') == 'POW'
+            and set(self._trace_names(state.get('ch2_traces'))) == want_ch2
+        )
+
+    def _install(self, channel: int = 1, window: int = 1) -> dict:
+        """Собрать проверку усилителя заново.
 
         Порядок: настройки Ch1 -> трейсы Ch1 -> трейса pow (SDEF на CALC2
         неявно создаёт канал 2) -> настройки Ch2 -> раскладка окна.
@@ -701,26 +857,8 @@ class Amp:
 
         return self.state(channel=channel, window=window)
 
-    def state(self, channel: int = 1, window: int = 1) -> dict:
-        """Слепок собранной конфигурации (каналы, трейсы, окно)."""
-        c = self._comlist
 
-        def q(cmd: str):
-            r = self._device._ask_parameter(cmd).strip()
-            return None if (r.startswith('Error') or r == 'Not connected' or r == '') else r.rstrip(';')
-
-        return {
-            'channels': q(c.CHANNEL_CATALOG),
-            'ch1_traces': q(c.TRACE_CATALOG.format(channel=channel)),
-            'ch2_traces': q(c.TRACE_CATALOG.format(channel=channel + 1)),
-            'ch1_swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel)),
-            'ch2_swe_type': q(c.SWEEP_TYPE_QUERY.format(channel=channel + 1)),
-            'ch2_cw': q(c.CW_FREQ_QUERY.format(channel=channel + 1)),
-            'window': q(c.WINDOW_CATALOG.format(window=window)),
-        }
-
-
-class Passive:
+class Passive(Preset):
     """Пассивные измерения: один канал, без свипирования по мощности
     (слепок с открытого пресета visa_passive, 2026-11-11).
 
@@ -743,12 +881,23 @@ class Passive:
     SCALE_RLEV_DB = 0
     SCALE_RPOS = 80
 
-    def __init__(self, device: VisaComp, comlist: ZNB20Commands):
-        self._device = device
-        self._comlist = comlist
+    def __init__(self, device: VisaComp, comlist: ZNB20Commands, system: System):
+        super().__init__(device, comlist, system)
 
     def setup(self, channel: int = 1, window: int = 1) -> dict:
-        """Собрать пассивные измерения на чистом файле и вернуть слепок."""
+        """Проверить пресет и установить, если он не активен (см. Preset.apply)."""
+        return self.apply(channel=channel, window=window)
+
+    def _verify_state(self, state: dict) -> bool:
+        """Пресет = LIN-свип и ровно пять своих трейс."""
+        want = {n for n, _ in self.TRACES}
+        return (
+            state.get('swe_type') == 'LIN'
+            and set(self._trace_names(state.get('traces'))) == want
+        )
+
+    def _install(self, channel: int = 1, window: int = 1) -> dict:
+        """Собрать пассивные измерения заново."""
         c = self._comlist
         dev = self._device
 
@@ -825,9 +974,10 @@ class ZNB20(VisaComp):
         self.sweep = Sweep(self, self._comlist)
         self.meas = Meas(self, self._comlist)
         self.cal = Cal(self, self._comlist)
-        self.gen = Gen(self, self._comlist)
-        self.amp = Amp(self, self._comlist)
-        self.passive = Passive(self, self._comlist)
+        self.system = System(self, self._comlist)
+        self.gen = Gen(self, self._comlist, self.system)
+        self.amp = Amp(self, self._comlist, self.system)
+        self.passive = Passive(self, self._comlist, self.system)
         
 
 
