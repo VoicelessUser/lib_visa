@@ -83,6 +83,7 @@ class ZNB20Commands:
     CHANNEL_CATALOG: str = ":CONFigure:CHANnel:CATalog?"
     TRACE_CATALOG: str = ":CALC{channel}:PARameter:CATalog?"
     WINDOW_CATALOG: str = ":DISPlay:WINDow{window}:TRACe:CATalog?"
+    CHANNEL_DELETE: str = ":INSTrument:DELete {channel};"
     MEMORY_CATALOG: str = "MEMory:CATalog?"
     MEMORY_DIR_CATALOG: str = "MMEMory:CATalog? '{path}'"
     STORE_STATE: str = "MMEMory:STORe:STATe {channel},'{path}'"
@@ -461,6 +462,12 @@ class System:
             r = self._device._ask_parameter('SYST:ERR?').strip()
             if r.startswith('0,'):
                 break
+
+    def delete_channel(self, channel: int) -> None:
+        """Удалить канал (INSTrument:DELete) и вычистить очередь ошибок."""
+        self._device._set_parameter(
+            self._comlist.CHANNEL_DELETE.format(channel=channel))
+        self.drain_errors()
 
     def files(self) -> list[str]:
         """Файлы настроек в папке пресетов (MMEMory:CATalog? по SETUPS_DIR).
