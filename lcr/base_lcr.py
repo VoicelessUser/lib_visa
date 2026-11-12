@@ -59,6 +59,19 @@ class LCRCommands:
     set_volt: str = ':VOLT:LEV {voltage}'
     get_volt: str = ':VOLT:LEV?'
 
+    # Коррекция open/short/load (CORRection, проверено на E4980A)
+    set_corr_method: str = ':CORR:METHod {method}'  # SINGle | MULTi
+    get_corr_method: str = ':CORR:METHod?'
+    corr_open_exec: str = ':CORR:OPEN'  # измерить open-коррекцию
+    set_corr_open_state: str = ':CORR:OPEN:STATe {state}'
+    get_corr_open_state: str = ':CORR:OPEN:STATe?'
+    corr_short_exec: str = ':CORR:SHORt'  # измерить short-коррекцию
+    set_corr_short_state: str = ':CORR:SHORt:STATe {state}'
+    get_corr_short_state: str = ':CORR:SHORt:STATe?'
+    set_corr_length: str = ':CORR:LENGth {length}'  # 0 | 1 | 2 м
+    get_corr_length: str = ':CORR:LENGth?'
+    get_corr_data: str = ':CORR:USE:DATA:SINGle?'  # 1206 значений
+
 
 class BaseLcrMeter(VisaComp):
     """Базовый класс LCR-метра (Agilent/Keysight-style SCPI).

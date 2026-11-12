@@ -121,6 +121,92 @@ class Monitor:
         return self.device._ask_parameter(LCRCommands.get_dc_voltage)
 
 
+CORR_KEYS = ('open A', 'open B', 'short A', 'short B', 'load A', 'load B')
+
+
+def parse_correction_data(answer: str) -> list[dict]:
+    """Разбирает ответ :CORR:USE:DATA:SINGle? (1206 значений).
+
+    1206 = 201 тестовых точек × 6 [open A, open B, short A, short B,
+    load A, load B]. OPEN — сименсы (адмиттанс G, B), SHORT — омы
+    (импеданс R, X), LOAD — зависит от :CORR:LOAD:TYPE. Пустые точки
+    = 0. Хвостовые нулевые блоки обрезаются: остаются блоки до
+    последнего, где есть хоть одно ненулевое значение.
+    """
+    values = [float(v) for v in answer.split(',')]
+    blocks = [
+        dict(zip(CORR_KEYS, values[i:i + 6]))
+        for i in range(0, len(values), 6)
+    ]
+    filled = [i for i, block in enumerate(blocks) if any(block.values())]
+    return blocks[:filled[-1] + 1] if filled else []
+
+
+class Correction:
+    """Коррекция open/short/load E4980A (компенсация паразитиков).
+
+    measure_open()/measure_short() перезаписывают коэффициенты в приборе.
+    """
+    def __init__(self, device: BaseLcrMeter):
+        self.device = device
+
+    def measure_open(self):
+        """Выполняет измерение open-коррекции (:CORR:OPEN)."""
+        self.device._set_parameter(LCRCommands.corr_open_exec)
+
+    def measure_short(self):
+        """Выполняет измерение short-коррекции (:CORR:SHORt)."""
+        self.device._set_parameter(LCRCommands.corr_short_exec)
+
+    @property
+    def method(self) -> str:
+        """Метод коррекции: 'SING' (одна частота) или 'MULT' (таблица)."""
+        return self.device._ask_parameter(LCRCommands.get_corr_method).strip()
+
+    @method.setter
+    def method(self, method: str):
+        self.device._set_parameter(
+            LCRCommands.set_corr_method.format(method=method))
+
+    @property
+    def length(self) -> int:
+        """Длина компенсируемого кабеля в метрах (0, 1 или 2)."""
+        return int(self.device._ask_parameter(LCRCommands.get_corr_length))
+
+    @length.setter
+    def length(self, length: int):
+        self.device._set_parameter(
+            LCRCommands.set_corr_length.format(length=length))
+
+    @property
+    def open_state(self) -> bool:
+        """Вкл/выкл open-коррекции."""
+        return bool(int(self.device._ask_parameter(
+            LCRCommands.get_corr_open_state)))
+
+    @open_state.setter
+    def open_state(self, state: bool):
+        self.device._set_parameter(
+            LCRCommands.set_corr_open_state.format(state=1 if state else 0))
+
+    @property
+    def short_state(self) -> bool:
+        """Вкл/выкл short-коррекции."""
+        return bool(int(self.device._ask_parameter(
+            LCRCommands.get_corr_short_state)))
+
+    @short_state.setter
+    def short_state(self, state: bool):
+        self.device._set_parameter(
+            LCRCommands.set_corr_short_state.format(state=1 if state else 0))
+
+    @property
+    def data(self) -> list[dict]:
+        """Коэффициенты коррекции: блоки точек без хвостовых нулевых."""
+        answer = self.device._ask_parameter(LCRCommands.get_corr_data)
+        return parse_correction_data(answer)
+
+
 class E4980(BaseLcrMeter):
     """LCR-метр Keysight E4980."""
 
@@ -130,6 +216,7 @@ class E4980(BaseLcrMeter):
         self.meas_type_resistance = SetTypeResistance(self)
         self.monitor = Monitor(self)
         self.meas_type_inductance = SetTypeInductance(self)
+        self.corr = Correction(self)
 
 
 if __name__ == '__main__':
@@ -138,3 +225,4 @@ if __name__ == '__main__':
         lcr.frequency = 1000
         lcr.meas_type_capacitance.parallel_measurement()
         print(lcr.meas)
+        print(lcr.corr.data)
