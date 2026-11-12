@@ -1,4 +1,4 @@
-from .base_sourse_meter import CommList, DeviceSpecs, BaseSourceMeter
+from .base_source_meter import CommList, DeviceSpecs, BaseSourceMeter
 
 # 2461 в SCPI-режиме (не TSP): синтаксис серии 2400.
 # TODO: сверить set/ask_mode и set_v_limit с SCPI-справочником 2461

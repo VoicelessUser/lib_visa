@@ -1,7 +1,7 @@
-from .base_sourse_meter import CommList, DeviceSpecs, BaseSourceMeter
+from .base_source_meter import CommList, DeviceSpecs, BaseSourceMeter
 from ..base_classes.visa_comp_test import VisaCompTest, TEST_PORT
 
-sourse_meter_test_commands = CommList(
+source_meter_test_commands = CommList(
     set_mode_cv=":SOURce{channel}:FUNCtion:MODE VOLT",
     set_mode_cc=":SOURce{channel}:FUNCtion:MODE CURR",
     ask_mode=":SOURce{channel}:FUNCtion:MODE?",
@@ -27,7 +27,7 @@ sourse_meter_test_commands = CommList(
     set_off=":OUTPut{channel} OFF",
 )
 
-sourse_meter_test_specs = DeviceSpecs(
+source_meter_test_specs = DeviceSpecs(
     max_time_wait=2.0,
     delay=0.1,
     tolerance=0.02,
@@ -36,7 +36,7 @@ sourse_meter_test_specs = DeviceSpecs(
 
 
 class SourceMeterTest(BaseSourceMeter, VisaCompTest):
-    """Виртуальный сурсметр (2 канала) для отладки без железа.
+    """Виртуальный сорсметр (2 канала) для отладки без железа.
 
     Отвечает на любой запрос timestamp (порт 'test'), команды записи
     логируются. Полный API каналов (mode/set/limit/meas/on/off) доступен
@@ -44,7 +44,7 @@ class SourceMeterTest(BaseSourceMeter, VisaCompTest):
     """
 
     def __init__(self, port: str = TEST_PORT):
-        super().__init__(port, sourse_meter_test_commands, sourse_meter_test_specs)
+        super().__init__(port, source_meter_test_commands, source_meter_test_specs)
 
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-from .base_sourse_meter import CommList, DeviceSpecs, BaseSourceMeter
+from .base_source_meter import CommList, DeviceSpecs, BaseSourceMeter
 
 # B2962A: канал задаётся числовым префиксом (SOUR1:, SENS1:, OUTP1:),
 # у MEAS — суффиксом списка каналов (@1). Префикс '1' допустим наравне

@@ -2,9 +2,9 @@
 
 Python-библиотека для управления измерительными приборами по **VISA/SCPI** и **Serial**:
 источники питания, электронные нагрузки, мультиметры, анализаторы цепей (VNA),
-сурсметры, LCR-метры, анализаторы спектра и микроконтроллерные платы (ESP32).
+сорсметры, LCR-метры, анализаторы спектра и микроконтроллерные платы (ESP32).
 
-Версия: 0.2.3 · Лицензия: MIT · Python ≥ 3.9
+Версия: 0.3.0 · Лицензия: MIT · Python ≥ 3.10
 
 ## Установка
 
@@ -27,7 +27,7 @@ pip install -e .[test]
 | Источники питания | `DP832A`, `NGE100`, `AKIP1143`, `TH6400` | Rigol DP832A, Rohde & Schwarz NGE100, АКИП-1143, Tek/Keithley TH6400 |
 | Электронные нагрузки | `DL3021A`, `PEL500` | Rigol DL3021A (VISA), PEL500 (Serial) |
 | Мультиметры | `DM3068`, `AKIP2101` | Rigol DM3068, АКИП-2101 |
-| Сурсметры | `Keithley2461` | Keithley 2461 |
+| Сорсметры | `Keithley2461` | Keithley 2461 |
 | LCR-метры | `E4980` | Keysight E4980A |
 | Анализаторы цепей | `ZNB20` | Rohde & Schwarz ZNB20 |
 | Анализаторы спектра | `MS2038C` | Anritsu MS2038C |
@@ -42,7 +42,7 @@ lib_visa/
 │   ├── serial_comp.py  # SerialComp — базовый Serial-коммуникатор
 │   └── search.py       # Сканирование VISA-ресурсов (*IDN?)
 ├── power_supply/       # PowerSupply + Channel/SetChannel/MeasChannel
-├── sourse_meter/       # SourceMeter + Set/Meas
+├── source_meter/       # SourceMeter + Set/Meas
 ├── multimeter/         # Multimeter + Meas
 ├── load/, lcr/, vna/, spectrum_analyzer/, mc_usb/
 └── all_ports.yaml      # Таблица VISA-адресов приборов стенда
@@ -133,7 +133,7 @@ with DM3068('USB0::0x1AB1::0x0C94::DM3O274402192::INSTR') as mm:
     print(mm.meas.resistance)
 ```
 
-### Сурсметр
+### Сорсметр
 
 ```python
 from lib_visa import Keithley2461

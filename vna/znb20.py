@@ -28,10 +28,10 @@ class ZNB20Commands:
     SWEEP_TYPE_POINT: str = ":SWEep:TYPE POIN;"
     
     # Power sweep commands
-    POWER_START: str = ":SOURce{chanel}:POWer:STARt {power_dbm};"
-    POWER_STOP: str = ":SOURce{chanel}:POWer:STOP {power_dbm};"
-    SOURCE_FREQUENCY: str = ":SOURce{chanel}:FREQuency {freq_hz};"
-    SOURCE_POWER: str = ":SOURce{chanel}:POWer {power};"
+    POWER_START: str = ":SOURce{channel}:POWer:STARt {power_dbm};"
+    POWER_STOP: str = ":SOURce{channel}:POWer:STOP {power_dbm};"
+    SOURCE_FREQUENCY: str = ":SOURce{channel}:FREQuency {freq_hz};"
+    SOURCE_POWER: str = ":SOURce{channel}:POWer {power};"
     
     # Frequency commands
     CW_FREQUENCY: str = ":FREQuency:CW {freq_hz};"
@@ -169,9 +169,9 @@ class Frequency:
         """Установить CW частоту в Гц"""
         self._device._set_parameter(self._comlist.CW_FREQUENCY.format(freq_hz=freq_hz))
     
-    def set_source_frequency(self, chanel: int, freq_hz: float):
+    def set_source_frequency(self, channel: int, freq_hz: float):
         """Установить POW частоту в Гц"""
-        self._device._set_parameter(self._comlist.SOURCE_FREQUENCY.format(chanel=chanel, freq_hz=freq_hz))
+        self._device._set_parameter(self._comlist.SOURCE_FREQUENCY.format(channel=channel, freq_hz=freq_hz))
 
 
 class Power:
@@ -181,21 +181,21 @@ class Power:
         self._device = device
         self._comlist = comlist
 
-    def set_start(self,chanel:int, power_dbm: float):
+    def set_start(self,channel:int, power_dbm: float):
         """Установить начальную мощность в dBm"""
-        self._device._set_parameter(self._comlist.POWER_START.format(chanel=chanel, power_dbm=power_dbm))
+        self._device._set_parameter(self._comlist.POWER_START.format(channel=channel, power_dbm=power_dbm))
     
-    def set_stop(self,chanel:int, power_dbm: float):
+    def set_stop(self,channel:int, power_dbm: float):
         """Установить начальную мощность в dBm"""
-        self._device._set_parameter(self._comlist.POWER_STOP.format(chanel=chanel, power_dbm=power_dbm))
+        self._device._set_parameter(self._comlist.POWER_STOP.format(channel=channel, power_dbm=power_dbm))
     
-    def set_range(self,chanel:int, power_start:float, power_stop:float):
-        self.set_start(chanel=chanel, power_dbm= power_start)
-        self.set_stop(chanel=chanel, power_dbm= power_stop)
+    def set_range(self,channel:int, power_start:float, power_stop:float):
+        self.set_start(channel=channel, power_dbm= power_start)
+        self.set_stop(channel=channel, power_dbm= power_stop)
 
-    def set_source_power(self, chanel: int, power: float):
+    def set_source_power(self, channel: int, power: float):
         """Установить FREQ мощность в дБм"""
-        self._device._set_parameter(self._comlist.SOURCE_POWER.format(chanel=chanel, power=power))
+        self._device._set_parameter(self._comlist.SOURCE_POWER.format(channel=channel, power=power))
 
 
 class Sweep:
