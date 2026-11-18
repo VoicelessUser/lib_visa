@@ -266,85 +266,87 @@ class Meas:
         return point_amp_data
     
     def find_list_points(self, channel: int, point_freqs_hz: list[float], freq_data: list[float]|None = None) -> list[float]:
-        # Одно обращение к прибору
+        with self._device.group(f'find_list_points CH{channel}'):
+            # Одно обращение к прибору
 
-        amp_data = self.amp_data(channel)
-        if freq_data is None:
-            freq_data = self.freq_data(channel)
+            amp_data = self.amp_data(channel)
+            if freq_data is None:
+                freq_data = self.freq_data(channel)
 
-        
-        if len(freq_data) < 2:
-            raise ValueError("Not enough points")
-        
-        min_freq, max_freq = min(freq_data), max(freq_data)
-        step = freq_data[1] - freq_data[0]
-        
-        results = []
-        for point_freq_hz in point_freqs_hz:
-            # Валидация для каждой точки
-            if point_freq_hz >= max_freq or point_freq_hz < min_freq:
-                raise ValueError(f"Point frequency {point_freq_hz} Hz out of range [{min_freq}, {max_freq})")
-            
-            # Линейная интерполяция
-            i_point = (point_freq_hz - freq_data[0]) / step
-            i_floor = floor(i_point)
-            i_ceil = ceil(i_point)
-            
-            # Защита от выхода за границы массива
-            if i_ceil >= len(amp_data):
-                i_ceil = len(amp_data) - 1
-            
-            point_amp = amp_data[i_floor] + (amp_data[i_ceil] - amp_data[i_floor]) * (i_point - i_floor)
-            results.append(point_amp)
-        
-        return results
+
+            if len(freq_data) < 2:
+                raise ValueError("Not enough points")
+
+            min_freq, max_freq = min(freq_data), max(freq_data)
+            step = freq_data[1] - freq_data[0]
+
+            results = []
+            for point_freq_hz in point_freqs_hz:
+                # Валидация для каждой точки
+                if point_freq_hz >= max_freq or point_freq_hz < min_freq:
+                    raise ValueError(f"Point frequency {point_freq_hz} Hz out of range [{min_freq}, {max_freq})")
+
+                # Линейная интерполяция
+                i_point = (point_freq_hz - freq_data[0]) / step
+                i_floor = floor(i_point)
+                i_ceil = ceil(i_point)
+
+                # Защита от выхода за границы массива
+                if i_ceil >= len(amp_data):
+                    i_ceil = len(amp_data) - 1
+
+                point_amp = amp_data[i_floor] + (amp_data[i_ceil] - amp_data[i_floor]) * (i_point - i_floor)
+                results.append(point_amp)
+
+            return results
     
     def find_ndb_point(self, x_data:list[float], y_data:list[float], n_db_value: float, x_skip:float = 0):
         """
         Находит частоту, на которой значение амплитуды равно начальному значению + n_db_value.
-        
+
         :param x_data: Список частот (Гц)
         :param y_data: Список значений амплитуды (дБ)
         :param n_db_value: Искомое смещение в дБ относительно начального значения (например, -3)
         :param x_skip: Частота, до которой пропускать анализ (Гц)
         :return: Частота в Гц, где достигается искомое значение дБ
         """
-        if len(x_data) < 2 or len(y_data) < 2:
-            raise ValueError("Недостаточно точек для анализа")
-        
-        if len(x_data) != len(y_data):
-            raise ValueError("Длины x_data и y_data должны совпадать")
-        
-        min_x, max_x = min(x_data), max(x_data)
-        if x_skip >= max_x:
-            raise ValueError("x_skip должен быть меньше максимальной частоты в данных")
-        
-        start_idx = 0
-        for i, x in enumerate(x_data):
-            if x >= x_skip:
-                start_idx = i
-                break
-        
-        trimmed_x = x_data[start_idx:]
-        trimmed_y = y_data[start_idx:]
-        
-        start_y = trimmed_y[0]
-        target_y = start_y + n_db_value
-        
-        if target_y > max(trimmed_y) or target_y < min(trimmed_y):
-            return 99e9
-        
-        for i in range(len(trimmed_x) - 1):
-            y1, y2 = trimmed_y[i], trimmed_y[i + 1]
-            
-            if y1 <= target_y:
-                x1, x2 = trimmed_x[i], trimmed_x[i + 1]
-                t = (target_y - y1) / (y2 - y1)
-                result_x = x1 + t * (x2 - x1)
-                
-                return result_x
-        
-        raise ValueError(f"Значение {n_db_value} дБ не найдено в диапазоне")
+        with self._device.group('find_ndb_point'):
+            if len(x_data) < 2 or len(y_data) < 2:
+                raise ValueError("Недостаточно точек для анализа")
+
+            if len(x_data) != len(y_data):
+                raise ValueError("Длины x_data и y_data должны совпадать")
+
+            min_x, max_x = min(x_data), max(x_data)
+            if x_skip >= max_x:
+                raise ValueError("x_skip должен быть меньше максимальной частоты в данных")
+
+            start_idx = 0
+            for i, x in enumerate(x_data):
+                if x >= x_skip:
+                    start_idx = i
+                    break
+
+            trimmed_x = x_data[start_idx:]
+            trimmed_y = y_data[start_idx:]
+
+            start_y = trimmed_y[0]
+            target_y = start_y + n_db_value
+
+            if target_y > max(trimmed_y) or target_y < min(trimmed_y):
+                return 99e9
+
+            for i in range(len(trimmed_x) - 1):
+                y1, y2 = trimmed_y[i], trimmed_y[i + 1]
+
+                if y1 <= target_y:
+                    x1, x2 = trimmed_x[i], trimmed_x[i + 1]
+                    t = (target_y - y1) / (y2 - y1)
+                    result_x = x1 + t * (x2 - x1)
+
+                    return result_x
+
+            raise ValueError(f"Значение {n_db_value} дБ не найдено в диапазоне")
 
 
 
@@ -622,7 +624,8 @@ class Gen(Preset):
     def cw(self, channel: int = 1, freq_hz: float = 10_000_000,
            power_dbm: float = 5, ifbw_hz: float = 1, window: int = 1) -> dict:
         """Принудительно поднять генератор (без проверки режима) и вернуть слепок."""
-        return self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
+        with self._device.group(f'gen.cw CH{channel}'):
+            return self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
 
     def _install(self, channel: int = 1, window: int = 1,
                  freq_hz: float = 10_000_000, power_dbm: float = 5,
@@ -723,20 +726,21 @@ class Gen(Preset):
           - файла нет (или он не генераторный) -> настроить канал по рецепту
             cw() и сохранить как gen_cont.znx.
         """
-        st = self.state(channel=channel, window=window)
-        if self._verify_state(st):
-            return {'action': 'уже в режиме генерации', 'state': st}
+        with self._device.group(f'gen.ensure CH{channel}'):
+            st = self.state(channel=channel, window=window)
+            if self._verify_state(st):
+                return {'action': 'уже в режиме генерации', 'state': st}
 
-        if self._sys.file_exists(self.FILE_NAME):
-            r = self.open_file(channel=channel, window=window)
-            if r['verified']:
-                return {'action': f'загружен {self.FILE_NAME}.znx', 'state': r['state']}
+            if self._sys.file_exists(self.FILE_NAME):
+                r = self.open_file(channel=channel, window=window)
+                if r['verified']:
+                    return {'action': f'загружен {self.FILE_NAME}.znx', 'state': r['state']}
 
-        # файла нет / он не генераторный: настроить и создать
-        st = self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
-        self._sys.new_file(self.FILE_NAME, channel=channel)
-        return {'action': f'настроен и создан {self.FILE_NAME}.znx',
-                'state': self.state(channel=channel, window=window)}
+            # файла нет / он не генераторный: настроить и создать
+            st = self._install(channel, window, freq_hz, power_dbm, ifbw_hz)
+            self._sys.new_file(self.FILE_NAME, channel=channel)
+            return {'action': f'настроен и создан {self.FILE_NAME}.znx',
+                    'state': self.state(channel=channel, window=window)}
 
 
 class Amp(Preset):

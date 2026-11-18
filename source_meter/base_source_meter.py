@@ -1,5 +1,6 @@
 from ..base_classes import VisaComp
 from dataclasses import dataclass
+from time import time
 
 
 @dataclass
@@ -261,24 +262,36 @@ class Channel:
         тормозят.
         """
         _check_channel_exists(self.num_channel, self._num_channels)
-        mode = self.mode.ask()
+        with self._device.group(f'safe_on CH{self.num_channel}'):
+            start = time()
+            mode = self.mode.ask()
 
-        if mode == 'CV':
-            target = self.set.voltage
-            # Этап 1: soft-start на 20%
-            self.set.voltage = target / 5
-            self.on()
-            self.check_compliance(mode)
-            # Этап 2: полная уставка
-            self.set.voltage = target
-            self.check_compliance(mode)
-        else:
-            target = self.set.current
-            self.set.current = target / 5
-            self.on()
-            self.check_compliance(mode)
-            self.set.current = target
-            self.check_compliance(mode)
+            if mode == 'CV':
+                target = self.set.voltage
+                # Этап 1: soft-start на 20%
+                self.set.voltage = target / 5
+                self.on()
+                self.check_compliance(mode)
+                # Этап 2: полная уставка
+                self.set.voltage = target
+                self.check_compliance(mode)
+                final = self.meas.voltage
+                unit = 'В'
+            else:
+                target = self.set.current
+                self.set.current = target / 5
+                self.on()
+                self.check_compliance(mode)
+                self.set.current = target
+                self.check_compliance(mode)
+                final = self.meas.current
+                unit = 'А'
+
+            elapsed = time() - start
+            self._device.logger.info(
+                f'safe_on CH{self.num_channel}: цель {target} {unit}, '
+                f'опросов 0, итог ok {final} {unit}, {elapsed:.1f} с'
+            )
 
 
 class BaseSourceMeter(VisaComp):

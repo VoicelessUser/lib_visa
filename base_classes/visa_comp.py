@@ -4,6 +4,7 @@ import time
 import yaml
 import logging
 import platform
+from contextlib import contextmanager
 
 from pyvisa import constants
 
@@ -224,6 +225,15 @@ class VisaComp:
                 self._discard_input_buffer()
                 time.sleep(self._reconnect_delay)
         return False
+
+    @contextmanager
+    def group(self, name: str):
+        """Маркер в логе: эти команды — один метод. Формат: LOGS_FORMAT.md."""
+        self.logger.info(f"=== BEGIN {name} ===")
+        try:
+            yield self
+        finally:
+            self.logger.info(f"=== END {name} ===")
 
     def _try_new_comm(self, command: str, get_answer: bool):
         """Пробует установить соединение, выполнить команду и отключиться."""

@@ -411,32 +411,33 @@ class Trace:
 
     def find_3_harm(self, trace_num: int = 1, threshold_db: float = 10.0) -> tuple[tuple[float, float], tuple[float, float], tuple[float, float]] | None:
         """Возвращает ((f1,a1),(f2,a2),(f3,a3)): f1 — самый левый локальный максимум, превышающий уровень шумов на threshold_db (по умолчанию 10 дБ), гармоники — наибольшие пики выше того же порога в окнах n*f1 ± f1/2. Если гармоника выше 20 ГГц, вне диапазона или не выше порога — amplitude = -99.0. Нет пиков выше порога / ошибка -> None."""
-        trace = self.read_trace(trace_num)
-        if not trace:
-            return None
-        freqs = [float(point[0]) for point in trace]
-        amps = [float(point[1]) for point in trace]
+        with self._device.group(f'find_3_harm TR{trace_num}'):
+            trace = self.read_trace(trace_num)
+            if not trace:
+                return None
+            freqs = [float(point[0]) for point in trace]
+            amps = [float(point[1]) for point in trace]
 
-        noise = self._noise_level(amps)
-        peak_idx = self._find_peaks(amps, noise + threshold_db)  # пики выше шумов
-        if not peak_idx:  # сигнала выше шумовой дорожки нет
-            return None
+            noise = self._noise_level(amps)
+            peak_idx = self._find_peaks(amps, noise + threshold_db)  # пики выше шумов
+            if not peak_idx:  # сигнала выше шумовой дорожки нет
+                return None
 
-        i1 = peak_idx[0]  # самый левый пик выше порога
-        f1, a1 = freqs[i1], amps[i1]
+            i1 = peak_idx[0]  # самый левый пик выше порога
+            f1, a1 = freqs[i1], amps[i1]
 
-        def harmonic(mult: int) -> tuple[float, float]:
-            freq_h = mult * f1
-            if freq_h > MAX_FREQ_HZ or not freqs[0] <= freq_h <= freqs[-1]:
-                return (freq_h, HARM_NO_DATA)
-            low, high = freq_h - f1 / 2, freq_h + f1 / 2
-            cand = [i for i in peak_idx if low <= freqs[i] < high]
-            if cand:  # наибольший пик выше порога в окне
-                i = max(cand, key=lambda idx: amps[idx])
-                return (freqs[i], amps[i])
-            return (freq_h, HARM_NO_DATA)  # гармоника не выше шумов
+            def harmonic(mult: int) -> tuple[float, float]:
+                freq_h = mult * f1
+                if freq_h > MAX_FREQ_HZ or not freqs[0] <= freq_h <= freqs[-1]:
+                    return (freq_h, HARM_NO_DATA)
+                low, high = freq_h - f1 / 2, freq_h + f1 / 2
+                cand = [i for i in peak_idx if low <= freqs[i] < high]
+                if cand:  # наибольший пик выше порога в окне
+                    i = max(cand, key=lambda idx: amps[idx])
+                    return (freqs[i], amps[i])
+                return (freq_h, HARM_NO_DATA)  # гармоника не выше шумов
 
-        return ((f1, a1), harmonic(2), harmonic(3))
+            return ((f1, a1), harmonic(2), harmonic(3))
 
 
 class Marker:

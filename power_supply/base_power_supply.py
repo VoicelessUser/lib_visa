@@ -1,5 +1,5 @@
 from ..base_classes import VisaComp
-from time import sleep
+from time import sleep, time
 from dataclasses import dataclass
 
 @dataclass
@@ -118,13 +118,15 @@ class Channel:
         _check_channel_exists(self.num_channel, self._num_channels)
         self._device._set_parameter(self._comm_list.set_off.format(channel=self.num_channel))
 
-    def wait_for_target_voltage(self, target_voltage: float):
+    def wait_for_target_voltage(self, target_voltage: float) -> tuple[int, str]:
         _check_channel_exists(self.num_channel, self._num_channels)
         """Ожидает установления целевого напряжения.
 
         Если answer_CC задан — определяет режим по ask_mode (CV/CC/UR).
         Если answer_CC пустой — проверяет КЗ по току относительно current_limit
         (логика TH6400).
+
+        Возвращает (опросов, режим) — для итоговой строки safe_on.
         """
         # Перед первым опросом пауза: приборы применяют уставку с фирмварной
         # задержкой (замерено на DP832A: ~0.3–0.6 с на включение выхода и на
@@ -133,14 +135,16 @@ class Channel:
         # применение зависало до 2–8 с), поэтому delay не уплотнять.
         sleep(0.3)
         if self._comm_list.answer_CC:
-            self._wait_by_mode(target_voltage)
-        else:
-            self._wait_by_current_limit(target_voltage)
+            return self._wait_by_mode(target_voltage)
+        return self._wait_by_current_limit(target_voltage)
 
-    def _wait_by_mode(self, target_voltage: float):
+    def _wait_by_mode(self, target_voltage: float) -> tuple[int, str]:
+        polls = 0
+        mode = ''
         for _ in range(int(self._max_time_wait / self._delay)):
             mode = self._device._ask_parameter(self._comm_list.ask_mode.format(channel=self.num_channel)).strip()
-            
+            polls += 1
+
             if mode == self._comm_list.answer_CV or mode == self._comm_list.answer_UR:
                 actual_voltage = self.meas.voltage
                 if target_voltage != 0:
@@ -149,25 +153,28 @@ class Channel:
                 else:
                     if  actual_voltage < self._channel_tolerance:
                         break
-                    
+
             elif mode == self._comm_list.answer_CC:
                 self.off()
                 self._device.logger.error(f'Канал {self.num_channel} коротит')
                 raise RuntimeError(f'Канал {self.num_channel} коротит (CC)')
-                
+
             else:
                 self._device.logger.error(f'Канал {self.num_channel} неизвестный режим: {mode}')
                 raise ConnectionError(f'Канал {self.num_channel} в режиме {mode}')
-            
-            sleep(self._delay)  # ← ЗАДЕРЖКА
 
-    def _wait_by_current_limit(self, target_voltage: float):
+            sleep(self._delay)  # ← ЗАДЕРЖКА
+        return polls, mode
+
+    def _wait_by_current_limit(self, target_voltage: float) -> tuple[int, str]:
         """Ожидает установления целевого напряжения с проверкой на КЗ (CC) по току."""
         current_limit = self.set.current_limit
 
+        polls = 0
         for _ in range(int(self._max_time_wait / self._delay)):
             actual_voltage = self.meas.voltage
             actual_current = self.meas.current
+            polls += 1
 
             # Режим CC: ток близок к лимиту → короткое замыкание
             if actual_current >= current_limit * 0.95:
@@ -184,18 +191,30 @@ class Channel:
                     break
 
             sleep(self._delay)
+        # режим определяется по току: не CC — значит CV
+        return polls, 'CV'
 
     def safe_on(self):
-        target_voltage = self.set.voltage
-        
-        # Этап 1: soft-start на 20%
-        self.set.voltage = target_voltage / 5
-        self.on()
-        self.wait_for_target_voltage(target_voltage / 5)
-        
-        # Этап 2: полное напряжение
-        self.set.voltage = target_voltage
-        self.wait_for_target_voltage(target_voltage)
+        with self._device.group(f'safe_on CH{self.num_channel}'):
+            start = time()
+            target_voltage = self.set.voltage
+
+            # Этап 1: soft-start на 20%
+            self.set.voltage = target_voltage / 5
+            self.on()
+            polls, _ = self.wait_for_target_voltage(target_voltage / 5)
+
+            # Этап 2: полное напряжение
+            self.set.voltage = target_voltage
+            polls_2, mode = self.wait_for_target_voltage(target_voltage)
+            polls += polls_2
+
+            final_voltage = self.meas.voltage
+            elapsed = time() - start
+            self._device.logger.info(
+                f'safe_on CH{self.num_channel}: цель {target_voltage} В, '
+                f'опросов {polls}, итог {mode} {final_voltage} В, {elapsed:.1f} с'
+            )
 
 
         
