@@ -199,10 +199,12 @@ class Channel:
             start = time()
             target_voltage = self.set.voltage
 
-            # Этап 1: soft-start на 20%
-            self.set.voltage = target_voltage / 5
+            # Этап 1: soft-start на 0.2 В — величина, которую компоненты
+            # гарантированно выдержат при переполюсовке
+            first_voltage = 0.2
+            self.set.voltage = first_voltage
             self.on()
-            polls, _ = self.wait_for_target_voltage(target_voltage / 5)
+            polls, _ = self.wait_for_target_voltage(first_voltage)
 
             # Этап 2: полное напряжение
             self.set.voltage = target_voltage
