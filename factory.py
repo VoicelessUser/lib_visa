@@ -14,6 +14,7 @@ from .multimeter import DM3068, AKIP2101, SDM3045X, MultimeterTest
 from .sourse_meter import Keithley2461, B2962A, SourceMeterTest
 from .load import DL3021A, PEL500, LoadTest
 from .lcr import E4980, LcrTest
+from .oscilloscope import MSO5000, MSO5204, OscilloscopeTest
 
 _DEVICES = {
     # Источники питания
@@ -47,6 +48,11 @@ _DEVICES = {
     # LCR-метры
     'E4980': E4980,
     'LCRTEST': LcrTest,
+
+    # Осциллографы
+    'MSO5000': MSO5000,
+    'MSO5204': MSO5204,
+    'OSCILLOSCOPETEST': OscilloscopeTest,
 }
 
 

@@ -29,6 +29,7 @@ packages = [
     "lib_visa.load",
     "lib_visa.mc_usb",
     "lib_visa.multimeter",
+    "lib_visa.oscilloscope",
     "lib_visa.power_supply",
     "lib_visa.sourse_meter",
     "lib_visa.spectrum_analyzer",

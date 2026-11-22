@@ -31,6 +31,7 @@ pip install -e .[test]
 | LCR-метры | `E4980` | Keysight E4980A |
 | Анализаторы цепей | `ZNB20` | Rohde & Schwarz ZNB20 |
 | Анализаторы спектра | `MS2038C` | Anritsu MS2038C |
+| Осциллографы | `MSO5000` (=`MSO5204`) | Rigol MSO5000/DS5000 (стенд: MSO5204) |
 | МК-платы | `ESP32Comm` | ESP32 как коммутатор (параллельные порты + SPI) |
 
 ## Архитектура
@@ -44,9 +45,13 @@ lib_visa/
 ├── power_supply/       # PowerSupply + Channel/SetChannel/MeasChannel
 ├── sourse_meter/       # SourceMeter + Set/Meas
 ├── multimeter/         # Multimeter + Meas
+├── oscilloscope/       # Oscilloscope + Channel/Trigger/Timebase + meas (вкл. выгрузку данных)
 ├── load/, lcr/, vna/, spectrum_analyzer/, mc_usb/
 └── all_ports.yaml      # Таблица VISA-адресов приборов стенда
 ```
+
+Справочники SCPI-команд по мануалам (сжатые дайджесты для написания
+драйверов) — в `manuals/digests/`, оригиналы PDF — в `manuals/`.
 
 Ключевая идея: команды SCPI не зашиты в коде классов, а вынесены в
 датаклассы **`CommList`** / **`DeviceSpecs`** (шаблоны строк с `{channel}`,

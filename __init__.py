@@ -22,4 +22,6 @@ from .load import PEL500, DL3021A, BaseLoad, LoadTest
 
 from .sourse_meter import Keithley2461, B2962A, BaseSourceMeter, SourceMeterTest
 
+from .oscilloscope import MSO5000, MSO5204, BaseOscilloscope, OscilloscopeTest
+
 from .factory import get_device
