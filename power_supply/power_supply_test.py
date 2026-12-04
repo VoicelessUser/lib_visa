@@ -47,5 +47,9 @@ if __name__ == '__main__':
         print('IDN ->', ps.identify_yourself())
         ps.set_all_channels([1.0, 2.0, 3.3], [0.1, 0.1, 0.5])
         for ch in ps.channels:
+            ch.on()
+        ps.all_off()                 # порядок по умолчанию (1, 2, 3)
+        ps.all_off(order=(3, 1))     # свой порядок
+        for ch in ps.channels:
             print(f'CH{ch.num_channel}: V={ch.meas.voltage}, I={ch.meas.current}')
         ps.all_channels_off()

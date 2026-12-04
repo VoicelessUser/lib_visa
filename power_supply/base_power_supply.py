@@ -246,7 +246,25 @@ class BasePowerSupply(VisaComp):
         for channel in self.channels:
             channel.off()
 
-            
+    def all_off(self, order: tuple[int, ...] = (1, 2, 3)):
+        """Гасит каналы в порядке order, каждый проверяет по state.
+
+        После off() опрашивает state (применение команды у приборов идёт
+        с фирмварной задержкой — опрос с паузами delay, бюджет max_time_wait),
+        не выключился — RuntimeError.
+        """
+        with self.group(f'all_off {order}'):
+            for num_channel in order:
+                channel = getattr(self, f'channel_{num_channel}')
+                channel.off()
+                for _ in range(int(self._specs.max_time_wait / self._specs.delay)):
+                    if not channel.state:
+                        break
+                    sleep(self._specs.delay)
+                else:
+                    self.logger.error(f'Канал {num_channel} не выключился')
+                    raise RuntimeError(f'Канал {num_channel} не выключился (state=ON)')
+
     def set_all_channels(self, voltage:list[float], current_limit:list[float]):
         if  not (len(voltage) == len(current_limit) == len(self.channels)):
             raise ValueError('voltage, channels and current_limit must be equal length')
@@ -259,5 +277,5 @@ class BasePowerSupply(VisaComp):
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        self.all_channels_off()
+        self.all_off()
         self.disconnect()
