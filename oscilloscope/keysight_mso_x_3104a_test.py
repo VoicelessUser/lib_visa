@@ -12,7 +12,7 @@ from ..base_classes.visa_comp_test import VisaCompTest, TEST_FLOAT_PORT
 class MSOX3104ATest(MSOX3104A, VisaCompTest):
     """Виртуальный MSO-X 3104A: любой запрос отвечает float около 2.5.
 
-    get_data/get_raw_data бросят RuntimeError (preamble не 16 полей) —
+    get_data/get_raw_data бросят RuntimeError (preamble не 10 полей) —
     это ожидаемое поведение на виртуальном приборе.
     """
 

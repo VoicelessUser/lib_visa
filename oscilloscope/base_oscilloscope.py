@@ -431,15 +431,21 @@ class MeasChannel:
             codes = self._decode(payload, preamble)
 
         codes = codes[:preamble.points]
-        voltages = [
-            (code - preamble.yorigin - preamble.yreference) * preamble.yincrement
-            for code in codes
-        ]
+        voltages = self._codes_to_volts(codes, preamble)
         times = [
             preamble.xorigin + (i - preamble.xreference) * preamble.xincrement
             for i in range(len(codes))
         ]
         return times, voltages
+
+    def _codes_to_volts(self, codes: list[float],
+                        preamble: WavePreamble) -> list[float]:
+        """Коды -> вольты. Формула Rigol; Keysight 3000A переопределяет
+        (voltage = (data - yreference) * yincrement + yorigin)."""
+        return [
+            (code - preamble.yorigin - preamble.yreference) * preamble.yincrement
+            for code in codes
+        ]
 
     def _preamble(self) -> WavePreamble:
         answer = self._device._ask_parameter(self._comm_list.ask_wave_preamble)

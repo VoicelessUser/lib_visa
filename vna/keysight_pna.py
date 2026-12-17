@@ -34,7 +34,7 @@ class PNACommands:
     RF_OFF: str = ":OUTP OFF"
 
     # измерения (параметры трасс: S11, S21, S12, S22, ...)
-    MEAS_CATALOG: str = ":CALC{channel}:PAR:CAT:EXT?"
+    MEAS_CATALOG: str = ":CALC{channel}:PAR:CAT?"
     MEAS_CREATE: str = ":CALC{channel}:PAR:DEF:EXT '{name}','{param}'"
     MEAS_DELETE: str = ":CALC{channel}:PAR:DEL '{name}'"
     MEAS_SELECT: str = ":CALC{channel}:PAR:SEL '{name}'"
@@ -149,12 +149,15 @@ class PNA(VisaComp):
     # --- измерения ---
 
     def measurements(self) -> list[tuple[str, str]]:
-        """Список измерений канала: [(имя, параметр), ...]."""
+        """Список измерений канала: [(имя, параметр), ...].
+
+        PAR:CAT? возвращает пары "имя,параметр,имя,параметр..." без счётчика.
+        """
         answer = self._ask_parameter(
             self._comlist.MEAS_CATALOG.format(channel=self._channel))
-        fields = [f.strip().strip("'") for f in answer.strip('"').split(',')]
-        count = int(fields[0])
-        return [(fields[1 + 2 * i], fields[2 + 2 * i]) for i in range(count)]
+        fields = [f.strip().strip("'\"") for f in answer.split(',')]
+        fields = [f for f in fields if f]
+        return [(fields[i], fields[i + 1]) for i in range(0, len(fields) - 1, 2)]
 
     def create_measurement(self, name: str, param: str):
         """Создаёт измерение (напр. name='MyS21', param='S21')."""

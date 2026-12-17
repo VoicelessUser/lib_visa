@@ -19,6 +19,8 @@ from .load import DL3021A, PEL500, LoadTest
 from .lcr import E4980, LcrTest
 from .oscilloscope import MSO5000, MSO5204, MSOX3104A, OscilloscopeTest
 from .vna import ZNB20, PNA, PnaTest
+from .awg import Keysight81180A, AwgTest
+from .signal_generator import AnritsuMG3710A, SignalGeneratorTest
 
 _DEVICES = {
     # Источники питания
@@ -72,6 +74,14 @@ _DEVICES = {
     'PNA': PNA,
     'N5224A': PNA,
     'PNATEST': PnaTest,
+
+    # Генераторы
+    'KEYSIGHT81180A': Keysight81180A,
+    '81180A': Keysight81180A,
+    'AWGTEST': AwgTest,
+    'ANRITSUMG3710A': AnritsuMG3710A,
+    'MG3710A': AnritsuMG3710A,
+    'SIGNALGENERATORTEST': SignalGeneratorTest,
 }
 
 

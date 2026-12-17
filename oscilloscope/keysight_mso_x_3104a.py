@@ -1,12 +1,14 @@
 """Keysight InfiniiVision MSO-X/DSO-X 3104A (серия 3000A X-Series).
 
-Команды каналов/развёртки совпадают с Rigol, отличия серии 3000A
-(по manuals/Keysight_3000X_ProgrammersGuide.pdf):
+Сверено по manuals/Keysight_3000X_ProgrammersGuide.pdf.
+Команды каналов/развёртки совпадают с Rigol, отличия серии 3000A:
   * измерения: :MEASure:<item>? CHANnel<n> (не ITEM? <item>,CHANnel<n>),
     пункты называются по-другому (VAMPlitude вместо VAMP и т.д.);
-  * :WAVeform:MODE RAWa — сырая память (в Rigol — RAW);
-  * :WAVeform:PREamble? возвращает 16 полей (первые 10 совпадают с Rigol);
-  * байты осциллограммы в BYTE-формате знаковые (дополнение до двух);
+  * выгрузка без батчей: :WAVeform:STARt/STOP у серии нет, число точек
+    управляется :WAVeform:POINts; читаем DATA? одним блоком;
+  * :WAVeform:PREamble? — те же 10 полей, что у Rigol;
+  * байты осциллограммы в BYTE-формате знаковые, пересчёт
+    voltage = (data - yreference) * yincrement + yorigin;
   * триггер: EITHer вместо RFAL; запроса статуса триггера и :TFORce нет.
 """
 
@@ -50,17 +52,15 @@ mso_x_3104a_commands = CommList(
     set_wave_source=":WAVeform:SOURce CHANnel{channel}",
     set_wave_mode=":WAVeform:MODE {mode}",
     set_wave_format=":WAVeform:FORMat {format}",
-    set_wave_start=":WAVeform:STARt {start}",
-    set_wave_stop=":WAVeform:STOP {stop}",
+    # STARt/STOP у 3000A нет (число точек = :WAVeform:POINts): пустые
+    # строки отключают батчи в базе — DATA? читается одним блоком.
+    set_wave_start="",
+    set_wave_stop="",
     ask_wave_data=":WAVeform:DATA?",
     ask_wave_preamble=":WAVeform:PREamble?",
 )
 
-mso_x_3104a_specs = DeviceSpecs(
-    num_channels=4,
-    # RAW-память до 4 Mpts (3104A): читаем батчами STARt/STOP по 100k точек.
-    wave_batch_points=100000,
-)
+mso_x_3104a_specs = DeviceSpecs(num_channels=4)
 
 # Токен свойства MeasChannel -> пункт :MEASure 3000A.
 # Чего в серии 3000A нет — в карте отсутствует: свойство бросит
@@ -110,22 +110,16 @@ class MSOXMeasChannel(MeasChannel):
         return super()._measure_item2(item_3000a, other_channel)
 
     def get_raw_data(self) -> tuple[list[float], list[float]]:
-        """Осциллограмма из памяти (у 3000A режим называется RAWa)."""
-        return self._read_wave(mode='RAWa')
+        """Осциллограмма из памяти (RAW — режим 3000A)."""
+        return self._read_wave(mode='RAW')
 
-    def _preamble(self) -> WavePreamble:
-        """PREamble? 3000A возвращает 16 полей; первые 10 — как у Rigol."""
-        answer = self._device._ask_parameter(self._comm_list.ask_wave_preamble)
-        parts = [p.strip() for p in answer.split(',')]
-        if len(parts) != 16:
-            raise RuntimeError(
-                f'PREamble вернул {len(parts)} значений вместо 16: {answer!r} '
-                f'(виртуальный прибор? нет соединения?)'
-            )
-        fmt, typ, points, count = (int(float(p)) for p in parts[:4])
-        xinc, xorig, xref, yinc, yorig, yref = (float(p) for p in parts[4:10])
-        return WavePreamble(fmt, typ, points, count, xinc, xorig, xref,
-                            yinc, yorig, yref)
+    def _codes_to_volts(self, codes: list[float],
+                        preamble: WavePreamble) -> list[float]:
+        """Формула 3000X: voltage = (data - yreference) * yincrement + yorigin."""
+        return [
+            (code - preamble.yreference) * preamble.yincrement + preamble.yorigin
+            for code in codes
+        ]
 
     @staticmethod
     def _decode(payload: bytes, preamble: WavePreamble) -> list[float]:

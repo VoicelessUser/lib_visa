@@ -1,7 +1,9 @@
 from .base_source_meter import CommList, DeviceSpecs, BaseSourceMeter
 
 # 2461 в SCPI-режиме (не TSP): синтаксис серии 2400.
-# TODO: сверить set/ask_mode и set_v_limit с SCPI-справочником 2461
+# Сверено с manuals/Keithley_2461_ReferenceManual.pdf (2461-901-01):
+# :SOURce[1]:FUNCtion[:MODE], :SOURce:VOLTage[:LEVel][:IMMediate][:AMPLitude],
+# :SOURce[1]:<function>:<x>LIMit[:LEVel], :MEASure:<function>?, :OUTPut:STATe.
 keithley2461_commands = CommList(
     set_mode_cv=":SOURce:FUNCtion:MODE VOLT",
     set_mode_cc=":SOURce:FUNCtion:MODE CURR",

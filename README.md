@@ -26,11 +26,13 @@ pip install -e .[test]
 |---|---|---|
 | Источники питания | `DP832A`, `NGE100`, `AKIP1143`, `TH6400` | Rigol DP832A, Rohde & Schwarz NGE100, АКИП-1143, Tek/Keithley TH6400 |
 | Электронные нагрузки | `DL3021A`, `PEL500` | Rigol DL3021A (VISA), PEL500 (Serial) |
-| Мультиметры | `DM3068`, `AKIP2101` | Rigol DM3068, АКИП-2101 |
+| Мультиметры | `DM3068`, `AKIP2101`, `AKIP2104_1` | Rigol DM3068, АКИП-2101 (OEM Siglent SDM3045X), АКИП-2104/1 (OEM VERDO MB2100) |
 | Сорсметры | `Keithley2461` | Keithley 2461 |
 | LCR-метры | `E4980` | Keysight E4980A |
-| Анализаторы цепей | `ZNB20` | Rohde & Schwarz ZNB20 |
+| Осциллографы | `MSO5000`/`MSO5204`, `MSOX3104A` | Rigol MSO5000, Keysight InfiniiVision 3000A X-Series (DSOX/MSOX) |
+| Анализаторы цепей | `ZNB20`, `PNA` | Rohde & Schwarz ZNB20, Keysight PNA N52xx (N5224A) |
 | Анализаторы спектра | `MS2038C` | Anritsu MS2038C |
+| Генераторы | `Keysight81180A`, `AnritsuMG3710A` | Keysight 81180A (AWG), Anritsu MG3710A (векторный СВЧ) |
 | МК-платы | `ESP32Comm` | ESP32 как коммутатор (параллельные порты + SPI) |
 
 ## Архитектура
