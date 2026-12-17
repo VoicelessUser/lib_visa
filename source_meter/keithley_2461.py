@@ -43,11 +43,17 @@ class Keithley2461(BaseSourceMeter):
 
 
 if __name__ == "__main__":
-    smu = Keithley2461('USB0::0x05E6::0x2461::04450529::INSTR')  # TODO: set real serial number
+    smu = Keithley2461('USB0::0x05E6::0x2461::04450529::INSTR')  # подставить адрес
     with smu:
         ch = smu.channel_1
+        # спросил -> установил -> спросил опять
+        print('mode =', ch.mode.ask())
         ch.mode.cv()
-        ch.set.voltage = 1
+        print('mode =', ch.mode.ask())
+        print('U set =', ch.set.voltage, 'В')
+        ch.set.voltage = 1.0
+        print('U set =', ch.set.voltage, 'В')
         ch.limit.current = 0.1
         ch.safe_on()
-        print(ch.meas.voltage, ch.meas.current)
+        print('U meas =', ch.meas.voltage, 'В')
+        print('I meas =', ch.meas.current, 'А')

@@ -10,10 +10,15 @@
 """
 
 from .power_supply import DP832A, NGE100, AKIP1143, TH6400, PowerSupplyTest
-from .multimeter import DM3068, AKIP2101, SDM3045X, MultimeterTest
+from .multimeter import (
+    DM3068, AKIP2101, AKIP2104_1, VERDOMB2106, VERDOMB2107, SDM3045X,
+    MultimeterTest,
+)
 from .source_meter import Keithley2461, B2962A, SourceMeterTest
 from .load import DL3021A, PEL500, LoadTest
 from .lcr import E4980, LcrTest
+from .oscilloscope import MSO5000, MSO5204, MSOX3104A, OscilloscopeTest
+from .vna import ZNB20, PNA, PnaTest
 
 _DEVICES = {
     # Источники питания
@@ -29,6 +34,13 @@ _DEVICES = {
     'AKIP2101': AKIP2101,
     'SDM3045X': SDM3045X,
     'SDM3045': SDM3045X,
+    'AKIP2104_1': AKIP2104_1,
+    'AKIP2104/1': AKIP2104_1,
+    'AKIP 2104/1': AKIP2104_1,
+    'VERDOMB2106': VERDOMB2106,
+    'VERDOMB2107': VERDOMB2107,
+    'MB2106': VERDOMB2106,
+    'MB2107': VERDOMB2107,
     'MULTIMETERTEST': MultimeterTest,
 
     # Сорсметры
@@ -47,6 +59,19 @@ _DEVICES = {
     # LCR-метры
     'E4980': E4980,
     'LCRTEST': LcrTest,
+
+    # Осциллографы
+    'MSO5000': MSO5000,
+    'MSO5204': MSO5204,
+    'MSOX3104A': MSOX3104A,
+    'DSOX3104A': MSOX3104A,
+    'OSCILLOSCOPETEST': OscilloscopeTest,
+
+    # Анализаторы цепей
+    'ZNB20': ZNB20,
+    'PNA': PNA,
+    'N5224A': PNA,
+    'PNATEST': PnaTest,
 }
 
 
