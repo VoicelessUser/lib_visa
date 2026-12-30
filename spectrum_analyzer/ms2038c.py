@@ -410,7 +410,7 @@ class Trace:
         return peaks
 
     def find_3_harm(self, trace_num: int = 1, threshold_db: float = 10.0) -> tuple[tuple[float, float], tuple[float, float], tuple[float, float]] | None:
-        """Возвращает ((f1,a1),(f2,a2),(f3,a3)): f1 — самый левый локальный максимум, превышающий уровень шумов на threshold_db (по умолчанию 10 дБ), гармоники — наибольшие пики выше того же порога в окнах n*f1 ± f1/2. Если гармоника выше 20 ГГц, вне диапазона или не выше порога — amplitude = -99.0. Нет пиков выше порога / ошибка -> None."""
+        """Возвращает ((f1,a1),(f2,a2),(f3,a3)): f1 — самый сильный локальный максимум, превышающий уровень шумов на threshold_db (по умолчанию 10 дБ), гармоники — наибольшие пики выше того же порога в окнах n*f1 ± f1/2. Если гармоника выше 20 ГГц, вне диапазона или не выше порога — amplitude = -99.0. Нет пиков выше порога / ошибка -> None."""
         with self._device.group(f'find_3_harm TR{trace_num}'):
             trace = self.read_trace(trace_num)
             if not trace:
@@ -423,7 +423,7 @@ class Trace:
             if not peak_idx:  # сигнала выше шумовой дорожки нет
                 return None
 
-            i1 = peak_idx[0]  # самый левый пик выше порога
+            i1 = max(peak_idx, key=lambda idx: amps[idx])  # самый сильный пик выше порога
             f1, a1 = freqs[i1], amps[i1]
 
             def harmonic(mult: int) -> tuple[float, float]:

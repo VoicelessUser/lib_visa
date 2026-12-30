@@ -13,6 +13,7 @@
 """
 
 import re
+from contextlib import nullcontext
 from pathlib import Path
 
 import pytest
@@ -59,6 +60,9 @@ class _DeviceStub:
 
     def _ask_parameter(self, command: str) -> str:
         return self.response
+
+    def group(self, name: str):
+        return nullcontext()
 
 
 class _LoggedTrace(Trace):
@@ -193,7 +197,7 @@ def test_find_peaks_unit_cases():
 # --- Поиск гармоник --------------------------------------------------------
 
 def test_fundamental_is_single_strong_peak(traces):
-    """f1 — самый левый пик, и на этих трассах он же глобальный максимум."""
+    """f1 — самый сильный пик; на этих трассах он же глобальный максимум."""
     for index in range(10):
         trace = traces[index]
         (f1, a1), _, _ = trace.find_3_harm()
@@ -241,3 +245,20 @@ def test_threshold_filters_everything(traces):
     """Порог 60 дБ выше медианы не оставляет пиков ни на одной трассе."""
     for trace in traces:
         assert trace.find_3_harm(threshold_db=60.0) is None
+
+
+def test_fundamental_is_strongest_peak_not_leftmost_spur():
+    """Слабый побочный пик левее сигнала не должен становиться 1-й гармоникой."""
+    amps = [-50.0] * POINTS
+    amps[10] = -30.0   # побочный пик выше порога шум + 10 дБ
+    amps[25] = 6.0     # настоящая 1-я гармоника
+    amps[500] = -10.0  # 2-я гармоника
+    payload = ','.join(f'{value:.1f}' for value in amps)
+    trace = _LoggedTrace(f'#4{len(payload):04d}{payload}')
+
+    (f1, a1), (f2, a2), (f3, a3) = trace.find_3_harm()
+    assert f1 == pytest.approx(START_HZ + 25 * STEP_HZ)
+    assert a1 == pytest.approx(6.0)
+    assert f2 == pytest.approx(START_HZ + 500 * STEP_HZ)
+    assert a2 == pytest.approx(-10.0)
+    assert (f3, a3) == (pytest.approx(3 * f1), HARM_NO_DATA)
